@@ -80,6 +80,11 @@ import { DAILY_20261127_B } from './2026-11-27-b'
 import { DAILY_20261127_C } from './2026-11-27-c'
 import { DAILY_20261127_D } from './2026-11-27-d'
 import { DAILY_20261127_E } from './2026-11-27-e'
+import { DAILY_20261128_A } from './2026-11-28-a'
+import { DAILY_20261128_B } from './2026-11-28-b'
+import { DAILY_20261128_C } from './2026-11-28-c'
+import { DAILY_20261128_D } from './2026-11-28-d'
+import { DAILY_20261128_E } from './2026-11-28-e'
 // imports:end
 
 /**
@@ -172,5 +177,10 @@ export const DAILY_GUIDES: Guide[] = [
   ...DAILY_20261127_C,
   ...DAILY_20261127_D,
   ...DAILY_20261127_E,
+  ...DAILY_20261128_A,
+  ...DAILY_20261128_B,
+  ...DAILY_20261128_C,
+  ...DAILY_20261128_D,
+  ...DAILY_20261128_E,
   // spread:end
 ]

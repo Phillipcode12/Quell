@@ -243,10 +243,33 @@ export const CHOOSING_GUIDES: Guide[] = [
     category: 'choosing',
     body: [
       {
-        p: `Quell is sold to relieve dryness, irritation and itching. It is a lubricating eye drop, with {actives} as its actives: two lubricants and an emollient.`,
+        p: `An eye drop for itchy eyes that come with dryness can be an over-the-counter lubricating drop like Quell, which is sold to relieve dryness, irritation and itching. Use it as its label directs. Itching that is strong, keeps coming back, or comes with swelling or discharge can mean something a lubricating drop’s label doesn’t cover, so ask a doctor or pharmacist.`,
+      },
+      {
+        p: `Quell is a lubricating eye drop, with {actives} as its actives: two lubricants and an emollient.`,
       },
       { h: 'What the label says' },
       { p: `The Uses section of the Drug Facts panel reads: {uses}.` },
+      { h: 'Why dry eyes can feel itchy' },
+      {
+        p: `The tear film, the thin layer of oil, water and mucus that each blink spreads over the eye, thins faster in dry, windy, heated or air-conditioned air, and during long screen sessions when people blink less. When the surface dries, the eye can feel gritty, scratchy or itchy, and the urge to rub follows. Rubbing doesn’t add moisture and can leave the eye feeling more irritated. If your itching is worst in a heated room, at a screen or on a windy day, and eases when you leave, dryness is a likely part of it; our guide to [dry, itchy eyes in winter](/guides/dry-itchy-eyes-in-winter) covers that pattern.`,
+      },
+      { h: 'Over-the-counter eye drops for itchy eyes: what to read on the label' },
+      {
+        p: `Eye drops on a store shelf aren’t all the same kind of product, and the Drug Facts panel is where the difference shows. Before buying a drop for itchy eyes, read:`,
+      },
+      {
+        list: [
+          `The Uses line, which says what the drop is for. Quell’s reads: {uses}.`,
+          `The active ingredients and their Purpose. Quell’s actives are lubricants and an emollient, not an antihistamine.`,
+          `The Warnings. Quell’s caution reads: {warnings}.`,
+          `The inactive ingredients, if you know you react to something. Quell lists {inactives}.`,
+          `The Directions. Quell’s read: {directions}.`,
+        ],
+      },
+      {
+        p: `Quell contains no preservatives. If you’re comparing two products, our guide on [how to compare two eye drop labels side by side](/guides/how-to-compare-two-eye-drop-labels) walks through it.`,
+      },
       { h: 'What kind of drop it isn’t' },
       {
         p: `Quell contains no antihistamine; its actives are lubricants and an emollient and nothing else. If you are looking for an allergy medicine, that is a different kind of product, and a pharmacist can point you to one.`,
@@ -255,9 +278,35 @@ export const CHOOSING_GUIDES: Guide[] = [
       {
         p: `If itching is severe, keeps coming back, or comes with other symptoms, ask a doctor or pharmacist what is behind it. The label’s own guidance: {stopUse}`,
       },
+      { h: 'Signs that itching may be something else' },
+      {
+        list: [
+          `It follows a pattern: the same season every year, time around a pet, or a new makeup, soap or detergent.`,
+          `The eyelids swell, or there’s discharge or crusting.`,
+          `Only one eye itches, or it started suddenly after something blew into it.`,
+          `It doesn’t ease when you get away from dry air and screens.`,
+        ],
+      },
+      {
+        p: `Those are questions for a doctor or pharmacist, not reasons to add more lubricating drops. The label also doesn’t cover contact lenses, children, or using it with other eye drops; an eye doctor or pharmacist can advise on each. [Eye symptoms that need a doctor](/guides/eye-symptoms-that-need-a-doctor) lists the signs that shouldn’t wait.`,
+      },
       { h: 'Ordering' },
       {
         p: `No prescription is needed. [See prices](/#buy), or read the full [Drug Facts](/drug-facts) panel first.`,
+      },
+    ],
+    faq: [
+      {
+        q: 'Are there over-the-counter eye drops for itchy eyes?',
+        a: 'Yes. Over-the-counter lubricating drops such as Quell are sold to relieve dryness, irritation and itching. Read the Uses line on the Drug Facts panel to see what any drop is for.',
+      },
+      {
+        q: 'Why do dry eyes itch?',
+        a: 'When the tear film thins in dry, windy or heated air or during long screen sessions, the eye’s surface can feel gritty, scratchy or itchy. Rubbing doesn’t add moisture and can leave the eye more irritated.',
+      },
+      {
+        q: 'When is itching in the eyes a reason to see a doctor?',
+        a: 'When it is severe, keeps coming back, follows a pattern like a season or a pet, or comes with swelling, discharge, pain or vision changes. A doctor or pharmacist can find out what is behind it.',
       },
     ],
   },

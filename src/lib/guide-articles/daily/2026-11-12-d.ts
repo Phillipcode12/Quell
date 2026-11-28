@@ -24,7 +24,7 @@ export const DAILY_20261112_D: Guide[] = [
     addedOn: '2026-11-12',
     body: [
       {
-        p: `Beverly Hills gets almost no rain from June through August: NOAA’s 1991–2020 normals for the UCLA weather station, just west of the city, add up to 0.15 inches for those three months combined. Dry air and the canyon winds of fall pull moisture off the eye. Quell is a lubricating drop for that kind of dryness, used as the label directs: {directions}.`,
+        p: `Eye drops in Beverly Hills are easy to get: lubricating drops are sold over the counter, and Quell ships to any address in the city. The local air is the reason many people need them. NOAA’s 1991–2020 normals for the UCLA station, just west of the city, add up to 0.15 inches of rain from June through August, and fall canyon winds pull moisture off the eye. Use any drop as its label directs.`,
       },
       { h: 'Eye drops in Beverly Hills: what the climate is doing' },
       {
@@ -53,10 +53,39 @@ export const DAILY_20261112_D: Guide[] = [
       },
       { h: 'Itchy, dry eyes in a dry-air city' },
       {
-        p: `People in Beverly Hills often search for help with itchy eyes as much as dry ones. Quell’s Uses statement reads: {uses}. Itching that comes with dryness is part of what lubricating drops are for, but itching that keeps coming back, or that arrives with swelling or discharge, is something to take to an eye doctor. Figuring out what is behind persistent eye symptoms, and deciding what to do about them, belongs to them, not to a bottle bought online.`,
+        p: `People in Beverly Hills often search for help with itchy eyes as much as dry ones. Quell’s Uses statement reads: {uses}. That wording covers dryness and irritation; it doesn’t name itching. Itching that keeps coming back, or that arrives with swelling or discharge, is something to take to an eye doctor. Figuring out what is behind persistent eye symptoms, and deciding what to do about them, belongs to them, not to a bottle bought online.`,
       },
       {
         p: `The [dry eye self-check](/self-check) is a quick set of questions that can help you describe what you feel before that appointment. It is not a diagnosis, and it doesn’t replace one.`,
+      },
+      { h: 'What the label says about irritation' },
+      {
+        p: `Irritation appears on Quell’s label in two places, and they point in opposite directions. The Uses statement describes the drop as a protectant against further irritation, which is about comfort for an eye that’s already been through dry wind or a long screen day. The stop-use list is the other place: irritation that continues is one of the reasons it gives to stop and ask a doctor. Read together, they mean a lubricating drop can be part of a dry, windy week, but an eye that stays irritated isn’t something to keep managing on your own with drops.`,
+      },
+      {
+        list: [
+          `Use it on the label’s schedule: {directions}.`,
+          `Keep the dropper clean, as the panel asks: {tip}.`,
+          `Rinse with clean water first if dust or ash from a windy day is the problem, and see a doctor if something stays in your eye.`,
+          `Stop and call an eye doctor if irritation continues, rather than adding more drops.`,
+        ],
+      },
+      { h: 'Buying over-the-counter eye drops in Beverly Hills' },
+      {
+        p: `Lubricating eye drops don’t need a prescription, so the choice is yours, whether you pick a box off a pharmacy shelf or order online. Either way, the Drug Facts panel is where the useful information is. Before you buy, check:`,
+      },
+      {
+        list: [
+          `The Uses line, so you know what the product is for. Quell’s reads as above.`,
+          `The active ingredients and their purposes. Quell lists {actives}.`,
+          `The warnings, which for Quell read: {warnings}.`,
+          `The directions, and whether that schedule fits your day.`,
+          `The storage range, since a car on a sunny Canon Drive afternoon can get far hotter than the air outside.`,
+          `Whether the label mentions contact lenses. Quell’s doesn’t, so ask your eye doctor if you wear them.`,
+        ],
+      },
+      {
+        p: `Our guide to [reading eye drop Drug Facts before you buy](/guides/reading-eye-drop-drug-facts-before-you-buy) goes through the panel section by section, and [do you need a prescription for eye drops?](/guides/do-you-need-a-prescription-for-eye-drops) explains where over-the-counter drops end and prescription products begin. A pharmacist at any local pharmacy can also help you compare labels.`,
       },
       { h: 'Air conditioning, offices and long screen days' },
       {
@@ -97,6 +126,14 @@ export const DAILY_20261112_D: Guide[] = [
       {
         q: 'Can eye drops help with itchy eyes in Beverly Hills?',
         a: 'Quell’s label covers dryness and protection against further irritation. Itching that keeps returning, or comes with swelling or discharge, is a reason to see an eye doctor rather than rely on a lubricating drop.',
+      },
+      {
+        q: 'Do I need a prescription for eye drops in Beverly Hills?',
+        a: 'Not for lubricating eye drops, which are sold over the counter. Quell can be ordered online without one and shipped to any Beverly Hills address. Prescription eye medicines are a separate matter for your eye doctor.',
+      },
+      {
+        q: 'What should I check on an eye drop label before buying in Beverly Hills?',
+        a: 'Read the Uses line, the active ingredients, the warnings, the directions and the storage range, and see whether contact lenses are mentioned. Quell’s storage range matters in a car parked in the sun.',
       },
     ],
   },

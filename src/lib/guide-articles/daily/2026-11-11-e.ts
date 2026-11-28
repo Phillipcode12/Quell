@@ -835,7 +835,28 @@ export const DAILY_20261111_E: Guide[] = [
     addedOn: '2026-11-11',
     body: [
       {
-        p: `In the US, you can buy lubricating drops for dryness and minor irritation without a prescription, along with eyewashes for rinsing and a few other drops for minor irritation. You can recognize any of them by the Drug Facts panel on the box. Eye medicines meant for a specific medical condition usually need a prescription from an eye doctor, and a pharmacist can tell you which side of that line a product sits on.`,
+        p: `OTC (over-the-counter) eye drops are the ones you can buy without a prescription in the US: lubricating drops for dryness and minor irritation, often sold as artificial tears, plus gels, ointments, eyewashes and a few drops labeled for minor irritation. Each carries a Drug Facts panel on the box. Eye medicines for a specific medical condition usually need an eye doctor’s prescription, and a pharmacist can tell you which kind a product is.`,
+      },
+      { h: 'What does OTC mean on eye drops?' },
+      {
+        p: `OTC is short for over the counter. It means the product is sold for you to pick out and use by following its label, with no prescription and no pharmacist needed at the register. You’ll see OTC drops on open shelves at drugstores and supermarkets and on store websites. The term says how a drop is sold, not how strong or gentle it is, and it doesn’t mean every OTC drop does the same job: the Uses line on each box tells you that.`,
+      },
+      { h: 'Over-the-counter eye drops for dry eyes: what to compare' },
+      {
+        p: `Most people searching for OTC drops want something for dryness. Within that group, the boxes look alike, but a few details on the label separate them:`,
+      },
+      {
+        list: [
+          `The active ingredients and their strengths. Common lubricants include glycerin (glycerol), polysorbate 80 and light mineral oil; Quell lists {actives}.`,
+          `Whether the drop contains an oil. Oil-containing drops often look milky, and Quell’s label says: {milky}.`,
+          `Whether there’s a preservative. Check the inactive ingredients; Quell contains none.`,
+          `How often the directions say to use it. Quell’s read: {directions}.`,
+          `Bottle or single-use vials, and the size. Quell is a {size} bottle.`,
+          `Any caution that applies to you. Quell’s label says: {warnings}.`,
+        ],
+      },
+      {
+        p: `Comparing those lines side by side tells you more than the front of the box. Our guide to [comparing two eye drop labels](/guides/how-to-compare-two-eye-drop-labels) shows how.`,
       },
       { h: 'Over-the-counter vs prescription eye drops' },
       {
@@ -902,6 +923,10 @@ export const DAILY_20261111_E: Guide[] = [
           `Read the return terms. Here, it’s {returns}.`,
         ],
       },
+      { h: 'Where to buy OTC eye drops' },
+      {
+        p: `Drugstores, supermarkets, big-box stores and online shops all sell over-the-counter eye drops. In a store, the pharmacist is a useful free resource even though you don’t need a prescription; you can ask them to compare two boxes with you. Online, buy from the maker’s own site or a retailer you know, and make sure the product page shows the complete Drug Facts panel. Quell is sold on quelldrop.com, ships from Brentwood, Tennessee, to US addresses, and checkout works as a guest. If a deal looks too good, our guide to [spotting a fake eye drop website](/guides/how-to-spot-a-fake-eye-drop-website) lists warning signs.`,
+      },
       { h: 'What OTC doesn’t mean' },
       {
         p: `Nonprescription doesn’t mean a drop is right for everyone or every situation. The label still has warnings, and Quell’s include {warnings}. The label is also silent on contact lenses, children and use with other drops, so those questions belong with your eye doctor or pharmacist. And if symptoms persist, the label sets the limit: {stopUse}`,
@@ -919,6 +944,14 @@ export const DAILY_20261111_E: Guide[] = [
       {
         q: 'Is glycerin an OTC eye drop ingredient?',
         a: `Yes. Glycerin, also written glycerol, is a familiar lubricant in drops sold over the counter. Quell’s label lists {glycerol} as one of its actives.`,
+      },
+      {
+        q: 'What does OTC mean on eye drops?',
+        a: `It stands for over the counter: the drop is sold for you to choose and use by following its label, without a prescription. Every OTC eye drop carries a Drug Facts panel on the box.`,
+      },
+      {
+        q: 'What are the over-the-counter eye drops for dry eyes?',
+        a: `Lubricating drops, often sold as artificial tears, plus thicker gels and ointments. Compare their active ingredients, whether they contain an oil or a preservative, and how often the directions say to use them.`,
       },
     ],
   },

@@ -22,7 +22,7 @@ export const DAILY_20261112_A: Guide[] = [
     addedOn: '2026-11-12',
     body: [
       {
-        p: `Dry eye relief in Camarillo starts with knowing which air is doing the drying. NOAA’s normals for Camarillo Airport show barely half an inch of rain from May through September, and Santa Ana winds push hot, dry air toward the coast in fall and winter. Keeping wind and vents off your face, blinking fully at screens and using a lubricating drop exactly as labeled all help. Anything beyond everyday dryness is a job for an eye doctor.`,
+        p: `Dry eye relief in Camarillo means handling two kinds of dry air: a nearly rainless summer, with barely half an inch of rain from May through September in NOAA’s normals for Camarillo Airport, and Santa Ana winds that push hot, dry air toward the coast in fall and winter. Keep wind and vents off your face, blink fully at screens, and use a lubricating drop exactly as labeled. When dry eyes keep coming back, a Ventura County eye doctor can find the cause and decide what to do.`,
       },
       { h: 'Camarillo’s weather by NOAA’s numbers' },
       {
@@ -91,6 +91,27 @@ export const DAILY_20261112_A: Guide[] = [
       {
         p: `A dry climate doesn’t change the directions. If one drop three times a day doesn’t feel like enough during a windy stretch, that’s worth raising with your eye doctor instead of adding more. Store the bottle as the label says, {storage}. A car parked in a sunny Camarillo lot in September can get far hotter than that, so keep the bottle in a bag you carry inside.`,
       },
+      { h: 'Looking for dry eye help in Camarillo?' },
+      {
+        p: `Help for dry eyes in Camarillo comes in two parts, and it’s worth knowing which one you need. Everyday relief happens at home and at work: moving vents, shielding your eyes from Santa Ana wind and field dust, taking screen breaks, and using a lubricating drop as its label directs. Finding out why your eyes stay dry is different. That takes an eye exam with an optometrist or ophthalmologist, who can look at the eye’s surface and the tear film directly and decide what to do. A drop can make a windy week easier, but it can’t tell you what’s behind it. Quell doesn’t refer to or make claims about any local clinic; your own eye doctor or your insurer’s directory is the place to start.`,
+      },
+      { h: 'When dry eyes keep coming back in Camarillo' },
+      {
+        p: `Camarillo’s own calendar offers a useful test. January and February are the airport’s wettest months, at 2.85 and 2.90 inches in NOAA’s normals, and the offshore winds come and go. If your eyes feel just as dry on a calm, rainy February week as on a Santa Ana day in October, the weather probably isn’t the whole story. Dryness that follows you through the wet months, keeps you from reading or driving comfortably, or affects one eye more than the other deserves an appointment rather than another season of waiting. Our list of [eye symptoms that need a doctor](/guides/eye-symptoms-that-need-a-doctor) covers the signs that shouldn’t wait.`,
+      },
+      { h: 'What to bring to an eye appointment' },
+      {
+        list: [
+          `A week or two of notes: when your eyes felt dry, where you were, and whether the wind was offshore.`,
+          `Roughly how many hours a day you spend at a screen or behind the wheel.`,
+          `Any drops you use, in their boxes, so the doctor can read the labels.`,
+          `A list of other medicines you take, prescription and over-the-counter.`,
+          `Whether you wear contact lenses, and how long each day.`,
+        ],
+      },
+      {
+        p: `Our guide to [taking your eye drop label to a doctor visit](/guides/taking-your-eye-drop-label-to-a-doctor-visit) explains which parts of the box are most useful to show.`,
+      },
       { h: 'Ordering Quell to Camarillo' },
       {
         p: `Quell ships from Brentwood, Tennessee, to Ventura County addresses for {shipping} per order, and shipping is free at {freeBottles} or more bottles. No delivery date is promised, so order before your current bottle runs low. You can check out as a guest. The [Camarillo page](/eye-drops/camarillo-ca) covers local delivery details, and the [California page](/eye-drops/state/california) lists other cities in the state.`,
@@ -112,6 +133,14 @@ export const DAILY_20261112_A: Guide[] = [
       {
         q: 'How much rain does Camarillo get a year?',
         a: `NOAA’s 1991 to 2020 normals for Camarillo Airport list 12.01 inches a year. January and February are the wettest months, and the August normal is zero.`,
+      },
+      {
+        q: 'What helps dry eyes in Camarillo on a windy day?',
+        a: `Wraparound sunglasses outdoors, car air on recirculate with the vents pointed away from your face, windows shut at night while the wind runs, and a lubricating drop used as its label directs.`,
+      },
+      {
+        q: 'Who should I see in Camarillo for dry eyes that won’t go away?',
+        a: `An optometrist or ophthalmologist, who can examine your eyes, find the cause and decide what to do. Bring notes on when your eyes feel dry and the boxes of any drops you use.`,
       },
       {
         q: 'Can I get Quell delivered in Camarillo?',

@@ -1331,3 +1331,132 @@ build time and deployment count.
     quelldrop.com 200.
   - *(This entry was written after the push and is committed with the next
     run.)*
+
+---
+
+## 2026-11-27 — sixteenth daily run
+
+- **Started 14:43 local** (later than the 11 a.m. slot); no lock was
+  present. **No run happened on 2026-11-26** (Thanksgiving): there is no
+  11-26 file and no log entry, so that day has 0 pages.
+- **Published: 100 guides + 0 city pages = 100.**
+  - By category: local 20, using 16, seasonal 15, choosing 13, ordering 13,
+    formula 6, label 6, shipping 6, returns 5.
+  - Totals after this run: 1,616 guides (1,477 from the daily job).
+- **City pages:** ramp finished 11-15; nothing to add.
+- **Local guides (20).** Three come straight from Search Console export 2
+  (searched "dry eye treatment <city>"): Christiansburg VA (Christiansburg
+  coop USC00441692), Watauga TX (Fort Worth Alliance AP), Bonney Lake WA
+  (Buckley 1 NE). The other 17 come from the "matched with normals, not yet
+  used" list: Richardson, Edinburg, Baytown, Burleson, Waxahachie,
+  Greenville TX (KGVL Radio); Hollywood FL, Palm Bay, Kissimmee (Kissimmee
+  2), Bradenton (5 ESE); Tempe (ASU); Anaheim, Fremont, Redlands; Cary,
+  High Point; Longmont (2 ESE). Raw ACIS JSON in `.daily-job/acis1127/`,
+  city lists `local-<letter>-1127.txt`. VA and WA station lists were added
+  as `acis1124/list-VA.txt` and `list-WA.txt`.
+  - **Search Console cities still without a guide:** Briargate and Cordera
+    (covered inside the strengthened Colorado Springs guide instead),
+    Buckhead (Atlanta), Ocean View (ambiguous; skipped). Every other city on
+    its two lists now has a local guide.
+  - **Still matched with normals, not yet used:** Grapevine, Cleburne,
+    Alvin, Terrell TX; Miami Beach, Palm Beach Gardens, Fort Pierce, DeLand,
+    Plant City, Leesburg, Jacksonville Beach FL; Bullhead City AZ; Irvine,
+    Santa Ana, Oceanside, Victorville, Torrance, Pasadena, Vallejo,
+    Fairfield, Berkeley, Vacaville, Burbank, El Cajon, Hanford CA; Concord,
+    Greenville, Chapel Hill, Burlington NC; Lakewood, Loveland CO. Then run
+    acis-state.sh for new states (VA and WA lists now exist).
+- **STRENGTHENED (the first time this was done):**
+  - `dry-itchy-eyes-in-winter`: new first paragraph for "how to keep eyes
+    from drying out in winter", sections "Winter dry eye symptoms to notice"
+    and "How to relieve dry eyes in winter, through the day", 2 FAQs (6 now).
+  - `dry-eye-relief-in-niagara-falls`: relief-first opening naming
+    optometrists and ophthalmologists, sections on finding an eye doctor
+    there and getting the most from an appointment, 2 FAQs (6 now).
+  - `why-can-i-taste-eye-drops`: opening answers "can you taste eye drops
+    in your mouth", sections on the weird taste and on tasting right away,
+    later or not at all, 2 FAQs (6 now).
+  - `what-are-lubricating-eye-drops` (featured.ts): opening names "lubricant
+    eye drops" and their uses, 3 new sections (uses; lubricant vs.
+    lubricating; eye drops and lubricants), 3 FAQs (it had none); one em
+    dash replaced with a colon.
+  - `dry-eyes-in-colorado-springs`: new opening naming Briargate and
+    Cordera, sections for those neighborhoods, home relief and the eye
+    doctor visit, 2 FAQs (6 now). No new numbers.
+  - Also fixed 11 doubled periods after `{stopUse}` in 2026-11-12-a.ts
+    (pages printed "72 hours.."). No guide file has any left.
+  - Don't strengthen these five again before 2026-12-11. Next candidates
+    from export 2: dry-eye-relief-in-camarillo, dry-eye-relief-beverly-hills,
+    eye-drops-for-itchy-eyes, do-eye-drops-expire,
+    what-eye-drops-can-i-buy-without-a-prescription.
+- **Non-local written:** using (hockey players, dancers, TV news and
+  broadcast crews, beekeepers, service members in the field, valet
+  attendants, poultry farm workers, driving with the top down, combine and
+  tractor operators, distillery workers, window washers, solar installers,
+  concrete and masonry workers, art restorers, orchestra musicians, sim
+  racing and flight sims); seasonal (gifts for a welder, chef, pharmacist,
+  sailor or boater, scientist, artist or painter, therapist, roommate,
+  mentor; hotel room over the holidays, holiday movie marathon, holiday
+  basketball tournament, Nutcracker performance, mountain driving in
+  winter, live nativity); choosing (dry after screens, after hot yoga,
+  after skiing; normal to blink a lot, squint in the sun, keep eyes open
+  too long; OTC vs. prescription, daytime vs. nighttime, dry eye drops vs.
+  regular; what to look for on a budget, somewhere hot; before an MRI,
+  before allergy testing); ordering (suspected-fraud decline, virtual card
+  numbers, card blocked online, Christmas Day ordering, wait for Cyber
+  Monday, Christmas shipping cutoff, last week of December FSA, FSA for a
+  gift, stocking up with FSA, which email is the FSA receipt, HSA vs. FSA
+  itemized receipt, bought from a fake site, free-trial offers); shipping
+  (fraternity or sorority house, "in transit", package lockbox, new
+  construction home, December holiday rush, marina or liveaboard); returns
+  (Black Friday purchase, doctor says stop, bought the wrong drops, closing
+  your account, after a loved one passes away); formula (polysorbate 80
+  pharmacist questions, emollient drops vs. creams, light mineral oil
+  share, ingredients to avoid, how often glycerin drops, what else is in
+  preservative-free drops); label (used before reading the warnings, Drug
+  Facts before you buy, doctor's directions differ, label rubbed off, what
+  TM means, lost the box).
+- **10 strongest search phrases used:** dry eye treatment christiansburg,
+  dry eye treatment watauga tx, how to prevent dry eyes in winter (answered
+  without "prevent"), can you taste eye drops in your mouth, lubricant eye
+  drops, dry eye in briargate, card declined suspected fraud, is there a
+  christmas shipping cutoff, can i use eye drops before an mri, what
+  ingredients in eye drops should you avoid.
+- **Skipped as already answered (don't assign again):** power line workers,
+  winter wedding, Christmas caroling, shipping to a hotel, Alaska/Hawaii
+  shipping, college dorm shipping, porch theft, "why was my card declined",
+  FSA deadline / use-it-or-lose-it / grace period / carryover, receipts
+  (three exist), polysorbate 80 safety, light mineral oil (six angles),
+  safe online buying / fake sites / counterfeits / social ads / public
+  Wi-Fi, before a blood test (the fasting guide covers it), most "X vs. eye
+  drops" and "why do my eyes feel dry ..." phrasings. B and E each drafted,
+  then removed, the same two topics (temporary work housing; wrong price on
+  an order), so neither was published: both are still open.
+- **Fixed in review (10 read end to end):** ingredients to avoid (it
+  called the label's "Terminalia Chubula" "Terminalia chebula, as printed
+  on the panel": cut, now {inactives}; also cut an unsourced line calling
+  preservatives a common source of irritation, in body and FAQ). Also
+  read: Christmas shipping cutoff (no date promised; checked /terms), MRI
+  (defers to the imaging center), glycerin frequency, Watauga, service
+  members (no APO/FPO claim), light mineral oil (the half-of-the-others
+  ratio checked against DRUG_FACTS), suspected-fraud decline (Authorize.net
+  is named on /privacy), Black Friday returns ("contact us within 30 days"
+  is the wording in /terms), loved one passes away.
+- **For a human look:** Anaheim says Santa Ana winds tend to come in fall
+  and winter, and Hollywood gives hurricane season as June 1 to November
+  30, both from general knowledge; Poison Control 1-800-222-1222 from
+  memory (already on the site); Tempe's Town Lake details from tempe.gov;
+  the TM vs. registered-mark explanation and the MRI airflow line are
+  general knowledge; the FSA guides say Pub 969 doesn't settle order date
+  vs. delivery date.
+- **Checks:** full `npx vitest run --testTimeout=60000` 651/651; `npm run
+  build` 122 s locally; `tsc --noEmit` clean.
+- **Deploy:**
+  - Commit 7d31e19 built on Vercel in about 2 minutes (Ready). The push
+    also carried 5d56f2a and 2788187 (Search Console export 2, PROJECT_STATE
+    §60), which had been committed locally on 11-25 but never pushed.
+  - `guides-verify-live`: 100/100 OK.
+  - Pruning: removed quell-ihe8s8zrd with `--safe --confirm-name`, leaving 3
+    (live quell-jv3z7pvi1 + quell-otrcwovzq + quell-m1yi93rz4).
+    quelldrop.com 200.
+  - *(This entry was written after the push and is committed with the next
+    run.)*

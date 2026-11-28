@@ -389,7 +389,7 @@ export const LABEL_GUIDES: Guide[] = [
     category: 'label',
     body: [
       {
-        p: `Yes. Drug products sold in the U.S. are generally required to carry an expiration date on their packaging. Look for it on the carton and the bottle, and do not use a bottle past it.`,
+        p: `Yes, eye drops expire. Drug products sold in the U.S. are generally required to carry an expiration date on their packaging, so look for it on the carton and the bottle, and do not use a bottle past it. That date applies to sealed bottles too. Quell’s label adds two checks that apply at any time: a storage range and a Do not use line for a change in color.`,
       },
       { h: 'Two checks besides the date' },
       {
@@ -399,6 +399,18 @@ export const LABEL_GUIDES: Guide[] = [
       {
         p: `Quell’s label doesn’t give a separate use-by period once a bottle is opened. If you want guidance on how long to keep using an opened bottle, your pharmacist is the person to ask. Writing the opening date on the carton makes that conversation easier, because you will know exactly how long it has been in use.`,
       },
+      { h: 'Do eye drops expire if they’re never opened?' },
+      {
+        p: `Yes. The printed expiration date is there for the sealed bottle, not only for one in use. A carton that sat in a drawer or a first aid kit for a long time can be past its date before anyone breaks the seal. Check the date when you buy, again when you open a new bottle, and whenever you find a spare you’d forgotten about. Where to look is covered in [where is the expiration date on eye drops?](/guides/where-is-the-expiration-date-on-eye-drops)`,
+      },
+      { h: 'Do eye drops expire after 30 days?' },
+      {
+        p: `Not according to anything on Quell’s label. Its Drug Facts panel has no 30-day line and no "discard after opening" instruction; the dates that apply are the expiration date printed on the packaging and the storage range above. The only 30 days connected with a Quell order is our refund window: unopened bottles can be refunded within {returnDays} days of delivery. That’s an ordering policy, not an expiration. If another product you use has a different rule on its own label, follow that label, and ask your pharmacist if you’re unsure.`,
+      },
+      { h: 'Can you use expired eye drops?' },
+      {
+        p: `Don’t use a bottle past its printed date. The same goes for a bottle that has changed color, or one stored well outside its range, such as in a hot car or a freezing garage, even if the date hasn’t passed. If you aren’t sure whether a bottle is still usable, ask a pharmacist, and ask them how to dispose of old medicines in your area. Our guide on [whether it’s bad to use expired eye drops](/guides/is-it-bad-to-use-expired-eye-drops) goes further. If your eyes hurt or your vision changes after using any drop, stop and see a doctor.`,
+      },
       { h: 'Buying ahead' },
       {
         p: `If you order several bottles, check the dates when they arrive and open the earliest first. Keep the others sealed and within the storage range.`,
@@ -406,6 +418,20 @@ export const LABEL_GUIDES: Guide[] = [
       { h: 'Spares you won’t get to' },
       {
         p: `Unopened bottles can be refunded within {returnDays} days of delivery, with nothing to send back. [How to store eye drops](/guides/how-to-store-eye-drops) covers keeping the rest in good condition.`,
+      },
+    ],
+    faq: [
+      {
+        q: 'Do eye drops expire after opening?',
+        a: `Every bottle has a printed expiration date. Quell’s label doesn’t give a separate use-by period once a bottle is opened, so ask your pharmacist how long to keep using an opened bottle, and note the date you opened it on the carton.`,
+      },
+      {
+        q: 'Do eye drops expire after 30 days?',
+        a: `Quell’s label has no 30-day rule. Go by the expiration date on the packaging, the storage range and the color check. The 30 days you may have seen with Quell is the refund window for unopened bottles.`,
+      },
+      {
+        q: 'Can eye drops go bad before the expiration date?',
+        a: `A bottle stored outside its label’s range, or one whose color has changed, shouldn’t be used even if the date hasn’t passed. Quell’s label says: {doNotUse}. Ask a pharmacist if you’re unsure about a bottle.`,
       },
     ],
   },
