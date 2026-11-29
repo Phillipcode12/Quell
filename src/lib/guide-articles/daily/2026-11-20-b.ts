@@ -1750,12 +1750,12 @@ export const DAILY_20261120_B: Guide[] = [
     slug: 'what-happens-if-you-dont-finish-checkout',
     title: 'What happens if you don’t finish checkout?',
     description:
-      'Left the payment page before paying? Nothing is charged, your cart stays saved, and at most one reminder email follows. What happens, step by step.',
+      'Left the payment page before paying? Nothing is charged, your cart stays saved, and at most two reminder emails follow. What happens, step by step.',
     category: 'ordering',
     addedOn: '2026-11-20',
     body: [
       {
-        p: `If you leave Quell’s checkout before paying, nothing is charged. The order you started stays marked “Awaiting payment,” your cart stays saved in your browser, and you may get one email, ever, with a link that puts those bottles back in your cart on any device. You can finish later, start fresh, or ignore it. There’s no deadline, discount or follow-up series.`,
+        p: `If you leave Quell’s checkout before paying, nothing is charged. The order you started stays marked “Awaiting payment,” your cart stays saved in your browser, and you may get up to two reminder emails, a few days apart, with a link that puts those bottles back in your cart on any device. You can finish later, start fresh, or ignore it. There’s no deadline or discount, and the second email is the last.`,
       },
       { h: 'What happens when you press “Continue to payment”' },
       {
@@ -1773,12 +1773,12 @@ export const DAILY_20261120_B: Guide[] = [
           `The started order stays “Awaiting payment.” It never ships, because only paid orders are packed.`,
         ],
       },
-      { h: 'The one email you might get' },
+      { h: 'The reminder emails you might get' },
       {
-        p: `If an order is still unpaid a couple of hours after you started it, it becomes eligible for a single follow-up email with the subject “Your Quell cart is waiting for you.” The job that sends these runs once a day, so the email can land anywhere from a few hours to about a day after you left. It’s sent only for checkouts started within the past week.`,
+        p: `If an order is still unpaid a couple of hours after you started it, it becomes eligible for a follow-up email with the subject “Your Quell cart is waiting for you.” The job that sends these runs once a day, so the email can land anywhere from a few hours to about a day after you left. It’s sent only for checkouts started within the past week.`,
       },
       {
-        p: `What it says: that you didn’t complete checkout, that nothing was charged, and that your cart has been saved. It includes your order number, a “Return to your cart” button showing the total, and a line saying it’s the only email that will be sent about that order. There’s no coupon in it and no countdown. If you’ve changed your mind, you don’t need to do anything.`,
+        p: `What it says: that you didn’t complete checkout, that nothing was charged, and that your cart has been saved. It includes your order number, a “Return to your cart” button showing the total, and a line saying one more reminder will follow in a few days, and that’s all. That second email, sent a few days later, says it’s the last reminder, and it’s skipped if the same email address has started another order since. There’s no coupon in it and no countdown. If you’ve changed your mind, you don’t need to do anything.`,
       },
       {
         p: `Wondering whether an email like that is genuine? [Is this eye drop order email real?](/guides/is-this-eye-drop-order-email-real) shows what Quell’s emails look like.`,
@@ -1824,7 +1824,7 @@ export const DAILY_20261120_B: Guide[] = [
       },
       {
         q: 'Why did I get an email saying my cart is waiting?',
-        a: `You started checkout and didn’t complete payment. Quell sends one email about it, a few hours to about a day later, with a link that restores your cart. It’s the only one you’ll get for that order.`,
+        a: `You started checkout and didn’t complete payment. Quell sends a reminder a few hours to about a day later, with a link that restores your cart, and one final reminder a few days after that. Two is the most you’ll get for that order.`,
       },
       {
         q: 'Does an unpaid Quell order get canceled automatically?',

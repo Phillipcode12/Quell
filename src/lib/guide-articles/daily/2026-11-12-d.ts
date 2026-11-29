@@ -157,6 +157,9 @@ export const DAILY_20261112_D: Guide[] = [
     addedOn: '2026-11-12',
     body: [
       {
+        p: `Dry eye relief in Milford, Connecticut starts with the air and, when dryness keeps coming back, an eye doctor. Wind off Long Island Sound and furnace-dried rooms from November to April both pull moisture from the eyes. Block the wind, humidify heated rooms and use a lubricating drop as its label directs. If it persists, an optometrist or ophthalmologist in the Milford area can find the cause and decide what to do.`,
+      },
+      {
         p: `Milford sits on Long Island Sound at the mouth of the Housatonic River, and its eyes deal with two kinds of air: raw wind off the water and dry, heated air indoors from November to April. NOAA records from the airport just across the river put April’s average afternoon humidity at 54 percent, the lowest of the year. A lubricating drop such as Quell fits around that, used as its label says: {directions}.`,
       },
       { h: 'What the nearby weather station shows' },
@@ -204,6 +207,42 @@ export const DAILY_20261112_D: Guide[] = [
       {
         p: `Three drops a day can be spaced around a shoreline schedule: one in the morning before the commute, one at midday, and one in the evening when the heat is running. {tip}, so keep the cap on whenever the bottle is in a coat pocket or a beach bag.`,
       },
+      { h: 'Finding a dry eye doctor in Milford' },
+      {
+        p: `People searching for a dry eye doctor, clinic or specialist in Milford are usually looking for one of two kinds of eye doctor: an optometrist (OD) or an ophthalmologist (MD). Either can examine dry, irritated eyes, find the cause and decide what to do, and some practices list dry eye care among their services. [Optometrist or ophthalmologist?](/guides/optometrist-or-ophthalmologist) explains how the two differ. We don’t name or recommend any practice. Practical ways to find one:`,
+      },
+      {
+        list: [
+          `Search your health or vision plan’s provider directory for optometrists and ophthalmologists near Milford, and check which plan covers a medical eye visit.`,
+          `Ask your primary care doctor for a referral, especially if your plan requires one.`,
+          `When you call an office, ask whether they see patients for dryness specifically, and how soon they can book you.`,
+          `If you already have an eye doctor for glasses or contacts, start there; they know your eyes.`,
+        ],
+      },
+      {
+        p: `If the wait for an appointment is long, [dry eyes while waiting for an eye doctor appointment](/guides/dry-eyes-while-waiting-for-an-eye-doctor-appointment) covers what to do in the meantime, and which symptoms shouldn’t wait at all.`,
+      },
+      { h: 'What to bring to a dry eye appointment' },
+      {
+        list: [
+          `Notes on when your eyes feel worst: beach walks in March wind, mornings after the furnace ran, the I-95 commute, long screen days.`,
+          `Every drop you’ve used, or a photo of each label, including how often you use them.`,
+          `A list of your medicines; the doctor can say whether any matter for your eyes.`,
+          `Your glasses, and your contact lenses with their case if you wear them.`,
+        ],
+      },
+      { h: 'Questions to ask the eye doctor' },
+      {
+        list: [
+          `What do you think is behind my dryness, and is it more than the weather?`,
+          `Is it fine to keep using a lubricating drop, and how should I fit it around anything you recommend?`,
+          `Is there anything about my home, work or screens I should change?`,
+          `Which symptoms should bring me back sooner, and when should we follow up?`,
+        ],
+      },
+      {
+        p: `Bringing the Quell box or the [Drug Facts page](/drug-facts) lets the doctor see exactly what you’re using. The label doesn’t cover contact lenses or use with other eye drops, so those are good questions for the visit too.`,
+      },
       { h: 'Ordering to Milford, and when to see an eye doctor' },
       {
         p: `Quell ships within the US from Brentwood, Tennessee, to Milford homes, apartments and offices alike. Standard shipping is {shipping}, and {freeBottles} bottles ship free. There’s no promised delivery date, so order before the last bottle is half empty. The [Milford page](/eye-drops/milford-ct) and the [Connecticut page](/eye-drops/state/connecticut) have local ordering details.`,
@@ -213,6 +252,14 @@ export const DAILY_20261112_D: Guide[] = [
       },
     ],
     faq: [
+      {
+        q: 'How do I find a dry eye doctor in Milford, CT?',
+        a: 'Look for an optometrist or ophthalmologist through your health or vision plan’s directory or a referral from your primary care doctor, and ask the office whether they see patients for dryness. We don’t recommend any particular practice.',
+      },
+      {
+        q: 'What should I bring to a dry eye appointment in Connecticut?',
+        a: 'Notes on when your eyes feel worst, every drop you’ve used or a photo of its label, a list of your medicines, and your glasses or contact lenses. That helps the doctor find the cause.',
+      },
       {
         q: 'Where can I find dry eye relief in Milford, CT?',
         a: 'For everyday dryness, lubricating drops such as Quell can be ordered online and shipped to any Milford address. For eye symptoms that persist, a local eye doctor is the right place to start.',

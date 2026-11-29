@@ -361,6 +361,11 @@ export const DAILY_20261112_C: Guide[] = [
    * - https://www.nps.gov/chat/planyourvisit/index.htm (48 miles of river; 15 land units;
    *   park address 1978 Island Ford Parkway, Sandy Springs, GA 30350)
    * Dropped: office square footage on GA-400 (no official figure checked).
+   * Strengthened 2026-11-29:
+   * - https://www.citysprings.com/ (City Springs: a downtown district in Sandy Springs,
+   *   less than a mile north of I-285, 1 Galambos Way; Byers Theatre at the Sandy Springs
+   *   Performing Arts Center; City Green, a four-acre park; seasonal ice skating and concerts.
+   *   The page does not call it a civic center, so this guide doesn't either.)
    */
   {
     slug: 'dry-eye-relief-sandy-springs-ga',
@@ -371,7 +376,7 @@ export const DAILY_20261112_C: Guide[] = [
     addedOn: '2026-11-12',
     body: [
       {
-        p: `In Sandy Springs, dry eyes usually come from indoor air, not the weather: long workdays in air-conditioned towers along GA-400, cold office vents and hours at a screen. Spring afternoons are also drier than people expect. Relief comes from steering vents away from your face, taking screen breaks and using a lubricating eye drop as labeled. When dryness lingers, an eye doctor is the person to work out why.`,
+        p: `Dry eye relief in Sandy Springs starts with the indoor air, whether you work near City Springs or in the towers along GA-400: air conditioning much of the year, cold office vents and hours at a screen. Spring afternoons are drier than people expect, too. Steer vents away from your face, take screen breaks and use a lubricating eye drop as labeled. If dryness keeps coming back, an optometrist or ophthalmologist in Sandy Springs can find the cause and decide what to do.`,
       },
       { h: 'Atlanta-area air: muggy mornings, drier afternoons' },
       {
@@ -428,6 +433,10 @@ export const DAILY_20261112_C: Guide[] = [
           `Wash or sanitize your hands before using a drop after handling a paddle or fishing line.`,
         ],
       },
+      { h: 'Evenings and weekends at City Springs' },
+      {
+        p: `City Springs is the downtown district less than a mile north of I-285, home to the Byers Theatre at the Sandy Springs Performing Arts Center and City Green, a four-acre park. A show inside means a couple of hours in a cooled or heated theater watching a bright stage, so look away from the lights between scenes and blink fully. Outdoor concerts on the green and seasonal ice skating put you in moving air instead: wraparound sunglasses help on a breezy spring evening, and on a cold winter night a few slow blinks after you step back indoors let your eyes settle.`,
+      },
       { h: 'How Quell fits in' },
       {
         p: `Quell is an over-the-counter lubricating eye drop. The label’s Uses line reads: {uses}. Its directions are {directions}. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss, which matters most in dry, moving air like an air-conditioned office.`,
@@ -438,6 +447,23 @@ export const DAILY_20261112_C: Guide[] = [
       { h: 'When to see an eye doctor in north Fulton' },
       {
         p: `If dryness keeps returning even after you’ve fixed the vents and taken breaks, or if your eyes hurt or your vision changes, book an exam with an optometrist or ophthalmologist. Finding out what’s behind it and deciding what to do are their call. The label’s limit for over-the-counter use is clear: {stopUse}`,
+      },
+      { h: 'Finding a dry eye doctor in Sandy Springs' },
+      {
+        p: `People search for a dry eye specialist or clinic, but the first step is simpler: book an exam with an optometrist or ophthalmologist. Both examine the eye’s surface and the tear film. Optometrists handle most routine eye care, and ophthalmologists are medical doctors who also perform surgery; [this guide explains the difference](/guides/optometrist-or-ophthalmologist). When you call an office in Sandy Springs or nearby in north Fulton, say that dryness is the reason for the visit, so they set aside time for it. Finding the cause and deciding what to do are the doctor’s job, not something a drop or a website can settle.`,
+      },
+      { h: 'What to bring and what to ask' },
+      {
+        list: [
+          `Every eye drop you use, or a photo of each label, including Quell if you use it.`,
+          `A short note of when your eyes feel worst: at the office, in the car, in spring, after screens.`,
+          `Your glasses or contact lenses, and how many hours a day you wear contacts.`,
+          `A list of your medicines, since the doctor will want the whole picture.`,
+          `Questions: what seems to be causing the dryness, what you can change at work and at home, and when to come back.`,
+        ],
+      },
+      {
+        p: `[Questions to ask your eye doctor](/guides/questions-to-ask-your-eye-doctor) has a longer list, and the [self-check](/self-check) can help you put your symptoms into words before the visit, though it’s not a diagnosis.`,
       },
       { h: 'Ordering Quell to Sandy Springs' },
       {
@@ -452,6 +478,14 @@ export const DAILY_20261112_C: Guide[] = [
       {
         q: 'What is the least humid month in Atlanta?',
         a: `By NOAA’s humidity table for Atlanta, April has the lowest average afternoon relative humidity, at about 49 percent, compared with about 55 percent across the whole year.`,
+      },
+      {
+        q: 'How do I find a dry eye doctor in Sandy Springs?',
+        a: `Book an exam with an optometrist or ophthalmologist in Sandy Springs or nearby in north Fulton, and say dryness is the reason for the visit. Bring your eye drops and a note of when your eyes feel worst.`,
+      },
+      {
+        q: 'Is City Springs in Sandy Springs?',
+        a: `Yes. City Springs is Sandy Springs’ downtown district, less than a mile north of I-285, with the Sandy Springs Performing Arts Center and the City Green park.`,
       },
       {
         q: 'Can I get dry eye relief in Sandy Springs without a prescription?',

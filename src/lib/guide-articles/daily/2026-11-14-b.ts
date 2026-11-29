@@ -25,7 +25,7 @@ export const DAILY_20261114_B: Guide[] = [
     addedOn: '2026-11-14',
     body: [
       {
-        p: `Dry eye relief in Honolulu starts with the air that actually touches your eyes: steady trade winds outdoors and air conditioning indoors, both of which speed up tear evaporation even though the island feels humid. Keep vents and fans off your face, wear wraparound sunglasses at the beach, blink fully at screens, and use a lubricating drop exactly as labeled. Pain or blurred vision means seeing an eye doctor.`,
+        p: `Dry eye relief in Honolulu, and anywhere on Oahu, starts with the air that actually touches your eyes: steady trade winds outdoors and air conditioning indoors, both of which speed up tear evaporation even though the island feels humid. Keep vents and fans off your face, wear wraparound sunglasses at the beach, and use a lubricating drop exactly as labeled. For dryness that keeps coming back, pain or blurred vision, see an eye doctor on Oahu.`,
       },
       { h: 'What NOAA records at Honolulu’s airport' },
       {
@@ -90,6 +90,22 @@ export const DAILY_20261114_B: Guide[] = [
       {
         p: `Quell ships within the United States from Brentwood, Tennessee, and Hawaii addresses are included. Shipping is {shipping}, orders of {freeBottles} or more bottles ship free, and no delivery date is promised, so it’s sensible to reorder before you’re down to the last bottle. Our guide to [shipping eye drops to Alaska or Hawaii](/guides/shipping-eye-drops-to-alaska-or-hawaii) covers the details, and the [Honolulu page](/eye-drops/honolulu-hi) and [Hawaii page](/eye-drops/state/hawaii) have more for local buyers.`,
       },
+      { h: 'Finding a dry eye specialist on Oahu' },
+      {
+        p: `Honolulu is on Oahu. When people search for a dry eye specialist, they usually mean an eye doctor who sees a lot of patients with dry, irritated eyes. Both kinds of eye doctor can examine you for it: optometrists, who handle eye exams and many everyday eye problems, and ophthalmologists, who are medical doctors and surgeons. Our guide to [choosing between an optometrist and an ophthalmologist](/guides/optometrist-or-ophthalmologist) explains the difference.`,
+      },
+      {
+        p: `To find one, ask your eye doctor or primary care doctor for a referral, or check your plan’s directory, and ask each office whether the doctor often sees dry eyes. We don’t name or rate clinics or doctors; finding the cause of your dryness, and deciding what to do about it, is their job.`,
+      },
+      { h: 'What to bring to an eye appointment in Honolulu' },
+      {
+        list: [
+          `The eye drops you use, or a photo of their labels, including Quell’s carton if you use it.`,
+          `A short note of when your eyes feel worst: a windy afternoon on the lanai, hours in an air-conditioned office, or the morning after a fan ran all night.`,
+          `A list of your medicines, including ones you take by mouth.`,
+          `Your glasses, and your contact lenses and their case if you wear them.`,
+        ],
+      },
       { h: 'Signs it’s more than island air' },
       {
         p: `A drop is meant for everyday dryness and irritation. Working out the cause of discomfort that keeps coming back, and what to do about it, belongs to an eye doctor. The label spells out when to stop: {stopUse}`,
@@ -110,6 +126,10 @@ export const DAILY_20261114_B: Guide[] = [
       {
         q: 'How much rain does Honolulu get a year?',
         a: `NOAA’s 1991 to 2020 normals put Honolulu’s airport at 16.41 inches a year, spread over roughly 89 days. June is the driest month and March the wettest.`,
+      },
+      {
+        q: 'How do I find a dry eye specialist on Oahu?',
+        a: `Ask your current eye doctor or primary care doctor for a referral, or check your plan’s directory for optometrists and ophthalmologists on Oahu. When you call, ask whether the doctor regularly sees patients for dry eyes.`,
       },
       {
         q: 'Can I get Quell eye drops shipped to Honolulu?',

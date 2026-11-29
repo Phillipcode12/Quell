@@ -1460,3 +1460,102 @@ build time and deployment count.
     quelldrop.com 200.
   - *(This entry was written after the push and is committed with the next
     run.)*
+
+---
+
+## 2026-11-28 — seventeenth daily run
+
+- **Started 12:28 local** (later than the 11 a.m. slot); no lock was present.
+- **Published: 100 guides + 0 city pages = 100.**
+  - By category: local 20, using 16, seasonal 15, choosing 13, ordering 13,
+    formula 6, label 6, shipping 6, returns 5.
+  - Totals after this run: 1,716 guides (1,577 from the daily job).
+- **City pages:** ramp finished 11-15; nothing to add.
+- **Local guides (20)**, all from the "matched with normals, not yet used"
+  list: Grapevine (Grapevine Dam), Cleburne, Alvin, Terrell (Municipal AP)
+  TX; Miami Beach, Palm Beach Gardens, Fort Pierce (St. Lucie County Intl
+  AP), DeLand (1 SSE), Plant City FL; Bullhead City AZ; Irvine (Irvine
+  Ranch), Santa Ana (John Wayne AP), Oceanside (Municipal AP), Victorville,
+  Torrance (Airport), Pasadena, Berkeley CA; Concord, Chapel Hill (Williams
+  AP) NC; Loveland (2N) CO. Raw ACIS JSON (with mint) in
+  `.daily-job/acis1128/`, city lists `local-<letter>-1128.txt`.
+  - **Still matched with normals, not yet used:** Leesburg, Jacksonville
+    Beach FL; Vallejo, Fairfield, Vacaville, Burbank, El Cajon, Hanford CA;
+    Greenville, Burlington NC; Lakewood CO. After those, run acis-state.sh
+    for new states.
+  - **Search Console cities still without a guide:** Briargate and Cordera
+    (inside the Colorado Springs guide), Buckhead (Atlanta), Ocean View
+    (ambiguous).
+- **STRENGTHENED (5):**
+  - `dry-eye-relief-in-camarillo` (11-12-a): opening for "dry eye relief
+    camarillo"; sections on finding help there, dryness that keeps coming
+    back, what to bring to an appointment; 2 FAQs (6 now).
+  - `dry-eye-relief-beverly-hills` (11-12-d): opening for "eye drops beverly
+    hills"; sections on the label's irritation lines and buying OTC drops
+    there; 2 FAQs (6 now); fixed a sentence that implied the label covers
+    itching.
+  - `eye-drops-for-itchy-eyes` (choosing.ts): new opening for "eye drop for
+    itchy eyes"; sections on why dry eyes itch, what to read on a label,
+    signs it may be something else; 3 FAQs (it had none). 772 words.
+  - `do-eye-drops-expire` (label.ts): new opening; sections on unopened
+    bottles, "after 30 days" (the label has no such line) and expired
+    drops; 3 FAQs (it had none). 193 to 655 words.
+  - `what-eye-drops-can-i-buy-without-a-prescription` (11-11-e): opening on
+    what OTC drops are; sections on what OTC means, what to compare, where
+    to buy; 2 FAQs (5 now).
+  - Don't strengthen these before 2026-12-12. Next candidates from export
+    2: is-it-normal-for-vision-to-blur-after-eye-drops (27, pos 17: check
+    the rule, it may be under 20), dry-eyes-from-lack-of-sleep (22, 35),
+    dry-eye-relief-san-luis-obispo (22, 51), dry-eye-relief-milford-ct (20,
+    49), dry-eye-relief-sandy-springs-ga (20, 50), dry-eye-relief-honolulu-hi
+    (19, 34), dry-eye-relief-in-chaska (19, 43),
+    what-to-do-for-dry-eyes-besides-eye-drops (19, 67).
+- **10 strongest search phrases used:** dry eye relief camarillo, eye drops
+  beverly hills, eye drop for itchy eyes, do eye drops expire, otc eye
+  drops, what payment methods does quell accept, eye drops without
+  chemicals, what is eye drop suspension, hairspray in eyes what to do,
+  does quell contain edta.
+- **Skipped as already answered (don't assign again):** holiday lights tour
+  by car, radiator apartment, late Christmas Eve, airport layover, December
+  houseguests, presentation/public speaking, jigsaw puzzle, son- and
+  daughter-in-law gifts, gifts for someone who has everything, New Year's
+  Eve party, Christmas tree lot or farm, airport ramp workers, prepaid
+  Visa, polysorbate as lubricant, castor oil, "after an eye exam",
+  "after waking up". Sales tax dropped (the code sends no tax line, but
+  whether a buyer owes tax is state law; a public "no tax" page is
+  Phillip's call). Collisions resolved between writers: jury duty (D kept),
+  new gadgets on Christmas (dropped), car wash (E kept), delivery exception
+  (D kept), gift to yourself or them (E kept), temporary work address (C
+  kept).
+- **Removed in review and replaced:** `can-you-make-manuka-honey-eye-drops-at-home`
+  (home-remedy angle is on the skip list even when cautionary) replaced by
+  `eye-drops-without-chemicals-what-that-means`;
+  `drug-facts-vs-supplement-facts-on-eye-products` (supplements are off
+  limits) replaced by `eye-drop-suspension-vs-solution-on-the-label`.
+- **Fixed in review (11 read end to end):** contacts guide (a garbled
+  "The panel also says: If this product changes color." now introduces
+  {doNotUse} properly; the guide gives no lens directions, only "ask your
+  eye doctor"); hairspray (removed a contact-lens step and a "stings more
+  than it harms" claim); "what happens if you don't use drops" (cut an
+  invented missed-dose rule). Also read: Grapevine, Torrance, payment
+  methods, EDTA, Giving Tuesday charity, and the two replacements via their
+  writers' reports.
+- **For a human look:** Camarillo still has an old "drink water" tip
+  (hydration tips were banned later; left as is); Torrance "reaches the
+  Pacific on its western edge" and Pasadena "below the San Gabriel
+  Mountains" are general knowledge; EDTA's other label names are general
+  chemistry; the payment guide says the payment page asks for card,
+  security code and billing address (from checkout settings) and makes no
+  card-brand or debit claim; Poison Control 1-800-222-1222 from memory
+  (already on the site).
+- **Checks:** full `npx vitest run --testTimeout=60000` 651/651; `npm run
+  build` 134 s first time, 96 s after the replacements; `tsc --noEmit`
+  clean.
+- **Deploy:**
+  - Commit 3f0f668 built on Vercel in about 2 minutes (Ready).
+  - `guides-verify-live`: 100/100 OK.
+  - Pruning: removed quell-m1yi93rz4 with `--safe --confirm-name`, leaving 3
+    (live quell-1etrcbj92 + quell-jv3z7pvi1 + quell-otrcwovzq).
+    quelldrop.com 200.
+  - *(This entry was written after the push and is committed with the next
+    run.)*

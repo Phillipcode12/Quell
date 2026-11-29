@@ -137,7 +137,7 @@ export const DAILY_20261112_B: Guide[] = [
     addedOn: '2026-11-12',
     body: [
       {
-        p: `San Luis Obispo’s air swings between fog and dryness. At the Cal Poly weather station, NOAA’s 1991–2020 normals show 22.42 inches of rain a year, yet June through September together add only 0.32 inches, and September is the warmest month. Quell is a lubricating eye drop that ships to Central Coast addresses, while sorting out dryness that won’t settle is an eye doctor’s call.`,
+        p: `Dry eye relief in San Luis Obispo means planning for the afternoon. At the Cal Poly weather station, NOAA’s 1991–2020 normals show 22.42 inches of rain a year, yet June through September together add only 0.32 inches, and September is the warmest month. Wear wraparound sunglasses on breezy trails, keep vents off your face, use a lubricating drop such as Quell as its label directs, and see an eye doctor if dryness keeps coming back.`,
       },
       { h: 'What the Cal Poly and airport stations record' },
       {
@@ -190,6 +190,37 @@ export const DAILY_20261112_B: Guide[] = [
       {
         p: `Quell ships across the US from Brentwood, Tennessee, including to homes, offices and campus mailrooms in San Luis Obispo. Shipping is {shipping} per order, or free once the order reaches {freeThreshold}, which {freeBottles} bottles do. No arrival date is promised. The [San Luis Obispo page](/eye-drops/san-luis-obispo-ca) has local ordering details, and the [California page](/eye-drops/state/california) covers the rest of the state.`,
       },
+      { h: 'Chronic dry eye in San Luis Obispo: when it keeps coming back' },
+      {
+        p: `Plenty of people on the Central Coast notice dry, scratchy eyes on a bright September afternoon and feel fine again once the fog returns. Dryness that comes back week after week, or that follows you through the damp winter months as well as the rainless summer, is a different pattern. It isn’t something to keep managing on your own with drops and sunglasses. A few signs that it’s time to stop experimenting:`,
+      },
+      {
+        list: [
+          `You reach for a drop most days, in every season, not only after wind, screens or a long drive.`,
+          `You’ve switched products more than once looking for one that works.`,
+          `Your eyes feel dry even on foggy mornings, when the air outside is at its dampest.`,
+          `Dryness is starting to change what you do: shorter hikes, less reading, avoiding the car’s vents.`,
+          `It has lasted longer than the 72-hour limit in the label’s stop-use section.`,
+        ],
+      },
+      {
+        p: `None of those has to mean something serious. Together they mean the question has moved from which drop to use to why your eyes are dry, and only an eye exam can answer that. Keep a simple log for two or three weeks before the appointment: the date, the time of day it’s worst, where you were (campus, the car, a vineyard, the office) and what you used. That record is more useful to a doctor than a memory of "it’s been going on for months".`,
+      },
+      { h: 'Finding a dry eye doctor in San Luis Obispo' },
+      {
+        p: `For dryness that keeps returning, look for an optometrist or an ophthalmologist; [our guide](/guides/optometrist-or-ophthalmologist) explains how they differ and when each makes sense. Many people start with the optometrist they already see for glasses, and Cal Poly students can ask the campus health service where to go. When you call, say that your main concern is dry eyes, so the office books the right kind of visit. To get the most out of it:`,
+      },
+      {
+        list: [
+          `Bring your symptom log and the bottle, or a photo of the Drug Facts panel, of everything you’ve put in your eyes.`,
+          `Mention your screen hours, your commute and how much time you spend outdoors in the afternoon wind.`,
+          `List any medicines you take and whether you wear contact lenses.`,
+          `Ask what they think is behind the dryness, what they suggest you change, and when to come back if it doesn’t improve.`,
+        ],
+      },
+      {
+        p: `Working out the cause and deciding what to do belongs to the doctor, not to a drop or a website. [Questions to ask your eye doctor about dry eyes](/guides/questions-to-ask-your-eye-doctor) can round out your list.`,
+      },
       { h: 'When to see an eye doctor' },
       {
         p: `If dryness hangs on through the foggy weeks as well as the dry ones, or your vision changes, book a visit with an optometrist or ophthalmologist. They work out what’s causing it and what to do; a drop can’t. Quell’s label lists the signs to stop: {stopUse}`,
@@ -211,6 +242,14 @@ export const DAILY_20261112_B: Guide[] = [
       {
         q: 'Does Quell ship to San Luis Obispo?',
         a: 'Yes. Quell ships to San Luis Obispo addresses from Brentwood, Tennessee, with free shipping on orders of {freeThreshold} or more and no promised delivery date.',
+      },
+      {
+        q: 'What should I do if my dry eyes keep coming back in San Luis Obispo?',
+        a: 'Keep a two- or three-week log of when and where your eyes feel worst, then book an eye exam. Dryness that returns in every season, foggy or dry, needs a doctor to find the cause rather than another product.',
+      },
+      {
+        q: 'How do I find a dry eye doctor in San Luis Obispo?',
+        a: 'Look for an optometrist or ophthalmologist, starting with the one you see for glasses if you have one, and say dry eyes are your main concern when you call. Cal Poly students can ask the campus health service where to go.',
       },
     ],
   },

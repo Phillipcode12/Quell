@@ -642,7 +642,7 @@ export const DAILY_20261111_D: Guide[] = [
     addedOn: '2026-11-11',
     body: [
       {
-        p: `When you sleep less, you spend more hours with your eyes open, and every waking hour lets the tear film evaporate, especially in front of a screen or in dry indoor air. Tired eyes also tend to feel heavy and gritty. Lubricating drops can relieve dryness within the label’s directions, but if poor sleep is ongoing, talk to a doctor.`,
+        p: `Yes, lack of sleep can leave your eyes feeling dry. A short night adds hours with your eyes open, usually spent on screens or in heated or air-conditioned rooms, and every waking hour gives the tear film more time to evaporate. Tired eyes also tend to feel heavy and gritty. Keep vents and bright screens away from your face, use a lubricating drop within its label’s directions, and talk to a doctor if poor sleep or dryness keeps up.`,
       },
       { h: 'More waking hours, more time drying out' },
       {
@@ -680,6 +680,23 @@ export const DAILY_20261111_D: Guide[] = [
       {
         p: `Shift workers face a version of this every week. Sleeping in daylight, then working through the night under fluorescent lights and in climate-controlled air, stretches the eyes’ open hours in an unusual pattern. If that’s your schedule, tie your three drops to points in your shift rather than to the clock, so the routine stays the same whether you start at 7 a.m. or 7 p.m. A [simple eye drop log](/guides/keeping-an-eye-drop-log) makes it easier to keep count across odd hours.`,
       },
+      { h: 'How to fix dry eyes from lack of sleep' },
+      {
+        p: `The lasting answer is more sleep, and that part is between you and your doctor. For the day after a short night, these steps take the edge off the dryness:`,
+      },
+      {
+        list: [
+          `Start the morning with a few slow, complete blinks before you look at a phone.`,
+          `Lay a clean, cool washcloth over closed eyes for a few minutes if they feel puffy or heavy.`,
+          `Use the first of the label’s three doses in the morning, and save the others for the driest parts of the day.`,
+          `Sit away from heating and cooling vents at work, and keep a desk fan pointed at your chest.`,
+          `Every so often, look up from the screen at something across the room and blink fully.`,
+          `Skip the late scrolling the next evening, so one short night doesn’t turn into two.`,
+        ],
+      },
+      {
+        p: `If a full night’s rest doesn’t bring your eyes back to normal, the short sleep may not be the whole story, and an eye doctor can find the cause and decide what to do. For dryness that tracks with fatigue more than with sleep, see [why eyes feel dry when you’re tired](/guides/why-do-my-eyes-feel-dry-when-tired).`,
+      },
       { h: 'Using eye drops on a tired day' },
       {
         p: `Quell’s label lists it {uses}, and the directions are {directions}. A long day doesn’t change the number. One way to cover a day that starts early and ends late is to spread the three drops farther apart: one in the morning, one mid-afternoon, and one in the evening before the last stretch of screen time. Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss, which is what slows evaporation over those added hours.`,
@@ -690,6 +707,14 @@ export const DAILY_20261111_D: Guide[] = [
       { h: 'What the label doesn’t cover' },
       {
         p: `Quell’s label doesn’t say anything about using drops right before sleep or while sleeping. If you wake with dry eyes regularly, ask your eye doctor what to do at night rather than improvising. [Waking up with dry eyes in winter](/guides/waking-up-with-dry-eyes-in-winter) covers the bedroom side.`,
+      },
+      { h: 'Dry eyes when sleeping' },
+      {
+        p: `Some people notice dryness during the night itself, waking with eyes that feel scratchy or lids that seem stuck. The bedroom air is often part of it: a fan or a heating register blowing across the bed dries the eye surface for hours. Turn the fan down or off, angle the register away, and run a humidifier in winter, cleaned as its maker directs. If a partner has noticed your eyes don’t close fully while you sleep, or you wake with dry eyes most mornings even in a well-set-up room, tell an eye doctor. Our guide to [sleeping with a fan on](/guides/dry-eyes-when-sleeping-with-a-fan-on) has more on airflow.`,
+      },
+      { h: 'Can dry eyes keep you from sleeping?' },
+      {
+        p: `The link can run the other way too. Eyes that sting or feel gritty at bedtime make it harder to settle, and waking up to rub them breaks up the night. Putting the phone away a while before bed, dimming the room and keeping moving air off your face can make lying down more comfortable. The label doesn’t give a bedtime dose, so ask your eye doctor what to do if dryness is waking you up. Sleep problems on their own are worth raising with your primary care doctor.`,
       },
       { h: 'When to see a doctor' },
       {
@@ -712,6 +737,14 @@ export const DAILY_20261111_D: Guide[] = [
       {
         q: 'Should I put eye drops in before bed?',
         a: 'Quell’s label doesn’t address using drops at bedtime or during sleep. Ask your eye doctor if you’re thinking about a nighttime routine.',
+      },
+      {
+        q: 'How do you fix dry eyes from lack of sleep?',
+        a: 'Catching up on sleep matters most. Meanwhile, blink fully, keep vents and fans off your face, take screen breaks, and use a lubricating drop as its label directs. If a full night’s rest doesn’t help, see an eye doctor.',
+      },
+      {
+        q: 'Can dry eyes keep you awake at night?',
+        a: 'Stinging or gritty eyes can make it harder to settle and may wake you to rub them. Dim screens and keep moving air off your face at bedtime, and ask an eye doctor if dryness keeps waking you.',
       },
     ],
   },
