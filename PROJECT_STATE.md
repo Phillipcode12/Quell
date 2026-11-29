@@ -11,6 +11,9 @@ Update it when something here stops being true.
 > below predates them and some items in it are closed; where the two disagree,
 > §56 is current. The repo now lives at **`C:\dev\quell`**.
 >
+> **The daily job publishes 20 guides a day from 2026-11-29** (was 100; Phillip
+> lowered it). Its prompt is the scheduled task "Quell — 20 SEO pages a day".
+>
 > **Newest: §60 (2026-11-16 to 11-25)**: second sale, card declines recorded,
 > two cart reminders, admin login moved to phillip.moore@meibum.com, Search
 > Console export 2.
