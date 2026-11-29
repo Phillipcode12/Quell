@@ -348,7 +348,11 @@ describe('guides: length and distinctness', () => {
       }
     }
     expect(worst.score, worst.pair).toBeLessThan(0.15)
-  })
+    // A longer limit, not a weaker check (2026-11-29). With ~2,800 guides this
+    // takes ~16s, past Vitest's 5s default, so it "failed" on time alone; the
+    // daily job runs it before publishing and would have stalled. The 0.15
+    // threshold above is unchanged.
+  }, 180_000)
 })
 
 /**
