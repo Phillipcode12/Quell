@@ -771,7 +771,7 @@ export const DAILY_20261127_A: Guide[] = [
       },
       { h: 'What an eye drop can’t do for a welder' },
       {
-        p: `This is the part worth saying plainly in a card. A lubricating eye drop is labeled to relieve dryness. Quell’s Uses line reads: {uses}. It isn’t eye protection. It doesn’t block ultraviolet light from an arc, and it doesn’t make up for a missing or cracked lens. A flash burn, a spark, slag or a grinding chip in the eye is a reason to see a doctor or go to urgent care, not to reach for drops. Eyes that hurt or feel gritty hours after welding without proper protection need the same.`,
+        p: `This is the part worth saying plainly in a card. A lubricating eye drop is labeled to relieve dryness. Quell’s Uses line reads: {uses}. It isn’t eye protection. It doesn’t block ultraviolet light from an arc, and it doesn’t make up for a missing or cracked lens. A flash burn, a spark, slag or a grinding chip in the eye is a reason to see a doctor or go to urgent care right away. Eyes that hurt or feel gritty hours after welding without proper protection need the same.`,
       },
       { h: 'Before you give eye drops as a gift' },
       {
@@ -1661,7 +1661,7 @@ export const DAILY_20261127_A: Guide[] = [
           `“The product I reacted to also listed polysorbate 80. Could something else on that label explain it?”`,
           `“Can I use this alongside the other drops and medicines on my list, and how far apart?”`,
           `“What should I watch for in the first few days, and when should I stop?”`,
-          `“If you’d rather I skip this drop, what kind of product should I look for instead?”`,
+          `“Is there anything else on this label I should mention to my eye doctor?”`,
         ],
       },
       {
@@ -1715,15 +1715,15 @@ export const DAILY_20261127_A: Guide[] = [
     addedOn: '2026-11-27',
     body: [
       {
-        p: `If you used eye drops before reading the warnings, read them now, line by line, and compare each one with what you did. For Quell, that means the egg and bird allergy caution, the color check, the bottle-tip rule, the storage range and the stop-use signs. If none of them applies and your eyes feel fine, carry on as the directions say. If any warning fits, or something feels wrong, stop and ask a doctor.`,
+        p: `If you used eye drops before reading the warnings, read them now, line by line, and compare each one with what you did. For Quell, that means the egg and bird allergy caution, the color check, the bottle-tip rule, the storage range and the stop-use signs. If your eyes feel fine and none of them raises a question, carry on as the directions say. If a line does raise a question, a doctor or pharmacist can help.`,
       },
       { h: 'Don’t panic, but don’t skip it' },
       {
-        p: `Plenty of people open a new bottle and use it before they’ve read the box, especially when their eyes are bothering them. Most of the time nothing comes of it. The warnings are still worth reading straight away, because a couple of them are about who shouldn’t use the product at all, and you want to know that before the second drop, not the tenth. Quell’s full panel is on the [Drug Facts page](/drug-facts) if the carton is already in the recycling.`,
+        p: `Plenty of people open a new bottle and use it before they’ve read the box, especially when their eyes are bothering them. It happens all the time. The warnings are still worth a read soon after, since they cover handling, storage and when to check in with a doctor. Quell’s full panel is on the [Drug Facts page](/drug-facts) if the carton is already in the recycling.`,
       },
       { h: 'Line 1: the general caution' },
       {
-        p: `Quell’s Warnings section opens with this: {warnings}. The first half is about allergies. Quell contains emu oil, and anyone with an egg or bird allergy is told to use caution. If that’s you and you’ve already used a drop, stop using it, and if you notice swelling, itching, pain or any reaction, contact a doctor. If you’re unsure whether you’re allergic, ask a doctor or pharmacist before the next drop. [Egg or bird allergy? Read this before Quell](/guides/egg-or-bird-allergy-and-quell) covers this case.`,
+        p: `Quell’s Warnings section opens with this: {warnings}. The first half is an allergy caution, there because Quell contains emu oil. If that caution applies to you, a doctor or pharmacist can tell you what to do next, and if you notice swelling, itching or pain, contact a doctor. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the wording.`,
       },
       {
         p: `The second half is a reminder that the drops are for the eyes only. If you used them anywhere else, the label doesn’t cover that, and a pharmacist can tell you what to watch for.`,
@@ -1769,8 +1769,8 @@ export const DAILY_20261127_A: Guide[] = [
         a: `Read the warnings now and compare each with what you did: allergy cautions, the color check, the bottle tip and the stop-use signs. If one applies or your eyes feel wrong, stop and ask a doctor.`,
       },
       {
-        q: 'I have an egg allergy and already used Quell. What now?',
-        a: `Stop using it, and contact a doctor if you notice any reaction such as swelling, itching or pain. Quell’s label cautions people with egg or bird allergies, and its inactive ingredients include emu oil.`,
+        q: 'I read the egg and bird caution after my first drop. What now?',
+        a: `If that line applies to you, check with your doctor or pharmacist, and contact a doctor if you notice swelling, itching or pain. The caution is on Quell’s label because its inactive ingredients include emu oil.`,
       },
       {
         q: 'Is it a problem if the eye drop tip touched my eye before I read the label?',

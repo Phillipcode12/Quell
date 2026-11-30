@@ -1087,7 +1087,7 @@ export const DAILY_20261124_E: Guide[] = [
       },
       { h: 'Check the warnings for them, not for you' },
       {
-        p: `The warnings section applies to the person who’ll use the drops. Quell’s reads: {warnings}. That first part matters because one of Quell’s inactive ingredients is emu oil, and our guide on [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution. The second part means the drops go in the eyes and nowhere else. The full inactive list, if they want to check it, is: {inactives}.`,
+        p: `The warnings section applies to the person who’ll use the drops. Quell’s reads: {warnings}. The first part relates to emu oil, one of Quell’s inactive ingredients, and our guide on [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution. The second part means the drops go in the eyes and nowhere else. The full inactive list, if they want to check it, is: {inactives}.`,
       },
       { h: 'Can they follow the directions?' },
       {
@@ -1621,7 +1621,7 @@ export const DAILY_20261124_E: Guide[] = [
       },
       { h: 'Oil and the egg or bird caution' },
       {
-        p: `Emu oil comes from the emu, a bird, and the label’s warnings reflect that: {warnings}. If you have an egg or bird allergy, talk to a doctor or pharmacist before trying Quell. Our guide on [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) covers this in more detail.`,
+        p: `Emu oil comes from the emu, a bird, and the label’s warnings reflect that: {warnings}. If that line applies to you, a doctor or pharmacist can help. Our guide on [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) covers this in more detail.`,
       },
       { h: 'Using an oil-containing drop' },
       {
@@ -1709,7 +1709,7 @@ export const DAILY_20261124_E: Guide[] = [
       },
       { h: 'The warnings, which are about allergies of a different kind' },
       {
-        p: `Quell’s label does mention allergies, but not as something it relieves. The warnings read: {warnings}. That caution is about the product itself: one of its inactive ingredients is emu oil, from a bird. If you have an egg or bird allergy, talk to a doctor or pharmacist before using it.`,
+        p: `Quell’s label does mention allergies, but not as something it relieves. The warnings read: {warnings}. That caution is about the product itself: one of its inactive ingredients is emu oil, from a bird. Anyone that applies to can ask a doctor or pharmacist about it.`,
       },
       { h: 'When itching or irritation needs a doctor' },
       {

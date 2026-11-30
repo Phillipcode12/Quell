@@ -672,7 +672,7 @@ export const DAILY_20261122_E: Guide[] = [
       },
       { h: 'Before your first bottle' },
       {
-        p: `Whatever day you order, read the caution on the label first: {warnings}. The directions are: {directions}. The full panel is on the [Drug Facts page](/drug-facts), and you can read it before you buy.`,
+        p: `Whatever day you order, the full label is there to read. Its caution line: {warnings}. The directions are: {directions}. The full panel is on the [Drug Facts page](/drug-facts), and you can read it before you buy.`,
       },
     ],
     faq: [
@@ -936,7 +936,7 @@ export const DAILY_20261122_E: Guide[] = [
         p: `People sometimes ask how to tell whether ongoing irritation comes from dry air or from the drops themselves. On your own, you often can’t, and the label doesn’t ask you to work it out. It handles both the same way: if irritation continues, stop and ask a doctor. That keeps the decision simple when you’re uncomfortable and unsure.`,
       },
       {
-        p: `One label line is worth checking before you even start: {warnings}. Quell contains emu oil, so anyone with an egg or bird allergy should read [this guide](/guides/egg-or-bird-allergy-and-quell) before trying it.`,
+        p: `Another label line sits in the Warnings section: {warnings}. It relates to Quell’s emu oil, and [this guide](/guides/egg-or-bird-allergy-and-quell) explains it.`,
       },
       { h: 'Reading the rest of the panel in the same spirit' },
       {
@@ -1949,7 +1949,7 @@ export const DAILY_20261122_E: Guide[] = [
       },
       {
         list: [
-          `Check the caution first: {warnings}. If you don’t know whether they have an egg or bird allergy, ask before you order.`,
+          `The label’s caution: {warnings}. A note in the card pointing to the Drug Facts page lets them read it all.`,
           `If an eye doctor prescribes their eye drops, they should ask that doctor before adding another product.`,
           `The label doesn’t give directions for contact lens wearers, so a lens wearer should ask their eye doctor first.`,
           `The label describes the solution as {milky}, so a word in the card about the color saves them a surprise.`,

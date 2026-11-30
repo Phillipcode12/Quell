@@ -895,7 +895,7 @@ export const DAILY_20261112_E: Guide[] = [
     addedOn: '2026-11-12',
     body: [
       {
-        p: `Eye drops can work as a Secret Santa gift if the person you drew has mentioned dry or tired eyes, and if you add something more festive alongside. Without that hint, a health product can come across as a comment on how they look. Check the price against your group’s limit, and since you can’t ask about allergies without giving yourself away, include a note pointing to the label.`,
+        p: `Eye drops can work as a Secret Santa gift if the person you drew has mentioned dry or tired eyes, and if you add something more festive alongside. Without that hint, a health product can come across as a comment on how they look. Check the price against your group’s limit, and include a note pointing to the label so they can read it at their own pace.`,
       },
       { h: 'Secret Santa is a different kind of gift' },
       {
@@ -913,18 +913,18 @@ export const DAILY_20261112_E: Guide[] = [
           `It’s one item in a small themed bundle, not the whole gift.`,
         ],
       },
-      { h: 'When it lands badly' },
+      { h: 'When another gift may fit better' },
       {
         list: [
           `You don’t know them, and picked it because they “look tired.” That’s how they’ll read it.`,
           `The exchange is a White Elephant or Yankee Swap, where gifts get stolen and could end up with someone who has no use for drops.`,
-          `They wear contact lenses. Quell’s label doesn’t cover lenses, so it may sit unused.`,
+          `They wear contact lenses. Quell’s label doesn’t give directions for lenses, and that’s a question for their eye doctor, which is hard to ask anonymously.`,
           `They’re under a doctor’s care for their eyes and already have prescribed drops. Adding another product is a question for their doctor.`,
         ],
       },
-      { h: 'The allergy problem with anonymous gifts' },
+      { h: 'Pointing them to the label' },
       {
-        p: `Quell’s label carries this caution: {warnings}. The formula contains emu oil. With a family gift you’d just ask. With a Secret Santa, asking “do you have an egg or bird allergy?” gives the game away. Two ways around it:`,
+        p: `Quell’s label carries this caution: {warnings}. The formula contains emu oil, which explains that line. With a family gift you’d mention it in passing. With a Secret Santa, two small steps keep the surprise:`,
       },
       {
         list: [
@@ -933,7 +933,7 @@ export const DAILY_20261112_E: Guide[] = [
         ],
       },
       {
-        p: `[Egg or bird allergy? Read this before Quell](/guides/egg-or-bird-allergy-and-quell) explains the label wording, if you want to read it yourself before deciding.`,
+        p: `[Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the label wording if you’d like to read it yourself.`,
       },
       { h: 'Staying under the spending limit' },
       {
@@ -963,9 +963,9 @@ export const DAILY_20261112_E: Guide[] = [
       {
         p: `Keep the wrapped gift at room temperature until the party. The label says {storage}, and a car trunk in December, or a box left in a cold lobby over the weekend, can fall below that.`,
       },
-      { h: 'If it isn’t wanted' },
+      { h: 'If they’d like something else' },
       {
-        p: `Unopened bottles can be refunded within {returnDays} days of delivery without being sent back, but the refund goes to the person who paid, which is you. Since the recipient can’t do that anonymously, a short note like “happy to swap it for something else” gives them a way out. [What if they don’t want the gift?](/guides/if-a-gift-of-quell-is-not-wanted) has more.`,
+        p: `Unopened bottles can be refunded within {returnDays} days of delivery without being sent back, but the refund goes to the person who paid, which is you. Since the recipient can’t do that anonymously, a short note like “happy to swap it for something else” keeps things easy for them. [What if they don’t want the gift?](/guides/if-a-gift-of-quell-is-not-wanted) has more.`,
       },
     ],
     faq: [
@@ -979,7 +979,7 @@ export const DAILY_20261112_E: Guide[] = [
       },
       {
         q: 'Are eye drops okay for a White Elephant exchange?',
-        a: `They’re a poor fit, because gifts in a White Elephant or Yankee Swap get traded and may end up with someone who wears contacts, has an allergy or just doesn’t need them.`,
+        a: `A swap game is a tricky fit, because gifts in a White Elephant or Yankee Swap get traded and may land with someone who doesn’t need drops. A practical exchange where you know the recipient suits them better.`,
       },
       {
         q: 'Can I get Quell in time for an office gift exchange?',
@@ -1416,7 +1416,7 @@ export const DAILY_20261112_E: Guide[] = [
       {
         p: `On the day of an appointment, the technician will usually want clean, dry, product-free lashes and lids. Ask ahead whether you should skip drops that morning or how long before the appointment to use them. If your eyes are dry enough that lying with them closed for an hour is uncomfortable, mention it when you book; the technician may want you to talk to an eye doctor first.`,
       },
-      { h: 'Eye drops burn after eyelash extensions' },
+      { h: 'If your eyes burn after a lash appointment' },
       {
         p: `Some people notice stinging, watering or irritation after a lash appointment, and then notice it again when they use drops. A lubricating drop isn’t designed for a reaction to adhesive fumes or products, and Quell’s label doesn’t cover that situation. If your eyes burn, swell, itch badly or look different after an appointment, contact your technician and see an eye doctor promptly. Don’t keep putting drops in to manage it. The label is direct about when to stop: {stopUse}`,
       },
@@ -1448,7 +1448,7 @@ export const DAILY_20261112_E: Guide[] = [
         a: `The Quell label doesn’t address extensions. Because Quell contains oils, ask your lash technician whether oil-based drops are okay with the adhesive they used, and when you can start using them.`,
       },
       {
-        q: 'Are oil-based eye drops bad for lash extensions?',
+        q: 'Can I use oil-based eye drops with lash extensions?',
         a: `It depends on the adhesive and the salon’s aftercare advice. Ask your technician directly whether oil-based products near the lash line are okay for your set.`,
       },
       {

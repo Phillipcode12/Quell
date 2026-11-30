@@ -429,7 +429,7 @@ export const DAILY_20261127_D: Guide[] = [
       },
       { h: 'Cooking, mashing and steam' },
       {
-        p: `Steam feels wet, so it seems an odd thing to blame. But the cook and mash area runs hot, and stepping from the steam into a cooler, drier hallway or out onto the dock changes the air around your eyes in seconds. A face held over a hot vessel also tends to squint. Keep your face back from open vents and lids, and give your eyes a few full blinks after you step away. Steam or hot liquid that reaches the eye is a burn risk and belongs to urgent care, not to a lubricating drop.`,
+        p: `Steam feels wet, so it seems an odd thing to blame. But the cook and mash area runs hot, and stepping from the steam into a cooler, drier hallway or out onto the dock changes the air around your eyes in seconds. A face held over a hot vessel also tends to squint. Keep your face back from open vents and lids, and give your eyes a few full blinks after you step away. Steam or hot liquid that reaches the eye is a burn risk, so head to urgent care right away.`,
       },
       { h: 'The still room' },
       {
@@ -711,7 +711,7 @@ export const DAILY_20261127_D: Guide[] = [
       },
       { h: 'Using a lubricating drop on the job' },
       {
-        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. The label’s Uses: {uses}. Its directions: {directions}. Use it with clean hands, away from dust, on a break, in the cab or at home. Before you open it, get the dust off your face and fingers, and follow the label’s line: {tip}. If you aren’t sure what’s in your eye, or it hurts, skip the drop and get it checked. The full label is on the [Drug Facts page](/drug-facts).`,
+        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. The label’s Uses: {uses}. Its directions: {directions}. Use it with clean hands, away from dust, on a break, in the cab or at home. Before you open it, get the dust off your face and fingers, and follow the label’s line: {tip}. If something may be in your eye, or it hurts, get it checked first; the drop is for everyday dryness. The full label is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'Getting drops to the jobsite' },
       {
@@ -789,7 +789,7 @@ export const DAILY_20261127_D: Guide[] = [
         p: `They can be, as a small extra tucked in with something else, for an artist who has mentioned dry or tired eyes after a long session. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label gives the Uses as: {uses}. The directions: {directions}. It comes as a {size} bottle.`,
       },
       {
-        p: `Read the caution on the label before you buy, because it applies to the person receiving it: {warnings}. Quell contains emu oil, and if you don’t know whether they have an egg or bird allergy, a different gift is the safer choice. Our [egg or bird allergy guide](/guides/egg-or-bird-allergy-and-quell) explains the caution.`,
+        p: `The label’s caution line reads: {warnings}. It relates to the emu oil in the formula, and a gift note pointing to our [egg or bird allergy guide](/guides/egg-or-bird-allergy-and-quell) lets your artist read the details for themselves.`,
       },
       { h: 'Solvents, splashes and the studio sink' },
       {
@@ -815,7 +815,7 @@ export const DAILY_20261127_D: Guide[] = [
       },
       {
         q: 'Are eye drops a good gift for an artist?',
-        a: `As a small extra for someone who has mentioned dry eyes after painting, they can be. Check the label’s caution about egg or bird allergies before buying Quell.`,
+        a: `As a small extra for someone who has mentioned dry eyes after painting, they can be. Quell’s small bottle tucks in easily beside brushes or a sketchbook.`,
       },
       {
         q: 'What should a painter do if solvent splashes in their eye?',
@@ -870,7 +870,7 @@ export const DAILY_20261127_D: Guide[] = [
         p: `For a colleague, friend or family member who has mentioned dry eyes after back-to-back sessions, a lubricating eye drop is a practical extra. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. The label lists the Uses as: {uses}. Its directions: {directions}. That schedule can sit before the first session, at lunch and at the end of the day.`,
       },
       {
-        p: `Before giving it, read the label’s caution, which applies to the person who will use it: {warnings}. If you aren’t sure whether they have an egg or bird allergy, pick something else from the lists above.`,
+        p: `The label includes this caution for the person who will use it: {warnings}. If that line applies to them, their doctor or pharmacist can help, and a card that mentions the [Drug Facts page](/drug-facts) lets them read every line.`,
       },
       { h: 'If you’re a client' },
       {
@@ -1524,7 +1524,7 @@ export const DAILY_20261127_D: Guide[] = [
       },
       { h: 'Start with the warnings section' },
       {
-        p: `Every OTC drug label has a Warnings section, and that’s where a maker tells you who should take care. It’s the most direct answer to “should I avoid this?” Quell’s reads: {warnings}. That caution exists because of what’s in the bottle, so if you have an egg or bird allergy, it’s the first line to take seriously. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains it.`,
+        p: `Every OTC drug label has a Warnings section, and that’s where a maker tells you who should take care. It’s the most direct answer to “should I avoid this?” Quell’s reads: {warnings}. That line relates to emu oil, one of its inactive ingredients, and if it applies to you, your doctor or pharmacist can help you read it. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains it.`,
       },
       { h: 'Read both ingredient lists' },
       {
@@ -1541,7 +1541,7 @@ export const DAILY_20261127_D: Guide[] = [
       },
       { h: 'Natural ingredients count, too' },
       {
-        p: `“Natural” doesn’t mean nobody reacts to it. Honey, plant extracts and animal-derived oils can all be a problem for someone with the matching allergy. Quell lists manuka honey and emu oil among its inactive ingredients, along with a plant extract; the full list is {inactives}. If you’re allergic to honey or to bird products, read [manuka honey in eye drops](/guides/manuka-honey-in-eye-drops) and [emu oil in eye drops](/guides/emu-oil-in-eye-drops) before buying.`,
+        p: `“Natural” describes where an ingredient comes from, so the same label reading applies to natural formulas as to any other. Quell lists manuka honey and emu oil among its inactive ingredients, along with a plant extract; the full list is {inactives}. Our guides to [manuka honey in eye drops](/guides/manuka-honey-in-eye-drops) and [emu oil in eye drops](/guides/emu-oil-in-eye-drops) explain what each one is and why it’s in the formula.`,
       },
       { h: 'Preservatives, if you use drops often' },
       {
@@ -1575,7 +1575,7 @@ export const DAILY_20261127_D: Guide[] = [
       },
       {
         q: 'Can you be allergic to natural ingredients in eye drops?',
-        a: `Yes. Honey, plant extracts and animal-derived oils can cause reactions in people with matching allergies. Quell’s label carries a caution for those with egg or bird allergies.`,
+        a: `Yes. Any ingredient, natural or not, can matter to someone with a matching allergy, which is why the Warnings section is worth reading. Quell’s label mentions egg and bird allergies, and a pharmacist can help with the rest.`,
       },
       {
         q: 'How do I check eye drop ingredients for allergens?',

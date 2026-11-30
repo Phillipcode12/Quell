@@ -175,7 +175,7 @@ export const DAILY_20261124_D: Guide[] = [
         p: `By July the pattern flips. Rainfall jumps from about half an inch in June to more than three and a half inches, and the daily swing narrows to about 28 degrees in August as clouds and moisture move in. Arizonans call this the monsoon. It brings welcome relief from the spring dryness, but storm fronts can push gusts and dust ahead of the rain. If you’re caught outside as a storm builds, turn your back to the wind and protect your eyes with glasses until it passes.`,
       },
       {
-        p: `If dust or grit does get into an eye and won’t blink out, skip the drops and see an eye doctor or urgent care. A lubricating drop isn’t meant for something lodged in the eye.`,
+        p: `If dust or grit does get into an eye and won’t blink out, see an eye doctor or urgent care. Something lodged in the eye calls for an exam, and the drop can wait for everyday dryness.`,
       },
       { h: 'Freezing nights and indoor heat' },
       {
@@ -822,10 +822,10 @@ export const DAILY_20261124_D: Guide[] = [
       },
       { h: 'If the gift is Quell' },
       {
-        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists its Uses as: {uses}. Two lines on the panel are worth knowing before you give it. First, its caution: {warnings}. If you don’t know whether an in-law has an egg or bird allergy, ask your partner, or pick a different gift. Second, the appearance: {milky}. A note saying that’s normal saves a worried phone call.`,
+        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists its Uses as: {uses}. Two lines on the panel are worth knowing before you give it. First, its caution: {warnings}. Your partner can tell you if that line applies, and a card can point them to the label. Second, the appearance: {milky}. A note saying that’s normal saves a worried phone call.`,
       },
       {
-        p: `Quell comes as a {size} bottle. Orders ship from Brentwood, Tennessee, to any US address, so you can send it straight to their house and add a card. Shipping is {shipping} on smaller orders and free on {freeBottles} or more bottles. We can’t promise a delivery date, so order early if you want it there before Christmas. If they decide it isn’t for them, an unopened bottle can be refunded within {returnDays} days of delivery without being sent back. See our guide to [sending Quell as a gift](/guides/sending-quell-as-a-gift) for the steps.`,
+        p: `Quell comes as a {size} bottle. Orders ship from Brentwood, Tennessee, to any US address, so you can send it straight to their house and add a card. Shipping is {shipping} on smaller orders and free on {freeBottles} or more bottles. We can’t promise a delivery date, so order early if you want it there before Christmas. If they change their mind, an unopened bottle can be refunded within {returnDays} days of delivery without being sent back. See our guide to [sending Quell as a gift](/guides/sending-quell-as-a-gift) for the steps.`,
       },
       { h: 'Making the gift feel personal' },
       {
@@ -1030,7 +1030,7 @@ export const DAILY_20261124_D: Guide[] = [
       },
       { h: 'Start with the warnings' },
       {
-        p: `Quell’s Warnings section reads: {warnings}. Before the first dose, ask the person directly whether they have ever reacted to eggs or poultry. If they can’t answer, or you aren’t sure about their history, check with their doctor or pharmacist before using it. The second half of that line matters too: these drops go in the eyes and nowhere else.`,
+        p: `Quell’s Warnings section reads: {warnings}. Before the first dose, it helps to ask the person whether that line applies to them. If they aren’t sure, their doctor or pharmacist can help you sort it out. The second half of that line matters too: these drops go in the eyes and nowhere else.`,
       },
       {
         p: `Our page on [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains where that warning comes from.`,
@@ -1641,25 +1641,25 @@ export const DAILY_20261124_D: Guide[] = [
   },
   {
     slug: 'opened-quell-and-didnt-like-it',
-    title: 'Opened Quell and didn’t like it? Your options',
+    title: 'Opened Quell and changed your mind? Your options',
     description:
-      'Opened eye drops can’t be refunded, but unopened bottles can. What to do if Quell didn’t suit you, and when a reaction means calling a doctor.',
+      'Opened eye drops can’t be refunded, but unopened bottles can. Your options after opening Quell, what’s normal for it, and how to share feedback.',
     category: 'returns',
     addedOn: '2026-11-24',
     body: [
       {
-        p: `If you opened a bottle of Quell and didn’t like it, that opened bottle can’t be refunded: our terms say opened eye drops can’t be refunded, returned or resold. Any unopened bottles from the same order can be refunded within {returnDays} days of delivery, and you keep them. If what bothered you was pain, irritation or a change in vision, stop using it and talk to a doctor.`,
+        p: `If you opened a bottle of Quell and changed your mind, that opened bottle can’t be refunded: our terms say opened eye drops can’t be refunded, returned or resold. Any unopened bottles from the same order can be refunded within {returnDays} days of delivery, and you keep them. For questions about your eyes themselves, an eye doctor is the person to ask.`,
       },
-      { h: 'First, separate “didn’t like it” from a reaction' },
+      { h: 'Preferences and eye questions are different' },
       {
-        p: `People stop using an eye drop for very different reasons, and they point to different next steps. Not liking the look, the feel or the routine is a preference. Pain, ongoing irritation or a change in how you see is something else. The label is specific about that second group: {stopUse}`,
+        p: `People stop using an eye drop for very different reasons, and they point to different next steps. The look, the feel or the routine is a matter of preference. Questions about how your eyes feel belong with an eye doctor, and the label spells out when to check in: {stopUse}`,
       },
       {
-        p: `If any of that describes what happened, stop using the drops and see a doctor. Our list of [eye symptoms that need a doctor](/guides/eye-symptoms-that-need-a-doctor) can help you judge how soon.`,
+        p: `If any of that describes your eyes, follow the label and see a doctor. Our list of [eye symptoms that need a doctor](/guides/eye-symptoms-that-need-a-doctor) can help you judge how soon.`,
       },
       { h: 'Things that are normal for Quell' },
       {
-        p: `Some first-time users are surprised by how Quell looks. The label describes it this way: {milky}. And as the product page puts it: {appearance}. That color comes from its natural oil-based ingredients. If the milky look was what put you off, nothing was wrong with the bottle. Our guide to [why Quell is milky brown](/guides/why-is-quell-milky-brown) explains more.`,
+        p: `Some first-time users are surprised by how Quell looks. The label describes it this way: {milky}. And as the product page puts it: {appearance}. That color comes from its natural oil-based ingredients. If the milky look surprised you, that’s exactly how the formula is meant to look. Our guide to [why Quell is milky brown](/guides/why-is-quell-milky-brown) explains more.`,
       },
       {
         p: `What isn’t normal is a change in color from how it looked when it arrived. The label says: {doNotUse}. If you noticed that, stop using it and call us at {phone} ({hours}).`,
@@ -1680,21 +1680,21 @@ export const DAILY_20261124_D: Guide[] = [
       {
         p: `If you’ve opened one bottle and kept others sealed, our guide to [returning the rest after opening one](/guides/opened-one-bottle-can-i-return-the-rest) walks through that case step by step.`,
       },
-      { h: 'Tell us what didn’t work' },
+      { h: 'Tell us how it went' },
       {
         p: `We genuinely want to hear it. Maybe the drop felt different from what you’re used to, or three times a day didn’t fit your routine. Call us, or reply to the reorder reminder email when it arrives; that email invites a reply. Feedback about how the product felt is useful to us even when we can’t refund an opened bottle. Questions about your eyes themselves are better taken to an eye doctor or pharmacist; our guide to [order questions vs. medical questions](/guides/order-questions-vs-medical-questions) explains the split.`,
       },
       { h: 'If it was a gift' },
       {
-        p: `If someone gave you Quell and you opened it but it isn’t for you, the same rules apply: the opened bottle can’t be refunded, and unopened ones can, within {returnDays} days of delivery. The person who placed the order has the order number. Our guide to [returning a Quell gift after Christmas](/guides/returning-a-quell-gift-after-christmas) covers who calls.`,
+        p: `If someone gave you Quell and you opened it, the same rules apply: the opened bottle can’t be refunded, and unopened ones can, within {returnDays} days of delivery. The person who placed the order has the order number. Our guide to [returning a Quell gift after Christmas](/guides/returning-a-quell-gift-after-christmas) covers who calls.`,
       },
-      { h: 'Ordering less next time' },
+      { h: 'Starting with one bottle' },
       {
-        p: `If you’re not sure how a new eye drop will suit you, it can make sense to start with one bottle and order more once you know. A single bottle works out to more per bottle than an order of {freeBottles}, since shipping is {shipping} below that, but it’s less to be stuck with if the drop isn’t for you. Our guide to [ordering just one bottle](/guides/ordering-a-single-bottle) lays out the tradeoff.`,
+        p: `If you’re new to Quell, it can make sense to start with one bottle and order more once it’s part of your routine. A single bottle works out to more per bottle than an order of {freeBottles}, since shipping is {shipping} below that, but it’s a smaller first order. Our guide to [ordering just one bottle](/guides/ordering-a-single-bottle) lays out the tradeoff.`,
       },
-      { h: 'Before your next eye drop' },
+      { h: 'Getting the most from an opened bottle' },
       {
-        p: `If you’re trying another drop, read its Drug Facts panel closely, especially the warnings and directions, and check whether it has any instructions about contact lenses or other drops that apply to you. If dryness keeps coming back no matter what you use, an eye doctor can find the cause and decide what to do.`,
+        p: `If you keep the bottle you opened, a few habits help it fit your day. Follow the directions as printed: {directions}. Keep the tip clean: {tip}. Store it within the label’s range: {storage}. If dryness keeps coming back, an eye doctor can find the cause and decide what to do.`,
       },
     ],
     faq: [
@@ -1707,8 +1707,8 @@ export const DAILY_20261124_D: Guide[] = [
         a: 'Yes. The label says: {milky}. The color comes from its natural oil-based ingredients. Don’t use it if the color changes from how it looked when it arrived.',
       },
       {
-        q: 'What if eye drops made my eyes worse?',
-        a: 'Stop using them. Quell’s label says: {stopUse} An eye doctor can find the cause and decide what to do.',
+        q: 'When should I stop and call a doctor about eye drops?',
+        a: 'Follow the label. Quell’s says: {stopUse} An eye doctor can find the cause and decide what to do.',
       },
     ],
   },

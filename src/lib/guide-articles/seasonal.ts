@@ -21,7 +21,7 @@ export const SEASONAL_GUIDES: Guide[] = [
     slug: 'are-eye-drops-a-good-gift',
     title: 'Are eye drops a good gift?',
     description:
-      'Eye drops can be a thoughtful, practical gift for someone who already lives with dry eyes. When it works, when it doesn’t, and what to check first.',
+      'Eye drops can be a thoughtful, practical gift for someone who already lives with dry eyes. When it works, what to pair it with, and what to check first.',
     category: 'seasonal',
     body: [
       {
@@ -36,13 +36,13 @@ export const SEASONAL_GUIDES: Guide[] = [
           'It sits alongside other things, not on its own as the whole gift.',
         ],
       },
-      { h: 'When to hold off' },
+      { h: 'Prescription drops and contact lenses' },
       {
-        p: `If a doctor prescribes their eye drops, they shouldn’t add another product without asking, so a bottle of Quell may go unused. The same goes for contact lens wearers, because Quell’s label doesn’t cover lenses.`,
+        p: `If a doctor prescribes their eye drops, that doctor is the one to ask about adding another product. The same goes for contact lens wearers, since Quell’s label doesn’t give directions for lenses.`,
       },
-      { h: 'The one question to ask first' },
+      { h: 'A quick look at the label' },
       {
-        p: `Quell’s label carries this caution: {warnings}. The formula contains emu oil. If you don’t know whether they have an egg or bird allergy, find out before you order. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the wording.`,
+        p: `Quell’s label carries this caution: {warnings}. The formula contains emu oil. If you’re not sure whether that line applies to them, a quick question settles it. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the wording.`,
       },
       { h: 'Why Quell in particular' },
       {
@@ -82,7 +82,7 @@ export const SEASONAL_GUIDES: Guide[] = [
       },
       { h: 'And the drops themselves' },
       {
-        p: `A {size} bottle of Quell is small enough to tuck into any of the above. Its Uses read: {uses}. Check the egg and bird allergy caution on the [Drug Facts](/drug-facts) page before you buy, and see [how to send Quell as a gift](/guides/sending-quell-as-a-gift) for the checkout side.`,
+        p: `A {size} bottle of Quell is small enough to tuck into any of the above. Its Uses read: {uses}. The full label is on the [Drug Facts](/drug-facts) page; see [how to send Quell as a gift](/guides/sending-quell-as-a-gift) for the checkout side.`,
       },
     ],
   },
@@ -220,7 +220,7 @@ export const SEASONAL_GUIDES: Guide[] = [
       },
       { h: 'The allergy question' },
       {
-        p: `{warnings}. Quell contains emu oil, so check this before you buy, even if it means asking a slightly odd question over dinner. [Ordering for someone else](/guides/ordering-eye-drops-for-someone-else) has the rest.`,
+        p: `{warnings}. Quell contains emu oil, which is the reason for that line; if you’re not sure whether it applies to them, it’s a quick question over dinner. [Ordering for someone else](/guides/ordering-eye-drops-for-someone-else) has the rest.`,
       },
     ],
   },
@@ -229,17 +229,17 @@ export const SEASONAL_GUIDES: Guide[] = [
     slug: 'gifts-for-contact-lens-wearers',
     title: 'Gifts for contact lens wearers',
     description:
-      'Shopping for someone who wears contacts? Why Quell may not be the right present for them, and practical alternatives that don’t raise any label questions.',
+      'Shopping for someone who wears contacts? Practical gift ideas for lens days, and what to know if you’d like to include a bottle of Quell.',
     category: 'seasonal',
     body: [
       {
-        p: `Be careful with eye drops. Quell’s label doesn’t give directions for use with contact lenses, and this site doesn’t guess at an answer, so a bottle could leave a lens wearer with a question for their eye doctor rather than something they can open and use.`,
+        p: `Contact lens wearers appreciate gifts that make lens days easier: a good glasses case, a travel pouch for lens supplies, a desk humidifier or wraparound sunglasses. If you’d like to include Quell, its label doesn’t give directions for use with contact lenses, so they can ask their eye doctor how it fits their routine.`,
       },
       { h: 'If they wear lenses only some of the time' },
       {
         p: `Some people wear contacts for sport or special occasions and glasses the rest of the week. Even then, how to use Quell around their lenses is a question for their eye doctor. If they’ve already asked and been told it’s fine, a bottle is a straightforward gift.`,
       },
-      { h: 'Ideas that skip the question' },
+      { h: 'Gift ideas for lens days' },
       {
         list: [
           'A good glasses case for the days they give their eyes a rest from lenses.',
@@ -249,13 +249,13 @@ export const SEASONAL_GUIDES: Guide[] = [
           'A small mirror for putting lenses in away from home.',
         ],
       },
-      { h: 'Things not to buy for them' },
+      { h: 'Leave lens supplies to them' },
       {
         p: `Lens solution, rewetting drops and lenses themselves are tied to the specific products their eye doctor chose. Unless you know exactly what they use, those are better left to them.`,
       },
       { h: 'If you do give Quell' },
       {
-        p: `Tell them the label doesn’t cover lenses, and suggest they ask their eye doctor before using it. [Can I use Quell with contact lenses?](/guides/contact-lenses-and-quell) has what to show that doctor, and the [Drug Facts](/drug-facts) page has the full ingredient list.`,
+        p: `Let them know the label doesn’t give directions for lenses, so their eye doctor can tell them how it fits with their contacts. [Can I use Quell with contact lenses?](/guides/contact-lenses-and-quell) has what to show that doctor, and the [Drug Facts](/drug-facts) page has the full ingredient list.`,
       },
     ],
   },

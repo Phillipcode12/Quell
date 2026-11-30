@@ -921,7 +921,7 @@ export const DAILY_20261128_B: Guide[] = [
         p: `A bottle of lubricating eye drops isn’t a romantic present, and it isn’t meant to be. It fits when you know the person has mentioned dry or scratchy eyes: the brother-in-law who stares at spreadsheets until late, the sister-in-law who drives for work, or anyone who spends winters in a heated house. Paired with something warmer, like a mug or a book, it reads as thoughtful rather than clinical. If you aren’t sure they’d welcome it, ask your partner or sibling before you buy.`,
       },
       {
-        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. Before you give it, check the label’s caution, which is the one line most relevant to a gift: {warnings}. If they have an egg or bird allergy, choose something else.`,
+        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. The label’s warnings line reads: {warnings}. If that line applies to them, their doctor or pharmacist can help.`,
       },
       { h: 'A gift from both of you' },
       {
@@ -1507,7 +1507,7 @@ export const DAILY_20261128_B: Guide[] = [
       },
       { h: 'If you’re sensitive to plants or other ingredients' },
       {
-        p: `A missing ingredient isn’t the same as medical clearance. If you react to aloe or other plants, show the full ingredient list to a pharmacist or doctor before you start any new drop. Quell’s own caution is about something else: {warnings}. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains that line.`,
+        p: `If you react to aloe or other plants, a pharmacist or doctor can look over the full ingredient list with you before you start any new drop. Quell’s warnings line is about something else: {warnings}. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains that line.`,
       },
       { h: 'Why Quell looks milky if there’s no aloe' },
       {
@@ -1595,7 +1595,7 @@ export const DAILY_20261128_B: Guide[] = [
       },
       { h: 'Before you give it' },
       {
-        p: `A surprise still has to suit the person. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Read the label’s caution first: {warnings}. If they have an egg or bird allergy, choose another gift. For ideas on what to pair it with, see [gift ideas for someone with dry eyes](/guides/gift-ideas-for-someone-with-dry-eyes).`,
+        p: `A surprise is easiest to enjoy when it fits the person. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. The label’s warnings line reads: {warnings}. If that line might apply, a quiet word with someone close to them settles it. For ideas on what to pair it with, see [gift ideas for someone with dry eyes](/guides/gift-ideas-for-someone-with-dry-eyes).`,
       },
       {
         p: `If it turns out not to be what they wanted, unopened bottles can be refunded within {returnDays} days of delivery without being sent back. Since you placed the order, you’re the one to call with the order number. Shipping is {shipping}, or free on {freeBottles} or more bottles, which can make one order for a few people worth doing.`,

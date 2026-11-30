@@ -401,7 +401,7 @@ export const DAILY_20261115_E: Guide[] = [
       },
       { h: 'How Quell fits in' },
       {
-        p: `Quell is a preservative-free lubricating drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. According to its Drug Facts label, it’s {uses}. The directions are: {directions}. The handling line: {tip}. Before ordering, check the caution: {warnings}.`,
+        p: `Quell is a preservative-free lubricating drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. According to its Drug Facts label, it’s {uses}. The directions are: {directions}. The handling line: {tip}. The panel’s caution reads: {warnings}.`,
       },
       {
         p: `The storage line on the label reads: {storage}. A bottle left in the car through a January night, or on a sunny dashboard in July, can go outside that range. The whole panel is on the [Drug Facts page](/drug-facts).`,
@@ -1229,7 +1229,7 @@ export const DAILY_20261115_E: Guide[] = [
     addedOn: '2026-11-15',
     body: [
       {
-        p: `Good Christmas gifts for a software developer make long coding sessions easier on the body and eyes: an adjustable monitor arm, a warm desk lamp, a small desk humidifier, a break timer, or comforts for on-call nights like a sleep mask. If they’ve mentioned dry or tired eyes from screens, a bottle of lubricating eye drops can be a practical add-on, once you’ve checked the label’s egg and bird allergy caution.`,
+        p: `Good Christmas gifts for a software developer make long coding sessions easier on the body and eyes: an adjustable monitor arm, a warm desk lamp, a small desk humidifier, a break timer, or comforts for on-call nights like a sleep mask. If they’ve mentioned dry or tired eyes from screens, a bottle of lubricating eye drops can be a practical add-on.`,
       },
       { h: 'Gifts for developers who stare at screens all week' },
       {
@@ -1319,7 +1319,7 @@ export const DAILY_20261115_E: Guide[] = [
       },
       {
         q: 'Is a bottle of eye drops a good gift for a coder?',
-        a: `It can be if they’ve mentioned dry or tired eyes from screens. Check the egg and bird allergy caution on Quell’s label first, and give it alongside something else rather than on its own.`,
+        a: `It can be if they’ve mentioned dry or tired eyes from screens. It pairs nicely with something else, like a desk lamp or a monitor arm.`,
       },
       {
         q: 'What is a good gift for someone who is on call?',

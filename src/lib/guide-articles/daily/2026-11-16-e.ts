@@ -1029,7 +1029,7 @@ export const DAILY_20261116_E: Guide[] = [
       },
       {
         q: 'Are eye drops a thoughtful gift for a writer?',
-        a: `They can be, as a small extra. Writers spend long stretches focused on a screen or page and blink less while they do. Before giving Quell, check the egg and bird allergy caution on its label.`,
+        a: `They can be, as a small extra. Writers spend long stretches focused on a screen or page and blink less while they do. Quell’s small bottle sits easily beside a keyboard, and its full label is on our Drug Facts page.`,
       },
       {
         q: 'What should I buy a writer friend for under the tree?',

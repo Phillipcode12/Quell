@@ -400,7 +400,7 @@ export const DAILY_20261119_A: Guide[] = [
       },
       { h: 'What the Quell label covers' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Drug Facts panel states its Uses as: {uses}. {directions}. Before buying, check the caution printed on the panel: {warnings}. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains that line.`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Drug Facts panel states its Uses as: {uses}. {directions}. The panel also prints this caution: {warnings}. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains that line.`,
       },
       {
         p: `Albany summers also matter for storage, since the label says: {storage}. A truck in a peanut field in September can get far hotter than that. The full panel is on the [Drug Facts page](/drug-facts).`,
@@ -1398,7 +1398,7 @@ export const DAILY_20261119_A: Guide[] = [
       },
       { h: 'Where Quell fits' },
       {
-        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label gives the Uses as: {uses}. It’s a practical add-on for someone who already uses eye drops, not a whole gift by itself. Before giving it, check the caution on the label: {warnings}. If you don’t know whether they have an egg or bird allergy, ask, or pick something else. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the wording.`,
+        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label gives the Uses as: {uses}. It makes a practical add-on for someone who already uses eye drops. The label carries this caution: {warnings}. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the wording.`,
       },
       {
         p: `It’s also a milky brown solution, which is normal for this formula. A note on the card saves surprise: {appearance} [Are eye drops a good gift?](/guides/are-eye-drops-a-good-gift) talks through when it works.`,
@@ -1490,7 +1490,7 @@ export const DAILY_20261119_A: Guide[] = [
       },
       { h: 'Where Quell fits' },
       {
-        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists the Uses as: {uses}. Slip it in beside a book or a card rather than giving it alone. One line on the panel needs checking first: {warnings}. Because the formula includes emu oil, find out about egg or bird allergies before you buy, and pick a different gift if you can’t ask. The milky brown color is normal for this formula; a note on the card avoids surprise.`,
+        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists the Uses as: {uses}. Slip it in beside a book or a card rather than giving it alone. The panel’s Warnings line reads: {warnings}. That line relates to the emu oil in the formula. The milky brown color is normal for this formula; a note on the card avoids surprise.`,
       },
       { h: 'Giving as a congregation' },
       {
@@ -1520,7 +1520,7 @@ export const DAILY_20261119_A: Guide[] = [
       },
       {
         q: 'Is it okay to give a pastor eye drops?',
-        a: `If they’ve mentioned dry eyes, a bottle can be a practical add-on from a friend or family member. Check the label’s egg and bird allergy caution first.`,
+        a: `If they’ve mentioned dry eyes, a bottle can be a practical add-on from a friend or family member. Quell is preservative-free and ships from Brentwood, Tennessee.`,
       },
     ],
   },
@@ -1779,7 +1779,7 @@ export const DAILY_20261119_A: Guide[] = [
       },
       { h: 'If you decide to try Quell' },
       {
-        p: `Quell ships from Brentwood, Tennessee, to any US address, with guest checkout. Shipping is {shipping}, or free on {freeBottles} or more bottles. Unopened bottles can be refunded within {returnDays} days of delivery without being sent back. Check the [Drug Facts](/drug-facts) first, including the egg and bird allergy caution.`,
+        p: `Quell ships from Brentwood, Tennessee, to any US address, with guest checkout. Shipping is {shipping}, or free on {freeBottles} or more bottles. Unopened bottles can be refunded within {returnDays} days of delivery without being sent back. The full [Drug Facts](/drug-facts) panel is online to read anytime.`,
       },
     ],
     faq: [

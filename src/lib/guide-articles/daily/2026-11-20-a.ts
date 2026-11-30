@@ -280,7 +280,7 @@ export const DAILY_20261120_A: Guide[] = [
         p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Drug Facts panel lists its Uses as: {uses}. {directions}, according to the label. The panel also says: {tip}.`,
       },
       {
-        p: `Before you buy, read the caution: {warnings}. The storage range is {storage}, which suits Santa Cruz most of the year; just don’t leave the bottle in a car parked in the sun at the beach. All of it is on the [Drug Facts page](/drug-facts).`,
+        p: `The panel’s Warnings line reads: {warnings}. The storage range is {storage}, which suits Santa Cruz most of the year; just don’t leave the bottle in a car parked in the sun at the beach. All of it is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'Getting Quell in Santa Cruz County' },
       {
@@ -486,7 +486,7 @@ export const DAILY_20261120_A: Guide[] = [
         p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel lists its Uses as: {uses}. The label’s directions read: {directions}. One more line from the panel: {tip}.`,
       },
       {
-        p: `Read the caution before you buy: {warnings}. The panel’s storage range is {storage}, which Eureka’s mild weather rarely tests, though a bottle shouldn’t sit on top of a wood stove or a heater. The [Drug Facts page](/drug-facts) has the whole panel.`,
+        p: `Among the label lines is this caution: {warnings}. The panel’s storage range is {storage}, which Eureka’s mild weather rarely tests, though a bottle shouldn’t sit on top of a wood stove or a heater. The [Drug Facts page](/drug-facts) has the whole panel.`,
       },
       { h: 'Ordering Quell in Humboldt County' },
       {
@@ -941,7 +941,7 @@ export const DAILY_20261120_A: Guide[] = [
     addedOn: '2026-11-20',
     body: [
       {
-        p: `The Christmas gifts dads keep using are the ones that fix a small, daily annoyance: a brighter flashlight for the garage, warm gloves for scraping the windshield, a good grill thermometer, the next book in a series he’s reading, or a day out with you. If he’s mentioned scratchy eyes after driving or a long game on TV, lubricating eye drops can be a useful stocking addition once you’ve checked the label’s allergy caution.`,
+        p: `The Christmas gifts dads keep using are the ones that fix a small, daily annoyance: a brighter flashlight for the garage, warm gloves for scraping the windshield, a good grill thermometer, the next book in a series he’s reading, or a day out with you. If he’s mentioned scratchy eyes after driving or a long game on TV, lubricating eye drops can be a useful stocking addition, small enough to tuck beside the candy.`,
       },
       { h: 'What to get a dad who says he doesn’t want anything' },
       {
@@ -995,7 +995,7 @@ export const DAILY_20261120_A: Guide[] = [
       },
       {
         list: [
-          `Allergies. The label cautions: {warnings}. Quell contains emu oil, so ask if you’re not sure. [Egg or bird allergy? Read this before Quell](/guides/egg-or-bird-allergy-and-quell) explains why.`,
+          `The label line. The panel cautions: {warnings}. That line relates to the emu oil in the formula, and [Egg or bird allergy and Quell’s emu oil](/guides/egg-or-bird-allergy-and-quell) explains what the ingredient is.`,
           `Other eye drops. The label doesn’t cover using it with other drops. If he uses anything his eye doctor prescribed, he should ask that doctor or a pharmacist first.`,
         ],
       },
@@ -1028,7 +1028,7 @@ export const DAILY_20261120_A: Guide[] = [
       },
       {
         q: 'Is it weird to give your dad eye drops for Christmas?',
-        a: `Not if he’s mentioned dry or tired eyes. Put the bottle in his stocking with other practical things, and check the label’s egg and bird allergy caution before you buy.`,
+        a: `Not if he’s mentioned dry or tired eyes. Put the bottle in his stocking with other practical things, like a scraper or a flashlight.`,
       },
       {
         q: 'Can I ship Quell straight to my dad’s house?',
@@ -1049,7 +1049,7 @@ export const DAILY_20261120_A: Guide[] = [
     addedOn: '2026-11-20',
     body: [
       {
-        p: `Many moms value gifts that give them comfort or time back: a soft robe, a framed family photo, a class you take with her, a book from her favorite author, or one holiday chore taken off her list. If she mentions dry, tired eyes from reading, crafts or a heated house, a bottle of lubricating eye drops is a thoughtful extra for her stocking after you check the label’s allergy caution.`,
+        p: `Many moms value gifts that give them comfort or time back: a soft robe, a framed family photo, a class you take with her, a book from her favorite author, or one holiday chore taken off her list. If she mentions dry, tired eyes from reading, crafts or a heated house, a bottle of lubricating eye drops is a thoughtful extra for her stocking, with a short note about why you picked it.`,
       },
       { h: 'Think about how her December goes' },
       {
@@ -1093,11 +1093,11 @@ export const DAILY_20261120_A: Guide[] = [
       },
       { h: 'How to give Quell to your mom' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss, which suits heated rooms and long reading sessions. The panel lists its Uses as: {uses}. The directions are short: {directions}. Before you buy, check:`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss, which suits heated rooms and long reading sessions. The panel lists its Uses as: {uses}. The directions are short: {directions}. A few label lines worth knowing:`,
       },
       {
         list: [
-          `The allergy line: {warnings}. One of the ingredients is emu oil; [emu oil in eye drops](/guides/emu-oil-in-eye-drops) explains what it is.`,
+          `The Warnings line: {warnings}. One of the ingredients is emu oil; [emu oil in eye drops](/guides/emu-oil-in-eye-drops) explains what it is.`,
           `Whether she already uses a prescribed eye drop. The label doesn’t cover using it with other drops, so she should check with her eye doctor or pharmacist.`,
           `Whether she’d rather pick her own. If you’re not sure, ask her casually what she uses now.`,
         ],
@@ -1121,7 +1121,7 @@ export const DAILY_20261120_A: Guide[] = [
       },
       {
         q: 'Are eye drops a good Christmas gift for mom?',
-        a: `They can be, if she’s mentioned dry or tired eyes. Check the label’s egg and bird allergy caution first, and make sure she doesn’t already use a prescribed eye drop.`,
+        a: `They can be, if she’s mentioned dry or tired eyes. Quell is preservative-free and fits easily in a stocking, and its full label is on our Drug Facts page. If she already uses a prescribed eye drop, her eye doctor can say how the two fit together.`,
       },
       {
         q: 'What is a good gift for a mom who sews or reads a lot?',
@@ -1142,7 +1142,7 @@ export const DAILY_20261120_A: Guide[] = [
     addedOn: '2026-11-20',
     body: [
       {
-        p: `Good Christmas gifts for a husband usually come from paying attention to his year: an upgrade to something he uses every day, gear for a hobby he keeps postponing, a plan for time together, or something that makes his work week easier. If long hours at a screen or behind the wheel leave his eyes dry, add a bottle of lubricating eye drops to his stocking, after checking the label’s egg and bird allergy caution.`,
+        p: `Good Christmas gifts for a husband usually come from paying attention to his year: an upgrade to something he uses every day, gear for a hobby he keeps postponing, a plan for time together, or something that makes his work week easier. If long hours at a screen or behind the wheel leave his eyes dry, add a bottle of lubricating eye drops to his stocking alongside the bigger gift.`,
       },
       { h: 'Upgrade something he uses daily' },
       {
@@ -1190,7 +1190,7 @@ export const DAILY_20261120_A: Guide[] = [
       },
       { h: 'What to check on the label' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel lists its Uses as: {uses}. Read the caution before you buy: {warnings}. If he already uses a prescribed eye drop, the label doesn’t cover using the two together, so he should ask his eye doctor or pharmacist. The directions: {directions}. All of it is on the [Drug Facts page](/drug-facts).`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel lists its Uses as: {uses}. The Warnings line reads: {warnings}. If he already uses a prescribed eye drop, the label doesn’t cover using the two together, so he should ask his eye doctor or pharmacist. The directions: {directions}. All of it is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'Keeping it a surprise' },
       {
@@ -1239,7 +1239,7 @@ export const DAILY_20261120_A: Guide[] = [
     addedOn: '2026-11-20',
     body: [
       {
-        p: `The Christmas gifts wives remember usually show you were listening: the thing she mentioned once in October, a weekend off from the work she always does, an outing planned down to the babysitter, or a comfort upgrade for her nightstand. If she’s said her eyes feel dry from screens or a heated bedroom, lubricating eye drops can go in her stocking alongside the fun things, after you check the label’s allergy caution.`,
+        p: `The Christmas gifts wives remember usually show you were listening: the thing she mentioned once in October, a weekend off from the work she always does, an outing planned down to the babysitter, or a comfort upgrade for her nightstand. If she’s said her eyes feel dry from screens or a heated bedroom, lubricating eye drops can go in her stocking alongside the fun things.`,
       },
       { h: 'Start a running list now' },
       {
@@ -1285,7 +1285,7 @@ export const DAILY_20261120_A: Guide[] = [
       { h: 'Read these on the label first' },
       {
         list: [
-          `The allergy caution: {warnings}. Quell contains emu oil.`,
+          `The Warnings line: {warnings}. That line relates to the emu oil in the formula.`,
           `How it’s used: {directions}.`,
           `How it looks: {milky}. Tell her so she isn’t surprised by the color.`,
           `What it doesn’t cover: using it with other drops, or with contact lenses. If she uses either, she should ask her eye doctor or pharmacist.`,
@@ -1310,7 +1310,7 @@ export const DAILY_20261120_A: Guide[] = [
       },
       {
         q: 'Are eye drops a good stocking stuffer for my wife?',
-        a: `They can be, if she’s said her eyes feel dry. Put them in the stocking with other practical things, and check the egg and bird allergy caution on the label before buying.`,
+        a: `They can be, if she’s said her eyes feel dry. Put them in the stocking with other practical things, and add a note saying why you thought of her.`,
       },
       {
         q: 'How do I order a gift without my wife seeing the email?',
@@ -1629,7 +1629,7 @@ export const DAILY_20261120_A: Guide[] = [
       },
       { h: 'Bathrooms, laundry and cleaning products' },
       {
-        p: `Helping with a shower fills the bathroom with steam, and then you step into a dry, heated hallway. Laundry rooms are warm and full of lint. Cleaning sprays and bleach can sting the eyes, especially in a small room with the door closed. Open a window or run the bathroom fan when you clean, spray away from your face, and use any eye protection your agency provides. If a cleaning product splashes into your eye, rinse it as your agency’s safety training directs and get it checked; a lubricating drop isn’t for that.`,
+        p: `Helping with a shower fills the bathroom with steam, and then you step into a dry, heated hallway. Laundry rooms are warm and full of lint. Cleaning sprays and bleach can sting the eyes, especially in a small room with the door closed. Open a window or run the bathroom fan when you clean, spray away from your face, and use any eye protection your agency provides. If a cleaning product splashes into your eye, rinse it as your agency’s safety training directs and get it checked; water and medical advice come first there, and the drop is for everyday dryness.`,
       },
       { h: 'The drive between clients' },
       {
@@ -1813,7 +1813,7 @@ export const DAILY_20261120_A: Guide[] = [
       {
         list: [
           `Uses: does it say it’s for what you’re feeling? Quell’s reads: {uses}.`,
-          `Warnings: is there anything you’re allergic to or a reason you shouldn’t use it? Quell’s caution: {warnings}.`,
+          `Warnings: does any caution on the panel apply to you? Quell’s reads: {warnings}.`,
           `Directions: how much, how often, and is that practical for you? Quell’s: {directions}.`,
         ],
       },

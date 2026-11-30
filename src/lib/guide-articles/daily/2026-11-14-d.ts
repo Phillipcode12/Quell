@@ -177,7 +177,7 @@ export const DAILY_20261114_D: Guide[] = [
         p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The label’s Uses line reads: {uses}. Directions are: {directions}. For a shift worker, that might mean a drop before clocking in, one at lunch and one after the drive home. Each time, follow the handling line: {tip}.`,
       },
       {
-        p: `The carton’s storage line is {storage}. A car left in a Dearborn parking lot in January or a hot dashboard in July both fall outside it, so bring the bottle in with you. The label’s “Do not use” line reads: {doNotUse}. See the complete [Drug Facts panel](/drug-facts), including the egg and bird allergy caution, before you start.`,
+        p: `The carton’s storage line is {storage}. A car left in a Dearborn parking lot in January or a hot dashboard in July both fall outside it, so bring the bottle in with you. The label’s “Do not use” line reads: {doNotUse}. Every line of the label, including the egg and bird allergy caution, is on the [Drug Facts panel](/drug-facts).`,
       },
       { h: 'Ordering to Detroit and the suburbs' },
       {
@@ -518,11 +518,11 @@ export const DAILY_20261114_D: Guide[] = [
     addedOn: '2026-11-14',
     body: [
       {
-        p: `Good Christmas gifts for a new retiree support the things they finally have time for: reading, travel, gardening, golf, grandkids and hobbies they’ve put off for years. Practical comforts work well alongside a bigger gift. If you’re thinking of including lubricating eye drops for someone who spends long hours reading or on screens, check the egg and bird allergy caution on the label first, and order early, since no delivery date is promised.`,
+        p: `Good Christmas gifts for a new retiree support the things they finally have time for: reading, travel, gardening, golf, grandkids and hobbies they’ve put off for years. Practical comforts work well alongside a bigger gift. For someone who spends long hours reading or on screens, a bottle of lubricating eye drops makes a practical add-on; order early, since no delivery date is promised.`,
       },
       { h: 'Start with the label if eye drops are on the list' },
       {
-        p: `Before anything else, a gift you’d put in someone’s eyes needs one check. Quell’s label carries this warning: {warnings}. If you don’t know whether your retiree has an egg or bird allergy, ask, or skip the drops and choose something else on this list. It’s an easy question to slip into conversation about holiday dinner plans.`,
+        p: `Quell’s label opens its warnings with this line: {warnings}. If you aren’t sure whether it applies to your retiree, it’s an easy question to slip into a conversation about holiday dinner plans.`,
       },
       {
         p: `If drops still make sense, it helps to know what you’re giving. Quell is a preservative-free lubricating eye drop. The label’s Uses line reads: {uses}. Directions are simple: {directions}. Each bottle holds {size}. Someone who takes other medications or uses prescription eye drops should ask their pharmacist or eye doctor before adding one, because the label doesn’t cover combining drops.`,
@@ -829,7 +829,7 @@ export const DAILY_20261114_D: Guide[] = [
         p: `Prep work brings its own irritants. Cutting a case of onions releases fumes that sting the eyes for the whole prep shift. Working near a vent or exhaust, keeping your face back from the board and taking a short break halfway through the case all help.`,
       },
       {
-        p: `Chili is a different problem: capsaicin on your fingers burns if it reaches your eyes. Wear gloves when handling hot peppers, take them off before touching your face, and wash your hands with soap even after gloves. If something splashes into your eye, flush it with clean water at the eyewash station or sink right away, and see a doctor if pain or blurring doesn’t settle. A lubricating drop isn’t a rinse.`,
+        p: `Chili is a different problem: capsaicin on your fingers burns if it reaches your eyes. Wear gloves when handling hot peppers, take them off before touching your face, and wash your hands with soap even after gloves. If something splashes into your eye, flush it with clean water at the eyewash station or sink right away, and see a doctor if pain or blurring doesn’t settle. An eyewash or clean water is the right rinse.`,
       },
       { h: 'Breaks during a long shift' },
       {
@@ -863,7 +863,7 @@ export const DAILY_20261114_D: Guide[] = [
         ],
       },
       {
-        p: `Before each use, glance at the bottle. The label’s “Do not use” line reads: {doNotUse}. The full panel is on our [Drug Facts page](/drug-facts), including the egg and bird allergy caution, which is worth knowing about for anyone in a kitchen full of eggs.`,
+        p: `Before each use, glance at the bottle. The label’s “Do not use” line reads: {doNotUse}. The full panel is on our [Drug Facts page](/drug-facts), egg and bird allergy caution included.`,
       },
       { h: 'Days off and recovery' },
       {
@@ -871,7 +871,7 @@ export const DAILY_20261114_D: Guide[] = [
       },
       { h: 'When to see a doctor' },
       {
-        p: `A burn, splash, cut or something stuck in the eye needs urgent care, not a lubricating drop. Eyes that stay dry, sore or blurry even on days off also deserve a visit to an eye doctor. Per the label: {stopUse}`,
+        p: `A burn, splash, cut or something stuck in the eye needs urgent care right away. Eyes that stay dry, sore or blurry even on days off also deserve a visit to an eye doctor. Per the label: {stopUse}`,
       },
     ],
     faq: [

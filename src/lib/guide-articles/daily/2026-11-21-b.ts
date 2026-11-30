@@ -87,7 +87,7 @@ export const DAILY_20261121_B: Guide[] = [
         p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel states its Uses as: {uses}. The directions say: {directions}. For the bottle tip, the label adds: {tip}.`,
       },
       {
-        p: `There is one caution to read before you buy: {warnings}. The panel also lists when not to use it: {doNotUse}. You can read every line on our [Drug Facts page](/drug-facts).`,
+        p: `The label carries one caution: {warnings}. The panel also lists when not to use it: {doNotUse}. You can read every line on our [Drug Facts page](/drug-facts).`,
       },
       { h: 'Ordering Quell in Cape Girardeau' },
       {
@@ -205,7 +205,7 @@ export const DAILY_20261121_B: Guide[] = [
         p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. According to its Drug Facts panel, it is: {uses}. The label’s directions are: {directions}. On handling, it says: {tip}.`,
       },
       {
-        p: `Check the caution before you order: {warnings}. The storage line reads {storage}, so a car parked outside on a February night or a July afternoon can take the bottle outside that range. The [full Drug Facts panel](/drug-facts) is online.`,
+        p: `The caution line reads: {warnings}. The storage line reads {storage}, so a car parked outside on a February night or a July afternoon can take the bottle outside that range. The [full Drug Facts panel](/drug-facts) is online.`,
       },
       { h: 'Ordering Quell to Carbondale' },
       {
@@ -762,7 +762,7 @@ export const DAILY_20261121_B: Guide[] = [
         p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Uses line on its Drug Facts panel reads: {uses}. Its directions: {directions}. And on handling: {tip}.`,
       },
       {
-        p: `Read this caution before you order: {warnings}. The label adds a sign to watch for: {doNotUse}. The full panel is on our [Drug Facts page](/drug-facts).`,
+        p: `Its warnings section reads: {warnings}. The label adds a sign to watch for: {doNotUse}. The full panel is on our [Drug Facts page](/drug-facts).`,
       },
       { h: 'Ordering Quell to Pembroke Pines' },
       {
@@ -963,7 +963,7 @@ export const DAILY_20261121_B: Guide[] = [
         p: `Under /terms, an unopened bottle can be refunded within {returnDays} days of delivery, and nobody has to send it back. The refund is for the product price; original shipping isn’t refunded. The call comes from you, because you hold the order number. A damaged, incorrect or broken-seal order is replaced within the same {returnDays} days. [What if they don’t want the gift?](/guides/if-a-gift-of-quell-is-not-wanted) goes through that conversation.`,
       },
       {
-        p: `One more thing to check before ordering: the label’s caution reads {warnings}, so ask about egg or bird allergies before the box goes out.`,
+        p: `One more label line worth mentioning in your card: {warnings}.`,
       },
     ],
     faq: [
@@ -1699,7 +1699,7 @@ export const DAILY_20261121_B: Guide[] = [
       },
       { h: 'What Quell’s label says' },
       {
-        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel describes its Uses: {uses}. The directions read: {directions}. One caution is worth reading closely: {warnings}. Quell contains emu oil, so if you have an egg or bird allergy, talk to a doctor before using it.`,
+        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel describes its Uses: {uses}. The directions read: {directions}. Its caution reads: {warnings}. That line is there because Quell contains emu oil; if it applies to you, a doctor or pharmacist can help.`,
       },
       {
         p: `The full panel is on our [Drug Facts page](/drug-facts). Quell ships from Brentwood, Tennessee, to any US address for {shipping}, or free on {freeBottles} or more bottles.`,

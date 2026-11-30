@@ -779,7 +779,7 @@ export const DAILY_20261124_C: Guide[] = [
         p: `As the main present, probably not. As a small, practical extra for a parent who has said their eyes feel dry while reading or on video calls, a bottle can be a kind gesture. Quell is an over-the-counter lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel lists its Uses as: {uses}.`,
       },
       {
-        p: `Before you buy, read the warning on the label: {warnings}. If your parent has an egg or bird allergy, uses other eye drops or wears contact lenses, the label doesn’t give directions for those situations, so let them check with their eye doctor or pharmacist before using it. The directions say: {directions}. The complete panel is on our [Drug Facts page](/drug-facts).`,
+        p: `The label’s warnings line reads: {warnings}. If that line applies to your parent, or they use other eye drops or wear contact lenses, their eye doctor or pharmacist can help with anything the label doesn’t cover. The directions say: {directions}. The complete panel is on our [Drug Facts page](/drug-facts).`,
       },
       { h: 'Sending a gift to their address' },
       {
@@ -810,7 +810,7 @@ export const DAILY_20261124_C: Guide[] = [
       },
       {
         q: 'Can I send eye drops to my parents as a gift?',
-        a: `Yes. Quell ships to any US address with guest checkout. Ask first if either parent has an egg or bird allergy, uses other eye drops or wears contacts, since the label doesn’t cover those situations.`,
+        a: `Yes. Quell ships to any US address with guest checkout. If either parent uses other eye drops or wears contacts, their eye doctor or pharmacist can answer what the label leaves open.`,
       },
     ],
   },
@@ -1299,7 +1299,7 @@ export const DAILY_20261124_C: Guide[] = [
     addedOn: '2026-11-24',
     body: [
       {
-        p: `Yes, you can order Quell for a neighbor. Check out as a guest, put their name and street address in the shipping section, and use your own email so the receipt and tracking reach someone who checks it. Settle the cost between you however you like. Before they use it, they should read the Drug Facts panel themselves, especially the egg and bird allergy warning, and ask a pharmacist about anything the label doesn’t cover.`,
+        p: `Yes, you can order Quell for a neighbor. Check out as a guest, put their name and street address in the shipping section, and use your own email so the receipt and tracking reach someone who checks it. Settle the cost between you however you like. Before they use it, they should read the Drug Facts panel themselves, including the warnings line, and ask a pharmacist about anything the label doesn’t cover.`,
       },
       { h: 'When a neighbor asks for help' },
       {
@@ -1324,7 +1324,7 @@ export const DAILY_20261124_C: Guide[] = [
       },
       { h: 'What your neighbor should read first' },
       {
-        p: `A lubricating eye drop is still a drug with a label, and the person using it should read that label, not hear it secondhand. The warning section reads: {warnings}. Quell contains emu oil, so anyone with an egg or bird allergy should ask a doctor before use. The directions say: {directions}.`,
+        p: `A lubricating eye drop is still a drug with a label, and the person using it should read that label, not hear it secondhand. The warning section reads: {warnings}. Quell contains emu oil, which is why that line mentions eggs and birds; a doctor or pharmacist can help if it applies. The directions say: {directions}.`,
       },
       {
         p: `If your neighbor wears contact lenses, uses prescription or other eye drops, or is under an eye doctor’s care, the label doesn’t give directions for those situations. Encourage them to ask their pharmacist or eye doctor first. Printing the [Drug Facts page](/drug-facts) in large type can help if the carton’s print is small.`,
@@ -1574,11 +1574,11 @@ export const DAILY_20261124_C: Guide[] = [
       },
       { h: 'Egg or bird allergy' },
       {
-        p: `One ingredient comes with a specific warning. Quell’s label reads: {warnings}. That line is there because of the emu oil. If you have an egg or bird allergy, ask a doctor before using Quell, even though it contains no parabens. More detail is in [Egg or bird allergy? Read this before Quell](/guides/egg-or-bird-allergy-and-quell).`,
+        p: `The panel’s warnings line reads: {warnings}. That line is there because of the emu oil, which supports the tear film’s oil layer. If it applies to you, a doctor or pharmacist can help. More detail is in [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell).`,
       },
       { h: 'If you’ve reacted to eye drops before' },
       {
-        p: `A paraben-free label doesn’t mean a drop suits every eye. If a past product made your eyes sting or itch, bring both labels to your eye doctor or pharmacist and compare them line by line. If Quell bothers you, the label sets the line for stopping: {stopUse} The complete panel is on our [Drug Facts page](/drug-facts).`,
+        p: `If a past product made your eyes sting or itch, bring both labels to your eye doctor or pharmacist and compare them line by line. Quell’s label also sets out when to stop and ask a doctor: {stopUse} The complete panel is on our [Drug Facts page](/drug-facts).`,
       },
     ],
     faq: [
@@ -1628,7 +1628,7 @@ export const DAILY_20261124_C: Guide[] = [
         p: `Start with the active ingredients. For Quell they are {actives}. Then the inactive ingredients, which for Quell are: {inactives}. If you know you’re sensitive to something, look for it here before the visit.`,
       },
       {
-        p: `Next, the Uses line, which says what the product is for: {uses}. The directions, so the doctor knows the intended dose: {directions}. And the warnings: {warnings}. If you have an egg or bird allergy, say so, since that line is there for a reason.`,
+        p: `Next, the Uses line, which says what the product is for: {uses}. The directions, so the doctor knows the intended dose: {directions}. And the warnings: {warnings}. If that line applies to you, mention it so the doctor can take it into account.`,
       },
       { h: 'Write down how you actually use the drops' },
       {

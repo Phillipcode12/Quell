@@ -1062,7 +1062,7 @@ export const DAILY_20261113_A: Guide[] = [
       },
       { h: 'Is glycerin in eye drops right for you?' },
       {
-        p: `A label can tell you what’s in the bottle and what it’s for, but not whether it suits your eyes. Questions about contact lenses, children or using it with other eye drops aren’t covered on Quell’s label; ask your eye doctor or pharmacist. Searches about side effects are worth taking to a pharmacist too, who can go through the full panel with you.`,
+        p: `A label tells you what’s in the bottle and what it’s for. Questions about contact lenses, children or using it with other eye drops aren’t covered on Quell’s label, so your eye doctor or pharmacist is the one to ask. A pharmacist can also go through the full panel with you, line by line.`,
       },
       {
         p: `If you use the drop and something feels wrong, the label tells you what to do: {stopUse} The complete panel is on our [Drug Facts page](/drug-facts), and the [glycerol guide](/guides/glycerol-in-eye-drops) covers the ingredient’s place in Quell.`,

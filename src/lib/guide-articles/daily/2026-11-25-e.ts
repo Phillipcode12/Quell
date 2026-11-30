@@ -725,7 +725,7 @@ export const DAILY_20261125_E: Guide[] = [
       },
       { h: 'If sap, a needle or sawdust gets in your eye' },
       {
-        p: `A needle that pokes the eye, sap that gets smeared into it, or sawdust that won’t blink out is not dryness, and a lubricating drop won’t fix it. Don’t rub. Rinse gently with clean water, and if it still hurts or feels stuck, see an eye doctor or urgent care. If the eye was scratched or struck, go right away. The [tree farm guide](/guides/dry-eyes-at-a-christmas-tree-farm) covers the same risks from the customer’s side.`,
+        p: `A needle that pokes the eye, sap that gets smeared into it, or sawdust that won’t blink out is not dryness, so it calls for a different response. Don’t rub. Rinse gently with clean water, and if it still hurts or feels stuck, see an eye doctor or urgent care. If the eye was scratched or struck, go right away. The [tree farm guide](/guides/dry-eyes-at-a-christmas-tree-farm) covers the same risks from the customer’s side.`,
       },
       { h: 'The heated trailer and the propane heater' },
       {
@@ -916,7 +916,7 @@ export const DAILY_20261125_E: Guide[] = [
         p: `If your trainer has mentioned gritty, dry eyes from gym fans or outdoor sessions, a bottle of lubricating eye drops can be a thoughtful extra, never the whole gift. Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The label lists its Uses as: {uses}. Each bottle is {size}, small enough for a gym bag pocket.`,
       },
       {
-        p: `Before you give it, read the caution on the panel yourself: {warnings}. If they have an egg or bird allergy, choose a different gift. If they wear contact lenses, the label doesn’t give directions for using the drop with them, so they’d need to ask their eye doctor. Our [Drug Facts page](/drug-facts) has the full label, and [why eyes dry out at the gym](/guides/dry-eyes-at-the-gym) explains what the setting does.`,
+        p: `The panel’s caution reads: {warnings}. If that applies to your trainer, their doctor can help. The label doesn’t give directions for contact lenses, so a lens wearer can ask their eye doctor. Our [Drug Facts page](/drug-facts) has the full label, and [why eyes dry out at the gym](/guides/dry-eyes-at-the-gym) explains what the setting does.`,
       },
       { h: 'Sending it to them' },
       {

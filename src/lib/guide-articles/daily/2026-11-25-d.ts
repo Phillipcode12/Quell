@@ -743,7 +743,7 @@ export const DAILY_20261125_D: Guide[] = [
       },
       { h: 'One email, two people, two bottles' },
       {
-        p: `However you set up the email, each person should have their own bottle. The bottle’s tip comes close to the eye, and the label says: {tip}. Give each person a bottle and mark them apart with initials or a strip of tape. Read the label’s caution for each of you before ordering: {warnings}. The directions are the same for everyone it covers: {directions}. The whole panel is on our [Drug Facts page](/drug-facts).`,
+        p: `However you set up the email, each person should have their own bottle. The bottle’s tip comes close to the eye, and the label says: {tip}. Give each person a bottle and mark them apart with initials or a strip of tape. The label’s caution is the same for both of you: {warnings}. So are the directions: {directions}. The whole panel is on our [Drug Facts page](/drug-facts).`,
       },
       { h: 'Refunds and calls on a shared order' },
       {
@@ -926,7 +926,7 @@ export const DAILY_20261125_D: Guide[] = [
         p: `Lots of young adults spend their days on laptops and phones, and screens slow blinking, which lets the tear film evaporate between blinks. Heated dorms, dry offices and long drives add to it. If your grandchild has said their eyes feel dry or gritty at the end of the day, a bottle of lubricating drops tucked in with a lamp or a scarf can be a thoughtful touch.`,
       },
       {
-        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label gives its Uses as: {uses}. It comes as a {size} bottle, and the label notes its appearance: {milky}. Two cautions before you buy: ask first if they already use drops from their eye doctor, and read the label’s caution, which says: {warnings}. The full panel is on our [Drug Facts page](/drug-facts). Eye drops shouldn’t stand in for a checkup; if they mention pain or vision changes, encourage them to see an eye doctor.`,
+        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label gives its Uses as: {uses}. It comes as a {size} bottle, and the label notes its appearance: {milky}. If they already use drops from their eye doctor, that doctor is the one to ask about adding another, since the label doesn’t give directions for use with other drops. The label’s caution reads: {warnings}. The full panel is on our [Drug Facts page](/drug-facts). Eye drops shouldn’t stand in for a checkup; if they mention pain or vision changes, encourage them to see an eye doctor.`,
       },
       { h: 'Ordering online and shipping to them' },
       {
@@ -1093,7 +1093,7 @@ export const DAILY_20261125_D: Guide[] = [
       },
       { h: 'The dish room and sanitizer buckets' },
       {
-        p: `Dish machines throw out heavy steam each time the door opens, and the dish room is often the hottest corner of the kitchen. Stand to the side of the door as it lifts and let the steam clear before you reach in. Sanitizer buckets and cleaning sprays can sting if they splash. If a chemical gets into an eye, rinse right away as the kitchen’s safety posting or the product label directs, and call Poison Control or get medical help. A lubricating drop isn’t for that.`,
+        p: `Dish machines throw out heavy steam each time the door opens, and the dish room is often the hottest corner of the kitchen. Stand to the side of the door as it lifts and let the steam clear before you reach in. Sanitizer buckets and cleaning sprays can sting if they splash. If a chemical gets into an eye, rinse right away as the kitchen’s safety posting or the product label directs, and call Poison Control or get medical help. Save your lubricating drop for the everyday dryness of a long shift.`,
       },
       { h: 'Setup, cleanup and meal delivery' },
       {
@@ -1119,7 +1119,7 @@ export const DAILY_20261125_D: Guide[] = [
       },
       { h: 'When to step off the line and get help' },
       {
-        p: `A burn from steam or a hot pan, a splash of grease or chemicals, or anything stuck in the eye needs first aid and medical care, not drops. The label’s stop-use line also applies: {stopUse} An eye doctor can find the cause and decide what to do. See [eye symptoms that need a doctor](/guides/eye-symptoms-that-need-a-doctor) for more.`,
+        p: `A burn from steam or a hot pan, a splash of grease or chemicals, or anything stuck in the eye needs first aid and medical care right away. The label’s stop-use line also applies: {stopUse} An eye doctor can find the cause and decide what to do. See [eye symptoms that need a doctor](/guides/eye-symptoms-that-need-a-doctor) for more.`,
       },
     ],
     faq: [
@@ -1230,30 +1230,30 @@ export const DAILY_20261125_D: Guide[] = [
   },
   {
     slug: 'parent-cant-use-the-eye-drops-i-sent',
-    title: 'My parent can’t use the eye drops I sent. Now what?',
+    title: 'Sent eye drops to a parent? How refunds work',
     description:
-      'If a parent can’t or won’t use the Quell you sent, unopened bottles can be refunded to you within the window, with nothing mailed back. How it works.',
+      'If plans change after you send Quell to a parent, unopened bottles can be refunded to you within the window, with nothing mailed back. How it works.',
     category: 'returns',
     addedOn: '2026-11-25',
     body: [
       {
-        p: `If you sent Quell to a parent and it turns out they can’t use it, any unopened bottles can be refunded within {returnDays} days of delivery to their address. The refund goes to you, the person who paid, and the bottles don’t need to be mailed back. Opened bottles can’t be refunded. Call {phone} ({hours}) with your order number and the email you used at checkout.`,
+        p: `If you sent Quell to a parent and plans change, any unopened bottles can be refunded within {returnDays} days of delivery to their address. The refund goes to you, the person who paid, and the bottles don’t need to be mailed back. Opened bottles can’t be refunded. Call {phone} ({hours}) with your order number and the email you used at checkout.`,
       },
-      { h: 'Common reasons a parent can’t use the drops' },
+      { h: 'Common reasons plans change' },
       {
-        p: `Families send eye drops to parents for good reasons, and sometimes the plan doesn’t work out. The usual reasons we hear:`,
+        p: `Families send eye drops to parents for good reasons, and sometimes plans change along the way. The usual reasons we hear:`,
       },
       {
         list: [
-          `Their eye doctor already has them on a different drop, or told them not to add another one.`,
-          `The label’s caution applies to them. Quell’s reads: {warnings}.`,
+          `Their eye doctor already has them on a different drop and would like to keep that routine.`,
+          `They have a question about the label’s caution, which reads: {warnings}.`,
           `They find it hard to aim a drop or squeeze the bottle, especially with stiff hands or a tremor.`,
           `They live in a care community that manages residents’ medicines, and the staff need to approve anything new first.`,
           `They simply don’t want to change what they’re used to.`,
         ],
       },
       {
-        p: `Each of those is a reason to leave a bottle sealed if it hasn’t been opened yet. A sealed bottle keeps the refund open; an opened one doesn’t.`,
+        p: `In any of those cases, it helps to leave a bottle sealed if it hasn’t been opened yet. A sealed bottle keeps the refund open; an opened one doesn’t.`,
       },
       { h: 'What can be refunded' },
       {
@@ -1282,9 +1282,9 @@ export const DAILY_20261125_D: Guide[] = [
       {
         p: `Sometimes a parent would like to use the drops but can’t manage the bottle. Before asking for a refund, it may help to look at technique together. Our guides on [putting in eye drops using a mirror](/guides/how-to-put-in-eye-drops-using-a-mirror) and [putting in eye drops without flinching](/guides/how-to-put-in-eye-drops-without-flinching) have practical steps, and a pharmacist can show them in person. If their hands make it impossible, a family member or caregiver can help, following the directions: {directions}. Our guide on [going over an eye drop label with an aging parent](/guides/going-over-an-eye-drop-label-with-an-aging-parent) helps with that conversation.`,
       },
-      { h: 'If their eye doctor said no' },
+      { h: 'If their eye doctor has another plan' },
       {
-        p: `Follow the doctor. Don’t encourage a parent to use a drop their eye doctor has told them to skip, even to avoid wasting it. If they’ve already opened a bottle and been told to stop, it can’t be refunded, but their eyes matter more than the bottle. The label’s stop-use line also applies to anyone who has started using it: {stopUse}`,
+        p: `Go with the eye doctor’s advice; they know your parent’s eyes well. If a bottle has already been opened, it can’t be refunded, but following the doctor’s plan matters more than the bottle. The label’s stop-use line also applies to anyone who has started using it: {stopUse}`,
       },
       { h: 'If the box arrived damaged or wrong' },
       {
@@ -1306,7 +1306,7 @@ export const DAILY_20261125_D: Guide[] = [
       },
       {
         q: 'What if my dad opened the eye drops but can’t use them?',
-        a: `An opened bottle can’t be refunded. If the trouble is aiming the drop, a pharmacist or family member may be able to help; if his eye doctor said not to use it, he should follow that advice.`,
+        a: `An opened bottle can’t be refunded. If the trouble is aiming the drop, a pharmacist or family member may be able to help; if his eye doctor has a different plan, he should follow that advice.`,
       },
     ],
   },
@@ -1614,7 +1614,7 @@ export const DAILY_20261125_D: Guide[] = [
       },
       { h: 'Allergies: read the caution that is there' },
       {
-        p: `Quell doesn’t name a plant oil, but it does carry an allergy caution of its own. The warnings section reads: {warnings}. If you have a seed, nut or plant allergy, the absence of a plant oil from the list is useful to know, but it isn’t medical clearance; talk to your doctor or pharmacist before the first drop. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) covers the caution the label does print.`,
+        p: `Quell’s list doesn’t name a plant oil. Its warnings section has a caution of its own, which reads: {warnings}. If you have a seed, nut or plant allergy, bring the full list to your doctor or pharmacist; they can go over it with you. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) covers the caution the label does print.`,
       },
       { h: 'Plant-based and vegan questions' },
       {
@@ -1635,8 +1635,8 @@ export const DAILY_20261125_D: Guide[] = [
         a: `No. Light mineral oil is refined from petroleum, and emu oil comes from the emu, a bird. No plant oil is named on the label.`,
       },
       {
-        q: 'Can I use Quell if I have a seed or nut allergy?',
-        a: `Quell’s label doesn’t name a seed or nut oil, but that isn’t medical clearance. Ask your doctor or pharmacist before using it, and read the label’s caution for people with egg or bird allergies.`,
+        q: 'Does Quell list a seed or nut oil?',
+        a: `No. Quell’s label doesn’t name a seed or nut oil among its ingredients. If you have a seed or nut allergy, your doctor or pharmacist can review the full list with you, along with the label’s egg and bird caution.`,
       },
       {
         q: 'How do I find out where an eye drop ingredient comes from?',
@@ -1653,7 +1653,7 @@ export const DAILY_20261125_D: Guide[] = [
     addedOn: '2026-11-25',
     body: [
       {
-        p: `No. “Milky” describes how some eye drops look, not a milk ingredient. Quell’s label says {milky}, and the site explains the color comes from its natural oil-based ingredients. Neither its active nor its inactive ingredient list includes milk or any dairy product. If you have a specific allergy, read the full Drug Facts panel, including its egg and bird caution, and ask your doctor or pharmacist before using it.`,
+        p: `No. “Milky” describes how some eye drops look, not a milk ingredient. Quell’s label says {milky}, and the site explains the color comes from its natural oil-based ingredients. Neither its active nor its inactive ingredient list includes milk or any dairy product. If you have a specific allergy, the full Drug Facts panel lists every ingredient, and your doctor or pharmacist can go over it with you.`,
       },
       { h: 'Why some eye drops look like milk' },
       {
@@ -1672,7 +1672,7 @@ export const DAILY_20261125_D: Guide[] = [
       },
       { h: 'Dairy-free isn’t the same as allergy-free' },
       {
-        p: `People who ask about milk are often thinking about a food allergy or sensitivity. Quell lists no dairy ingredient, but it does carry a different allergy caution. The warnings section reads: {warnings}. Emu oil comes from a bird, which is one reason people read that caution carefully. Our page on [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains what the caution says and who should talk to a doctor first.`,
+        p: `People who ask about milk are often thinking about a food allergy or sensitivity. Quell lists no dairy ingredient, but it does carry a different allergy caution. The warnings section reads: {warnings}. That line is there because emu oil, which comes from a bird, is one of the inactive ingredients. Our page on [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains the wording.`,
       },
       {
         p: `Honey is also on the list, as manuka honey. If you have any allergy and aren’t sure how an ingredient relates to it, ask your doctor or pharmacist before the first drop and bring the label with you.`,

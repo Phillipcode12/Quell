@@ -301,7 +301,7 @@ export const DAILY_20261121_C: Guide[] = [
       },
       { h: 'What the Quell label covers' },
       {
-        p: `Quell is a preservative-free eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses statement reads: {uses}. The directions are short: {directions}. The panel adds a caution that matters before the first drop: {warnings}. If that applies to you, read [Egg or bird allergy? Read this before Quell](/guides/egg-or-bird-allergy-and-quell) first.`,
+        p: `Quell is a preservative-free eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses statement reads: {uses}. The directions are short: {directions}. The panel also includes this caution: {warnings}. [Egg or bird allergy and Quell’s emu oil](/guides/egg-or-bird-allergy-and-quell) explains where it comes from.`,
       },
       {
         p: `For handling, the label says: {tip}. For storage: {storage}. A truck cab in a Goldsboro July runs far hotter than the top of that range, so keep the bottle in a lunch bag or bring it inside.`,
@@ -804,7 +804,7 @@ export const DAILY_20261121_C: Guide[] = [
         p: `Quell is a preservative-free lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists the Uses as: {uses}. For directions it says: {directions}. That’s three times a day, so a busy day can be built around it: once before the morning’s work, once at lunch, once mid-afternoon, or whatever pattern fits your schedule.`,
       },
       {
-        p: `The label also reminds you: {tip}. Wash your hands before using it, especially after shaking hands at a holiday event. For storage, the panel says: {storage}. If your office turns the heat way down during a holiday shutdown, take the bottle home with you. Read this caution before you buy: {warnings}. Everything else is on the [Drug Facts page](/drug-facts).`,
+        p: `The label also reminds you: {tip}. Wash your hands before using it, especially after shaking hands at a holiday event. For storage, the panel says: {storage}. If your office turns the heat way down during a holiday shutdown, take the bottle home with you. The panel’s caution line is part of that page too: {warnings}. Everything else is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'If your eyes still bother you in January' },
       {
@@ -1128,7 +1128,7 @@ export const DAILY_20261121_C: Guide[] = [
         p: `Quell is a preservative-free lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists its Uses as: {uses}. Directions: {directions}. Since your eyes may water for a moment after a drop, many hosts put it in a few minutes before going on mic or on camera rather than right before reading a script.`,
       },
       {
-        p: `Wash your hands first, especially after handling shared headphones or microphones, and keep the tip clean: {tip}. Keep the bottle somewhere steady in temperature: {storage}. Note this caution before ordering: {warnings}. The [Drug Facts page](/drug-facts) has the whole label, and you can [buy Quell from the home page](/#buy).`,
+        p: `Wash your hands first, especially after handling shared headphones or microphones, and keep the tip clean: {tip}. Keep the bottle somewhere steady in temperature: {storage}. The label’s caution reads: {warnings}. The [Drug Facts page](/drug-facts) has the whole label, and you can [buy Quell from the home page](/#buy).`,
       },
       { h: 'When to see an eye doctor' },
       {
@@ -1488,7 +1488,7 @@ export const DAILY_20261121_C: Guide[] = [
     addedOn: '2026-11-21',
     body: [
       {
-        p: `“Caution should be used” on a drug label means the product isn’t forbidden for the people named, but they should stop and check before using it. On Quell, the warning reads: {warnings}. If you have an egg or bird allergy, the practical step is to ask your doctor or allergist before your first drop, with the full ingredient list in hand.`,
+        p: `“Caution should be used” on a drug label means the product isn’t forbidden for the people named, but they should stop and check before using it. On Quell, the warning reads: {warnings}. If that applies to you, your doctor or allergist can read the full ingredient list with you.`,
       },
       { h: 'Where the phrase appears on Quell’s panel' },
       {
@@ -1514,7 +1514,7 @@ export const DAILY_20261121_C: Guide[] = [
         p: `Quell’s caution names people with egg or bird allergies. The reason is in the ingredient list: emu oil, which comes from a bird, is one of the inactive ingredients. Here is the full list as printed: {inactives}. If you’ve ever reacted to eggs, poultry or feathers, or a doctor has told you that you have one of those allergies, this line is about you.`,
       },
       {
-        p: `If you don’t know whether you have one of those allergies, that uncertainty is itself a reason to ask before using the product. [Egg or bird allergy? Read this before Quell](/guides/egg-or-bird-allergy-and-quell) is the shorter, original page on this subject.`,
+        p: `If you aren’t sure whether you have one of those allergies, a doctor or allergist can help you find out. [Egg or bird allergy and Quell’s emu oil](/guides/egg-or-bird-allergy-and-quell) is the shorter, original page on this subject.`,
       },
       { h: 'What to do if the caution applies to you' },
       {
@@ -1527,7 +1527,7 @@ export const DAILY_20261121_C: Guide[] = [
       },
       { h: 'Buying for someone else' },
       {
-        p: `A caution is easy to overlook when you order for a parent, partner or friend. Before you buy, ask them about egg and bird allergies directly. If you’re giving Quell as a gift and can’t ask without spoiling the surprise, include a note pointing them to the warning line, and remind them that an unopened bottle can be refunded. We sell only to buyers 18 and older, but the person using the drops is the one the caution is written for.`,
+        p: `When you order for a parent, partner or friend, the caution travels with the bottle, so it’s kind to mention it. If you’re giving Quell as a gift, a short note pointing to the Warnings line keeps the surprise and covers the label, and an unopened bottle can be refunded if they change their mind. We sell only to buyers 18 and older, but the person using the drops is the one the caution is written for.`,
       },
       { h: 'If you used it and something feels wrong' },
       {
@@ -1553,7 +1553,7 @@ export const DAILY_20261121_C: Guide[] = [
       },
       {
         q: 'Why does Quell have a caution about egg and bird allergies?',
-        a: `One of its inactive ingredients is emu oil, which comes from a bird. People with egg or bird allergies should ask a doctor or allergist before using it.`,
+        a: `One of its inactive ingredients is emu oil, which comes from a bird, and the label’s caution refers to that ingredient. A doctor or allergist can help anyone the line applies to.`,
       },
     ],
   },

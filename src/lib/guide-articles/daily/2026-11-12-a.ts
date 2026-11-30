@@ -1060,7 +1060,7 @@ export const DAILY_20261112_A: Guide[] = [
       },
       {
         q: 'Can you give eye drops as a gift to a nurse?',
-        a: `Yes, with a little care. Check they don’t have an egg or bird allergy before giving Quell, since its label carries that caution, and ask whether they already have a drop they like.`,
+        a: `Yes. Long shifts under hospital air can leave eyes dry, and a bottle of Quell makes a practical thank-you. It helps to ask whether they already have a drop they like.`,
       },
       {
         q: 'Will Quell fit in a scrub pocket?',
@@ -1406,9 +1406,9 @@ export const DAILY_20261112_A: Guide[] = [
       {
         p: `Familiarity in food doesn’t tell you how it will feel in your eye; the eye and the stomach are different places. It does explain why the name turns up on so many ingredient lists.`,
       },
-      { h: 'Polysorbate 80 eye drops: side effects and the label' },
+      { h: 'Polysorbate 80 eye drops: what the label says' },
       {
-        p: `People often search for side effects of polysorbate 80 in eye drops, or whether it’s okay to use. The Drug Facts panel is the place that answers those questions for a specific product, through its warnings rather than a promise. For Quell, those are:`,
+        p: `People often search for side effects of polysorbate 80 in eye drops. The Drug Facts panel is the place to look for a specific product, and Quell’s panel sets out its lines this way:`,
       },
       {
         list: [
@@ -1443,7 +1443,7 @@ export const DAILY_20261112_A: Guide[] = [
       },
       {
         q: 'What are the side effects of polysorbate 80 eye drops?',
-        a: `A product’s Drug Facts panel lists what to watch for, and Quell’s is specific: {stopUse} If you’ve reacted to polysorbates before, ask a doctor or pharmacist first.`,
+        a: `Quell’s Drug Facts panel doesn’t list side effects; it lists when to stop and ask a doctor: {stopUse} If you’ve reacted to polysorbates before, a doctor or pharmacist can look at the full list with you.`,
       },
       {
         q: 'Is polysorbate 80 an active or inactive ingredient in eye drops?',

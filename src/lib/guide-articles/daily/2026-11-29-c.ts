@@ -1427,7 +1427,7 @@ export const DAILY_20261129_C: Guide[] = [
       },
       { h: 'Read the warnings once, at home' },
       {
-        p: `The middle of an airport isn’t the place to discover a warning that applies to you. Read the whole panel before your first trip with a new drop. Quell’s warnings include: {warnings}. The panel also notes: {doNotUse}. That second line matters on trips where the bottle has been through heat; if it ever looks different from the label’s description of {milky}, don’t use it.`,
+        p: `Reading the whole panel at home before your first trip with a new drop means you’ll know it well on the road. Quell’s warnings include: {warnings}. The panel also notes: {doNotUse}. That second line matters on trips where the bottle has been through heat; if it ever looks different from the label’s description of {milky}, don’t use it.`,
       },
       { h: 'A small travel checklist' },
       {

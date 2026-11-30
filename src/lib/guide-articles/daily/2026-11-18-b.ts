@@ -970,7 +970,7 @@ export const DAILY_20261118_B: Guide[] = [
         p: `Quell is a lubricating eye drop, not a saline rinse. Its actives are {actives}, and its label lists the use as: {uses}. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss. The directions read: {directions}. Its label also says: {milky}, which surprises people expecting a clear liquid like saline. Read the whole panel on the [Drug Facts page](/drug-facts).`,
       },
       {
-        p: `Don’t use Quell to flush debris, chemicals or anything else out of an eye; that’s what an eyewash and medical care are for. If you’re using saline, an eyewash or other eye drops alongside Quell, the label doesn’t cover combining them, so check with a pharmacist. And the label’s limit applies: {stopUse}`,
+        p: `For flushing debris, chemicals or anything else out of an eye, an eyewash and medical care are the right tools. If you’re using saline, an eyewash or other eye drops alongside Quell, the label doesn’t cover combining them, so check with a pharmacist. And the label’s limit applies: {stopUse}`,
       },
     ],
     faq: [

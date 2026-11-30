@@ -1025,7 +1025,7 @@ export const DAILY_20261129_B: Guide[] = [
         list: [
           `If a drop with oil makes your vision feel briefly filmy and that bothers you, mention it to a pharmacist; they can suggest what to look at instead.`,
           `If you know you react to an ingredient, read the inactive list too, not just the actives.`,
-          `Quell’s panel also cautions: {warnings}. Read the whole Warnings section before you buy any drop.`,
+          `Quell’s panel also includes this line: {warnings}. The whole Warnings section is worth a read on any drop.`,
           `If you wear contact lenses, neither ingredient question is answered by Quell’s label, which doesn’t cover lenses. Ask your eye doctor.`,
         ],
       },
@@ -1187,7 +1187,7 @@ export const DAILY_20261129_B: Guide[] = [
       },
       { h: 'Ask before you send it' },
       {
-        p: `Eye drops are a personal-care product with a Drug Facts label, not a candle or a mug. A quick, casual question ("Do your eyes get dry on those long shifts?") tells you whether the gift will be welcome. It also gives you a chance to mention the one caution on Quell’s label that matters most for a gift: {warnings}. Anyone with an egg or bird allergy should know that before opening it.`,
+        p: `Eye drops are a personal-care product with a Drug Facts label, not a candle or a mug. A quick, casual question ("Do your eyes get dry on those long shifts?") tells you whether the gift will be welcome. It also gives you a chance to mention the label’s caution line: {warnings}.`,
       },
       { h: 'How to order it for them' },
       {
@@ -1212,7 +1212,7 @@ export const DAILY_20261129_B: Guide[] = [
       },
       { h: 'If it isn’t used' },
       {
-        p: `If your volunteer already has eye drops they like, or the allergy caution applies, an unopened bottle can be refunded within {returnDays} days of delivery without sending it back. You, as the buyer, call {phone} ({hours}) with the order number. Opened bottles can’t be refunded.`,
+        p: `If your volunteer already has eye drops they like, an unopened bottle can be refunded within {returnDays} days of delivery without sending it back. You, as the buyer, call {phone} ({hours}) with the order number. Opened bottles can’t be refunded.`,
       },
       { h: 'When a gift isn’t the answer' },
       {
@@ -1620,9 +1620,9 @@ export const DAILY_20261129_B: Guide[] = [
       {
         p: `Polysorbate 80 isn’t the only ingredient people screen labels for. Quell’s Warnings section adds a caution of its own: {warnings}. Others look for preservatives, propylene glycol or boric acid; [eye drops without propylene glycol or boric acid](/guides/eye-drops-without-propylene-glycol-or-boric-acid) and [eye drop ingredients to avoid](/guides/eye-drop-ingredients-to-avoid) cover those searches. The rule is the same for all of them: read both ingredient lists, and confirm anything personal with a pharmacist or eye doctor.`,
       },
-      { h: 'If you bought Quell and want to skip it' },
+      { h: 'If you change your mind after ordering' },
       {
-        p: `If you ordered Quell and then learned it contains an ingredient you’ve been told to avoid, an unopened bottle can be refunded within {returnDays} days of delivery without sending it back. Call {phone} ({hours}) with the order number. Opened bottles can’t be refunded. If you’re allergic to an ingredient, [can I return eye drops if I’m allergic?](/guides/can-i-return-eye-drops-if-im-allergic) has more.`,
+        p: `If you ordered Quell and later change your mind, an unopened bottle can be refunded within {returnDays} days of delivery without sending it back. Call {phone} ({hours}) with the order number. Opened bottles can’t be refunded. [Ingredient questions after ordering eye drops?](/guides/can-i-return-eye-drops-if-im-allergic) covers talking an ingredient through with a pharmacist.`,
       },
     ],
     faq: [

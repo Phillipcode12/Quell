@@ -876,7 +876,7 @@ export const DAILY_20261112_D: Guide[] = [
         ],
       },
       {
-        p: `If you include Quell, a couple of notes help it land well. The label reads: {warnings}, because the formula includes emu oil, so check if the driver has an egg or bird allergy before you give it. The solution is {milky}, which is normal, so mention it in the card so it doesn’t surprise them. Its storage line also matters in a truck: {storage}. Encourage them to keep it in a bag, not on the dash.`,
+        p: `If you include Quell, a couple of notes help it land well. The label reads: {warnings}. That line is tied to the emu oil in the formula. The solution is {milky}, which is normal, so mention it in the card so it doesn’t surprise them. Its storage line also matters in a truck: {storage}. Encourage them to keep it in a bag, not on the dash.`,
       },
       {
         p: `[Eye drops for truck drivers](/guides/eye-drops-for-truck-drivers) covers how drivers use drops on the job and where to keep them in the cab; this page is just about the gift.`,
@@ -906,7 +906,7 @@ export const DAILY_20261112_D: Guide[] = [
       },
       {
         q: 'Are eye drops a good gift for a truck driver?',
-        a: 'For many drivers, yes, since hours in front of heater and AC vents can leave eyes dry. Check for an egg or bird allergy first, because Quell’s label carries a caution for those.',
+        a: 'For many drivers, yes, since hours in front of heater and AC vents can leave eyes dry. Quell’s small bottle tucks easily into a duffel or a door pocket.',
       },
       {
         q: 'Where should I ship a gift for an over-the-road driver?',
@@ -1232,7 +1232,7 @@ export const DAILY_20261112_D: Guide[] = [
       },
       { h: 'Checking ingredients for allergies' },
       {
-        p: `Because the full list is printed, you can check it against anything you know you react to. Quell’s label carries one specific caution: {warnings}. That comes from the emu oil. If any other ingredient gives you pause, take the list to a pharmacist before ordering. The full panel is on the [Drug Facts](/drug-facts) page.`,
+        p: `Because the full list is printed, you can check it against anything you know you react to. Quell’s label carries one specific caution: {warnings}. That comes from the emu oil. If you have a question about any other ingredient, a pharmacist can go over the list with you. The full panel is on the [Drug Facts](/drug-facts) page.`,
       },
       { h: 'What eye drops are not' },
       {

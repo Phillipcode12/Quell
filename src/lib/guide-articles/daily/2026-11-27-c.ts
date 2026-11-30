@@ -413,7 +413,7 @@ export const DAILY_20261127_C: Guide[] = [
     addedOn: '2026-11-27',
     body: [
       {
-        p: `Poultry farm workers get dry, irritated eyes from three things: fine dust from litter, feed and feathers; ammonia that builds up when houses are closed against the cold; and long shifts in heated or fan-driven air. Wear close-fitting eyewear, wash before touching your eyes, and use a lubricating drop as its label directs. Eyes that burn from fumes need fresh air, a rinse and medical advice, not drops.`,
+        p: `Poultry farm workers get dry, irritated eyes from three things: fine dust from litter, feed and feathers; ammonia that builds up when houses are closed against the cold; and long shifts in heated or fan-driven air. Wear close-fitting eyewear, wash before touching your eyes, and use a lubricating drop as its label directs. Eyes that burn from fumes need fresh air, a rinse and medical advice first.`,
       },
       { h: 'Why poultry houses are hard on the eyes' },
       {
@@ -433,7 +433,7 @@ export const DAILY_20261127_C: Guide[] = [
         p: `Cold weather changes the air inside. To hold heat, ventilation is often turned down to minimum, and furnaces or brooders warm the house. Two things follow. Heated air carries less relative humidity, so the tear film evaporates faster between blinks. And with less fresh air coming in, ammonia from the litter can build up, which many workers notice as stinging, watering eyes the moment they walk in on a cold morning.`,
       },
       {
-        p: `Watery eyes from ammonia aren’t a sign your eyes are well lubricated; they’re a sign something is irritating them. Tell whoever runs the farm if the air smells sharp or makes your eyes sting, since ventilation settings are their call. If the fumes make your eyes burn and it doesn’t ease once you’re outside, rinse them with clean water, call Poison Control at 1-800-222-1222, or get medical care. A lubricating drop isn’t for chemical exposure.`,
+        p: `Watery eyes from ammonia aren’t a sign your eyes are well lubricated; they’re a sign something is irritating them. Tell whoever runs the farm if the air smells sharp or makes your eyes sting, since ventilation settings are their call. If the fumes make your eyes burn and it doesn’t ease once you’re outside, rinse them with clean water, call Poison Control at 1-800-222-1222, or get medical care. Chemical exposure calls for rinsing and medical advice; the drop is for everyday dryness.`,
       },
       { h: 'Summer: tunnel fans and heat' },
       {
@@ -1141,7 +1141,7 @@ export const DAILY_20261127_C: Guide[] = [
       {
         p: `Once you have a lubricating drop, follow its directions. Quell’s: {directions}. Its warning: {warnings}. And for handling: {tip}. Everything is on the [Drug Facts page](/drug-facts).`,
       },
-      { h: 'When a dry eye drop isn’t the right choice' },
+      { h: 'When to check with an eye doctor' },
       {
         p: `Choosing a dry eye drop assumes dryness is the problem. If your eyes itch intensely, hurt, produce discharge, are sensitive to light, or your vision has changed, the right next step is an eye doctor, who can find the cause and decide what to do. Quell’s label is explicit: {stopUse}`,
       },
@@ -1303,7 +1303,7 @@ export const DAILY_20261127_C: Guide[] = [
         p: `If the recipient isn’t on your FSA, just pay with a regular card. Quell checks out as a guest, ships from Brentwood, Tennessee, to any US address, and costs {shipping} to ship, or nothing on {freeBottles} or more bottles. You can ship to a different address than your billing address; see [shipping to a different address](/guides/can-i-ship-to-a-different-address-than-billing). The site promises no delivery date, so order early for Christmas.`,
       },
       {
-        p: `A gift note helps: point the recipient to the label. Quell’s Uses line reads, {uses}, and its caution reads, {warnings}. Someone with an egg or bird allergy should read that caution before using it. The full panel is on the [Drug Facts page](/drug-facts).`,
+        p: `A gift note helps: point the recipient to the label. Quell’s Uses line reads, {uses}, and its caution reads, {warnings}. The full panel is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'What about an HSA?' },
       {
@@ -1533,9 +1533,9 @@ export const DAILY_20261127_C: Guide[] = [
       {
         p: `The {returnDays}-day window runs from delivery, not from the order date or from your doctor visit. If you bought a supply a while ago and your appointment comes later, check the delivery date in your tracking email. [When does the refund window start?](/guides/when-does-the-eye-drop-refund-window-start) has examples. If the window has passed, call anyway and explain; we can tell you what applies.`,
       },
-      { h: 'If the doctor said to stop because of a reaction' },
+      { h: 'If the advice was about how your eyes felt' },
       {
-        p: `If you stopped because your eyes reacted, such as stinging, swelling or pain after using the drops, the medical side matters more than the refund. Keep the bottle and its carton so your doctor or pharmacist can see the ingredients. Quell’s active ingredients are {actives}; its inactive ingredients are {inactives}. The label also cautions: {warnings}. If you think you’re having an allergic reaction, get medical care. Our guide on [returns if you’re allergic](/guides/can-i-return-eye-drops-if-im-allergic) covers the order side of that case.`,
+        p: `If you stopped because your eyes felt uncomfortable, your doctor’s advice comes first and the refund can wait. Keep the bottle and its carton so your doctor or pharmacist can see the ingredients. Quell’s active ingredients are {actives}; its inactive ingredients are {inactives}. The label also includes this caution: {warnings}. Our guide on [refunds for unopened bottles](/guides/can-i-return-eye-drops-if-im-allergic) covers the order side.`,
       },
       { h: 'If the doctor wants you to use a different product' },
       {
@@ -1626,7 +1626,7 @@ export const DAILY_20261127_C: Guide[] = [
       },
       { h: 'Questions about mineral oil and your eyes' },
       {
-        p: `If you’ve been told to avoid oils in your eyes, or you’ve had a reaction to an eye product before, show the label to your eye doctor or pharmacist before you use Quell. The label’s stop-use rule applies to any reaction: {stopUse} You can [order Quell from the home page](/#buy) once you know it’s right for you; it ships from Brentwood, Tennessee, to US addresses.`,
+        p: `If your eye doctor has given you advice about oil-based drops, show them the label; they can read it alongside your history. The label’s stop-use rule applies to any reaction: {stopUse} When you’re ready, you can [order Quell from the home page](/#buy); it ships from Brentwood, Tennessee, to US addresses.`,
       },
     ],
     faq: [

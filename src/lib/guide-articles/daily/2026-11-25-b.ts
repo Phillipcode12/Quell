@@ -704,7 +704,7 @@ export const DAILY_20261125_B: Guide[] = [
       },
       { h: 'Check the label before you buy' },
       {
-        p: `A gift that goes in someone’s eyes needs a quick look at the Drug Facts panel first. Its Uses read: {uses}. The warnings say: {warnings}. If she has an egg or bird allergy, skip this gift; our [egg or bird allergy guide](/guides/egg-or-bird-allergy-and-quell) explains why the label says so. The panel doesn’t give directions for contact lenses, so if she wears them, she should ask her eye doctor before using it. The full panel is on the [Drug Facts page](/drug-facts).`,
+        p: `A gift that goes in someone’s eyes needs a quick look at the Drug Facts panel first. Its Uses read: {uses}. The warnings say: {warnings}. If that line applies to her, her doctor or pharmacist can talk it through; our [egg or bird allergy guide](/guides/egg-or-bird-allergy-and-quell) explains where it comes from. The panel doesn’t give directions for contact lenses, so if she wears them, her eye doctor can advise. The full panel is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'Ordering so it stays a surprise' },
       {
@@ -1184,7 +1184,7 @@ export const DAILY_20261125_B: Guide[] = [
       },
       { h: 'What Quell’s label says' },
       {
-        p: `Quell is sold as Preservative-Free Lubricating Eye Drops, in a {size} bottle. Its active ingredients are {actives}, and the inactive list reads: {inactives}. The Uses line on the Drug Facts panel reads: {uses}. Directions: {directions}. The whole panel is published on our [Drug Facts page](/drug-facts), so you can read it before you buy, not after.`,
+        p: `Quell is sold as Preservative-Free Lubricating Eye Drops, in a {size} bottle. Its active ingredients are {actives}, and the inactive list reads: {inactives}. The Uses line on the Drug Facts panel reads: {uses}. Directions: {directions}. The whole panel is published on our [Drug Facts page](/drug-facts), so you can read every line whenever you like.`,
       },
       {
         p: `A preservative-free multi-dose bottle still needs careful handling. The label says: {tip}. It also carries a caution: {warnings}. It doesn’t give directions for contact lenses, children or use with other drops; ask your eye doctor or pharmacist about those.`,
@@ -1418,21 +1418,21 @@ export const DAILY_20261125_B: Guide[] = [
   },
   {
     slug: 'can-i-return-eye-drops-if-im-allergic',
-    title: 'Can I return eye drops if I’m allergic?',
+    title: 'Ingredient questions after ordering eye drops?',
     description:
-      'Bought Quell, then saw the egg and bird allergy caution? Unopened bottles can be refunded within {returnDays} days of delivery. What happens if one is opened.',
+      'A question about an ingredient after your Quell order arrives? Who can answer it, and how unopened bottles are refunded within {returnDays} days.',
     category: 'returns',
     addedOn: '2026-11-25',
     body: [
       {
-        p: `Yes, if the bottle is unopened. If you bought Quell and then realized its egg and bird allergy caution applies to you, an unopened bottle can be refunded within {returnDays} days of delivery, and you don’t need to send it back. Opened bottles can’t be refunded, returned or resold, for health and safety reasons. Call {phone} during {hours} with your order number. If you used it and had a reaction, stop and contact a doctor.`,
+        p: `A pharmacist or your doctor can go over any ingredient on Quell’s label with you, often in a few minutes. If you decide not to open the bottle, it can be refunded within {returnDays} days of delivery, and you don’t need to send it back. Opened bottles can’t be refunded, returned or resold, for health and safety reasons. To start a refund, call {phone} during {hours} with your order number.`,
       },
-      { h: 'Why the label mentions allergies' },
+      { h: 'What the label says about its ingredients' },
       {
-        p: `Quell’s Drug Facts panel carries this caution: {warnings}. The reason is in the formula. One of the inactive ingredients is emu oil, and people with egg or bird allergies are asked to use caution. The full inactive list reads: {inactives}. Our guide to [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution, and [what “caution should be used” means](/guides/what-does-caution-should-be-used-mean) looks at the wording itself.`,
+        p: `Quell’s Drug Facts panel lists every ingredient. One of the inactive ingredients is emu oil, chosen to support the tear film’s oil layer, and because it comes from a bird the panel includes this line: {warnings}. The full inactive list reads: {inactives}. Our guide to [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution, and [what “caution should be used” means](/guides/what-does-caution-should-be-used-mean) looks at the wording itself.`,
       },
       {
-        p: `People sometimes notice the caution only after the box arrives, especially if a friend recommended the drops or someone else placed the order. That’s exactly what the refund on unopened bottles is for.`,
+        p: `People often read the panel closely only after the box arrives, especially when a friend recommended the drops or someone else placed the order. A pharmacist can walk through any line with you, and if you’d rather not open the bottle, the refund on unopened bottles keeps that simple.`,
       },
       { h: 'If the bottle is still sealed' },
       {
@@ -1453,41 +1453,41 @@ export const DAILY_20261125_B: Guide[] = [
       {
         p: `The terms are plain: opened eye drops can’t be refunded, returned or resold, for health and safety reasons. A bottle that has been opened can’t be confirmed to be untouched, so it can’t go back to anyone else. If you ordered several bottles and opened one, the others can still be refunded while they’re sealed and within {returnDays} days of delivery; see [opened one bottle: can I return the rest?](/guides/opened-one-bottle-can-i-return-the-rest).`,
       },
-      { h: 'If you had a reaction' },
+      { h: 'If your eyes need a closer look' },
       {
-        p: `Stop using the drops. Any reaction after using an eye drop is a reason to call a doctor, and severe symptoms such as trouble breathing or swelling of the face or lips need emergency care right away. The label’s own stopping rule reads: {stopUse} If you swallowed any, or a child did, the label says: {swallowed}. Bring the carton or a photo of the Drug Facts panel to the appointment so the doctor can see every ingredient.`,
+        p: `If anything feels off after using any eye drop, stop and call a doctor; trouble breathing or swelling of the face or lips needs emergency care right away. The label’s own stopping rule reads: {stopUse} If you swallowed any, or a child did, the label says: {swallowed}. Bring the carton or a photo of the Drug Facts panel to the appointment so the doctor can see every ingredient.`,
       },
       {
         p: `Once you’re taken care of, you’re welcome to call us about the order. We can’t give medical advice by phone, but we can answer questions about the order itself; our guide to [order questions vs. medical questions](/guides/order-questions-vs-medical-questions) explains the difference.`,
       },
       { h: 'If the drops were a gift' },
       {
-        p: `When someone else ordered the drops for you, the order belongs to the buyer, so the buyer usually needs to make the call with their order number. If you’re the buyer and the recipient tells you about an allergy, call while the bottles are still sealed. Our guide to [calling about an order for someone else](/guides/calling-about-an-eye-drop-order-for-someone-else) covers what to have ready. If the order was paid with HSA or FSA money, see [refunds on eye drops bought with HSA or FSA money](/guides/refunds-on-eye-drops-bought-with-hsa-or-fsa).`,
+        p: `When someone else ordered the drops for you, the order belongs to the buyer, so the buyer usually needs to make the call with their order number. If you’re the buyer and the recipient would rather not open the gift, call while the bottles are still sealed. Our guide to [calling about an order for someone else](/guides/calling-about-an-eye-drop-order-for-someone-else) covers what to have ready. If the order was paid with HSA or FSA money, see [refunds on eye drops bought with HSA or FSA money](/guides/refunds-on-eye-drops-bought-with-hsa-or-fsa).`,
       },
       { h: 'Checking the label before you order' },
       {
-        p: `The simplest way to avoid this is to read the label before buying. The whole panel, including the caution and every ingredient, is published on our [Drug Facts page](/drug-facts). If you have allergies to anything on it, or you aren’t sure, ask a pharmacist or your doctor first. Allergic to honey? Manuka honey is also on the inactive list; [this guide](/guides/honey-allergy-and-manuka-honey-eye-drops) covers what the label does and doesn’t say about it.`,
+        p: `The whole panel, including the caution and every ingredient, is published on our [Drug Facts page](/drug-facts), so you can read it at your own pace. If you have a question about anything on it, a pharmacist or your doctor can help. Curious about the honey? Manuka honey is also on the inactive list; [this guide](/guides/honey-allergy-and-manuka-honey-eye-drops) covers what the label says about it.`,
       },
       { h: 'Damaged or wrong orders are different' },
       {
-        p: `An allergy is a change-of-mind refund on unopened bottles. Orders that arrive damaged, incorrect or with a broken tamper seal are handled differently: contact us within {returnDays} days and we’ll replace them at no charge. Either way, the number to call is {phone}, during {hours}. Our general guide to [returning eye drops](/guides/can-you-return-eye-drops) lays out every case.`,
+        p: `Deciding not to open a bottle is a change-of-mind refund. Orders that arrive damaged, incorrect or with a broken tamper seal are handled differently: contact us within {returnDays} days and we’ll replace them at no charge. Either way, the number to call is {phone}, during {hours}. Our general guide to [returning eye drops](/guides/can-you-return-eye-drops) lays out every case.`,
       },
     ],
     faq: [
       {
-        q: 'Can I get a refund on eye drops if I’m allergic to an ingredient?',
+        q: 'Can I get a refund if I decide not to open my eye drops?',
         a: 'Yes, if the bottle is unopened and it’s within {returnDays} days of delivery. Call {phone} with your order number; you don’t need to send the bottle back. Opened bottles can’t be refunded.',
       },
       {
-        q: 'Why does Quell have an egg and bird allergy warning?',
-        a: 'The formula includes emu oil as an inactive ingredient, and the label asks people with egg or bird allergies to use caution. The exact wording is: {warnings}.',
+        q: 'Why does Quell’s label mention eggs and birds?',
+        a: 'The formula includes emu oil as an inactive ingredient, chosen to support the tear film’s oil layer. Because emu oil comes from a bird, the label includes this line: {warnings}.',
       },
       {
-        q: 'What should I do if I have a reaction to eye drops?',
-        a: 'Stop using them and contact a doctor. Trouble breathing or swelling of the face or lips needs emergency care right away. Bring the carton or a photo of the label.',
+        q: 'When should I call a doctor after using eye drops?',
+        a: 'If anything feels off, stop and contact a doctor. Trouble breathing or swelling of the face or lips needs emergency care right away. Bring the carton or a photo of the label.',
       },
       {
-        q: 'Do I have to send back eye drops I’m allergic to?',
+        q: 'Do I have to mail back unopened Quell bottles for a refund?',
         a: 'No. Unopened Quell bottles are refunded within {returnDays} days of delivery without being sent back. You keep the sealed bottle.',
       },
     ],
@@ -1681,7 +1681,7 @@ export const DAILY_20261125_B: Guide[] = [
       },
       { h: '1. The warnings' },
       {
-        p: `Start with the section that could rule the product out for you. Quell’s warnings read: {warnings}. If you have an egg or bird allergy, stop here and talk to a doctor or pharmacist before using it; our guide to [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution. If you aren’t sure whether the caution applies, the same advice holds.`,
+        p: `Start with the Warnings section. Quell’s reads: {warnings}. If that line applies to you, or you aren’t sure, a doctor or pharmacist can talk it through; our guide to [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains where it comes from.`,
       },
       { h: '2. The ingredients' },
       {

@@ -1148,7 +1148,7 @@ export const DAILY_20261118_D: Guide[] = [
       },
       { h: 'Why you shouldn’t stock up on drops to spend an HSA' },
       {
-        p: `Because the HSA balance carries over, buying a year of eye drops in December gains you nothing tax-wise, and it has a real downside. Every bottle has an expiration date, and a box of extras in a closet may sit past it. Quell’s label also has a storage range that a drawer near a radiator or a summer garage can exceed: {storage}. And the label says not to use it in this case: {doNotUse}.`,
+        p: `Because the HSA balance carries over, buying a year of eye drops in December gains you nothing tax-wise, and it brings a practical catch. Every bottle has an expiration date, and a box of extras in a closet may sit past it. Quell’s label also has a storage range that a drawer near a radiator or a summer garage can exceed: {storage}. And the label says not to use it in this case: {doNotUse}.`,
       },
       {
         p: `A better plan is to buy what you’ll use over the next few months. Orders of {freeBottles} or more bottles ship free, which is a reason to buy several at once, but not a reason to buy a year’s worth. [Do eye drops expire?](/guides/do-eye-drops-expire) explains what the date on the carton means.`,
@@ -1388,7 +1388,7 @@ export const DAILY_20261118_D: Guide[] = [
       },
       {
         q: 'Are eye drops a strange gift for an accountant?',
-        a: 'On their own, they can feel like a hint. Tucked into a basket with other desk goodies for someone who has mentioned tired, dry eyes, they make more sense. Check the label’s egg and bird allergy caution first.',
+        a: 'On their own, they can feel like a hint. Tucked into a basket with other desk goodies for someone who has mentioned tired, dry eyes, they make more sense, especially with a note that says what the drop is for.',
       },
     ],
   },

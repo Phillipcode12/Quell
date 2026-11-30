@@ -246,7 +246,7 @@ export const ORDERING_GUIDES: Guide[] = [
     slug: 'ordering-eye-drops-for-someone-else',
     title: 'Ordering eye drops for someone else',
     description:
-      'Sending Quell to a parent, partner or friend: entering their address, what they should read before using it, and the allergy caution to check first.',
+      'Sending Quell to a parent, partner or friend: entering their address, sending it as a gift, and the label lines to share with them.',
     category: 'ordering',
     body: [
       {
@@ -254,7 +254,7 @@ export const ORDERING_GUIDES: Guide[] = [
       },
       { h: 'Check one thing before you send it' },
       {
-        p: `Quell’s warnings open with: {warnings}. The formula contains emu oil. If the person you are buying for has an egg or bird allergy, talk to them, and ideally to their doctor, before ordering.`,
+        p: `Quell’s warnings open with: {warnings}. The formula contains emu oil. It helps to share that line with the person you are buying for; their doctor can answer any questions about it.`,
       },
       { h: 'What they should read' },
       {
@@ -430,7 +430,7 @@ export const ORDERING_GUIDES: Guide[] = [
       },
       { h: 'There is no counter to ask at' },
       {
-        p: `For Quell there is no pharmacy counter and no prescription: it is ordered here and shipped to you. That also means no pharmacist at the point of sale, so if you want to know whether it suits you, ask your own pharmacist or eye doctor before ordering.`,
+        p: `For Quell there is no pharmacy counter and no prescription: it is ordered here and shipped to you. That also means no pharmacist at the point of sale, so for questions about your own eyes, your pharmacist or eye doctor is the person to ask, and the full label is on the Drug Facts page.`,
       },
       { h: 'Delivery instead of pickup' },
       {

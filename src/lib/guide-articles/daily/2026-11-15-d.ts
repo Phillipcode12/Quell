@@ -78,7 +78,7 @@ export const DAILY_20261115_D: Guide[] = [
         p: `Quell is made by {company}, based in Brentwood, Tennessee, just south of Nashville in Williamson County, and orders ship from there. Checkout works without an account, shipping is {shipping}, and orders of {freeBottles} or more bottles ship free. We email tracking once a package leaves, though we don’t promise a delivery date. Davidson County addresses are covered on the [Nashville page](/eye-drops/nashville-tn), and the rest of the state is on the [Tennessee page](/eye-drops/state/tennessee).`,
       },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The label’s Uses read: {uses}. The directions say: {directions}. One caution comes first, before you buy: {warnings}. The full panel is on the [Drug Facts page](/drug-facts).`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The label’s Uses read: {uses}. The directions say: {directions}. The label’s caution reads: {warnings}. The full panel is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'Keeping a bottle in a Tennessee car' },
       {
@@ -279,7 +279,7 @@ export const DAILY_20261115_D: Guide[] = [
         p: `Quell ships from Brentwood, near Nashville, to Memphis, Germantown, Collierville, Bartlett and every other US address. There’s no account to set up, standard shipping is {shipping}, and {freeBottles} or more bottles ship free. You’ll get a tracking email, but no delivery date is promised. Details for the city are on the [Memphis page](/eye-drops/memphis-tn) and the statewide [Tennessee page](/eye-drops/state/tennessee).`,
       },
       {
-        p: `On the label, Quell’s Uses read: {uses}. Directions: {directions}. Read the warning before ordering: {warnings}. In a Memphis summer, the storage line matters most: {storage}. A parked car can run far hotter than that, so carry the bottle with you instead. More on that in [can you leave eye drops in a hot car?](/guides/eye-drops-in-a-hot-car).`,
+        p: `On the label, Quell’s Uses read: {uses}. Directions: {directions}. Warnings: {warnings}. In a Memphis summer, the storage line matters most: {storage}. A parked car can run far hotter than that, so carry the bottle with you instead. More on that in [can you leave eye drops in a hot car?](/guides/eye-drops-in-a-hot-car).`,
       },
       { h: 'When a Memphis eye doctor should take over' },
       {
@@ -467,7 +467,7 @@ export const DAILY_20261115_D: Guide[] = [
       },
       { h: 'What the Quell label covers' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Uses on the Drug Facts panel read: {uses}. The directions read: {directions}. Check the caution before ordering: {warnings}. The label adds a storage range: {storage}. A car parked at a Georgia mall in July can get far hotter than that inside. The complete panel is on the [Drug Facts page](/drug-facts).`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Uses on the Drug Facts panel read: {uses}. The directions read: {directions}. Its caution line says: {warnings}. The label adds a storage range: {storage}. A car parked at a Georgia mall in July can get far hotter than that inside. The complete panel is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'Getting Quell in metro Atlanta' },
       {
@@ -572,7 +572,7 @@ export const DAILY_20261115_D: Guide[] = [
       },
       { h: 'What Quell’s Drug Facts say' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists the Uses as: {uses}. Directions: {directions}. Read this caution before you order: {warnings}. Keep the bottle clean according to the label: {tip}. You can read the entire panel on the [Drug Facts page](/drug-facts).`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists the Uses as: {uses}. Directions: {directions}. The panel’s caution: {warnings}. Keep the bottle clean according to the label: {tip}. You can read the entire panel on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'Ordering to Charlotte and Mecklenburg County' },
       {
@@ -680,7 +680,7 @@ export const DAILY_20261115_D: Guide[] = [
       },
       { h: 'What the label says, and getting Quell' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. Directions: {directions}. Read the caution before you order: {warnings}. The full Drug Facts panel is on the [Drug Facts page](/drug-facts).`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. Directions: {directions}. The Warnings section reads: {warnings}. The full Drug Facts panel is on the [Drug Facts page](/drug-facts).`,
       },
       {
         p: `Quell ships from Brentwood, Tennessee, to Raleigh, Durham, Cary, Chapel Hill and anywhere else in the United States. There’s no account to create, and a tracking email follows once your order leaves. We don’t promise a delivery date. If you change your mind, unopened bottles qualify for this: {returns}. More on the [Raleigh page](/eye-drops/raleigh-nc) and the [North Carolina page](/eye-drops/state/north-carolina).`,
@@ -979,7 +979,7 @@ export const DAILY_20261115_D: Guide[] = [
         p: `Wash your hands in the hall bathroom first, then follow the label: {directions}. Protect the tip as the label says: {tip}. Keep your own bottle and don’t share it with a roommate, since a bottle tip that touches someone else’s eye is no longer clean.`,
       },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. Read the caution before ordering: {warnings}. The label’s storage line reads: {storage}. Next to a hot radiator is outside that range, so keep the bottle in a desk drawer instead. The full panel is on our [Drug Facts page](/drug-facts).`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. The label’s caution says: {warnings}. The label’s storage line reads: {storage}. Next to a hot radiator is outside that range, so keep the bottle in a desk drawer instead. The full panel is on our [Drug Facts page](/drug-facts).`,
       },
       { h: 'Ordering as a student' },
       {
@@ -1089,7 +1089,7 @@ export const DAILY_20261115_D: Guide[] = [
         p: `Step off camera to do it. Wash your hands, then follow the label: {directions}. Keep the tip clean, as the label says: {tip}. Your keyboard, mouse and desk are all surfaces. A drop can blur your vision for a moment, so give it time to clear before you jump back into a ranked match; [is it normal for vision to blur after eye drops?](/guides/is-it-normal-for-vision-to-blur-after-eye-drops) explains more.`,
       },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. Before you buy, read the caution: {warnings}. Store it as the label directs: {storage}. That rules out sitting on top of a warm PC case. The whole label is on the [Drug Facts page](/drug-facts).`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. Its caution reads: {warnings}. Store it as the label directs: {storage}. That rules out sitting on top of a warm PC case. The whole label is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'Streaming eye strain and what the label leaves to a doctor' },
       {
@@ -1408,7 +1408,7 @@ export const DAILY_20261115_D: Guide[] = [
       },
       { h: 'What Quell’s label says' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. Before you buy, read the caution: {warnings}. The complete panel is on our [Drug Facts page](/drug-facts). If you wear contact lenses on duty, the label doesn’t cover use with lenses; ask your eye doctor or pharmacist. The same applies to using it with other eye drops.`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. The label’s Warnings section says: {warnings}. The complete panel is on our [Drug Facts page](/drug-facts). If you wear contact lenses on duty, the label doesn’t cover use with lenses; ask your eye doctor or pharmacist. The same applies to using it with other eye drops.`,
       },
       { h: 'Police officer eye exams and vision standards' },
       {
@@ -1507,7 +1507,7 @@ export const DAILY_20261115_D: Guide[] = [
         p: `Shop hands are rarely clean. Before using any eye drop, wash with soap and water to remove grease and solvent, and dry your hands on a clean towel, not a shop rag. Then follow the label: {directions}. The label’s handling line reads: {tip}. A workbench, toolbox lid or creeper all count.`,
       },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. Before ordering, read the caution: {warnings}. The full label is on our [Drug Facts page](/drug-facts). If you use other eye drops or wear contact lenses, the label doesn’t cover combining them; ask your eye doctor or pharmacist.`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. Here’s the caution from the panel: {warnings}. The full label is on our [Drug Facts page](/drug-facts). If you use other eye drops or wear contact lenses, the label doesn’t cover combining them; ask your eye doctor or pharmacist.`,
       },
       { h: 'Where to keep a bottle at work' },
       {

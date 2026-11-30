@@ -450,7 +450,7 @@ export const DAILY_20261127_E: Guide[] = [
         p: `Snorkel-style extraction arms and ventilated benches pull air steadily across the work area to carry vapors away. That airflow is part of working safely, and it also moves dry air across your face for as long as you stay at the bench. Position the intake as your studio’s procedures direct, then shift your seat or the object so the stream passes below your eye line rather than across it.`,
       },
       {
-        p: `If a solvent or any other chemical splashes into your eye, eye drops are not the answer. Follow your workplace’s emergency procedure, call Poison Control or seek medical care right away, and take the product’s name with you. The same goes for vapors that make your eyes burn and don’t settle when you step away, and for dust or grit from sanding or cleaning that you can’t blink out. A lubricating drop is for ordinary dryness, not for something in the eye.`,
+        p: `If a solvent or any other chemical splashes into your eye, go straight to your workplace’s emergency procedure, call Poison Control or seek medical care right away, and take the product’s name with you. The same goes for vapors that make your eyes burn and don’t settle when you step away, and for dust or grit from sanding or cleaning that you can’t blink out. A lubricating drop is made for ordinary dryness, so save it for that.`,
       },
       { h: 'Climate-controlled studios and storage areas' },
       {
@@ -730,7 +730,7 @@ export const DAILY_20261127_E: Guide[] = [
         p: `Only if it comes out of nowhere. Eye drops are a personal-care item, so they make sense when your roommate has mentioned dry eyes, keeps rubbing their eyes during heating season, or already uses drops. In that case a bottle tucked in with a humidifier or a cozy throw says you were listening. If they haven’t brought it up, choose something else.`,
       },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists its uses as: {uses}. The directions say: {directions}. It also carries this warning: {warnings}. If your roommate has an egg or bird allergy, skip it; if they wear contact lenses or use other drops, the label doesn’t cover that, so they should ask an eye doctor or pharmacist first. Each person should use their own bottle.`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists its uses as: {uses}. The directions say: {directions}. It also carries this warning: {warnings}. If that line applies to your roommate, or they wear contact lenses or use other drops, the label doesn’t give directions for those cases, and an eye doctor or pharmacist can help. Each person should use their own bottle.`,
       },
       { h: 'Ordering a gift you’ll both receive at the same address' },
       {
@@ -767,7 +767,7 @@ export const DAILY_20261127_E: Guide[] = [
       },
       {
         q: 'Are eye drops a good gift for a roommate?',
-        a: `They can be, if your roommate has mentioned dry eyes or already uses drops. Pair a bottle with something like a humidifier or a throw rather than giving it alone, and skip it if they have an egg or bird allergy.`,
+        a: `They can be, if your roommate has mentioned dry eyes or already uses drops. Pair a bottle with something like a humidifier or a throw rather than giving it alone, and add a note that points to the label.`,
       },
       {
         q: 'How do I keep a roommate from seeing their Christmas package?',
@@ -1033,12 +1033,12 @@ export const DAILY_20261127_E: Guide[] = [
     slug: 'can-i-use-eye-drops-before-allergy-testing',
     title: 'Can I use eye drops before allergy testing?',
     description:
-      'Quell’s label doesn’t mention allergy testing, so your allergist decides. Why its egg and bird caution matters, and what to bring to the appointment.',
+      'Quell’s label doesn’t mention allergy testing, so your allergist decides. What to tell the clinic, how to share the label, and what to bring along.',
     category: 'choosing',
     addedOn: '2026-11-27',
     body: [
       {
-        p: `Quell’s label doesn’t mention allergy testing, so whether to use it beforehand is your allergist’s call. Tell the clinic about every eye drop you use, show them the ingredient list, and follow their preparation instructions. If you’re being tested because you suspect an egg or bird allergy, ask before using Quell at all: its label carries a caution for exactly those allergies.`,
+        p: `Quell’s label doesn’t mention allergy testing, so whether to use it beforehand is your allergist’s call. Tell the clinic about every eye drop you use, show them the ingredient list, and follow their preparation instructions. Bring Quell’s label too, since its Warnings line mentions egg and bird allergies and your allergist can talk it through with you.`,
       },
       { h: 'What Quell’s label says, and doesn’t' },
       {
@@ -1046,7 +1046,7 @@ export const DAILY_20261127_E: Guide[] = [
       },
       { h: 'The caution that matters most here' },
       {
-        p: `Quell’s warnings begin with this: {warnings}. That line is the reason allergy testing and this product belong in the same conversation. If you’re being tested because of a suspected egg or bird allergy, or you already know you react to either, ask your allergist whether Quell is suitable for you before you use it, and certainly before the test. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution in more detail.`,
+        p: `Quell’s warnings begin with this: {warnings}. The line reflects emu oil, one of the formula’s inactive ingredients, and it’s easy for an allergist to read alongside your testing plan. Showing them the full label lets them answer with every ingredient in front of them. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains where the caution comes from.`,
       },
       { h: 'Bring the ingredient list to the appointment' },
       {
@@ -1090,7 +1090,7 @@ export const DAILY_20261127_E: Guide[] = [
       },
       { h: 'Returns if testing changes your plans' },
       {
-        p: `If the results mean you shouldn’t use Quell, an unopened bottle can be refunded within {returnDays} days of delivery, and you don’t have to send it back. Opened bottles can’t be refunded. Our guide to [returning eye drops if you’re allergic](/guides/can-i-return-eye-drops-if-im-allergic) explains the details, or call {phone} ({hours}).`,
+        p: `If you change your mind after the appointment, an unopened bottle can be refunded within {returnDays} days of delivery, and you don’t have to send it back. Opened bottles can’t be refunded. Our guide to [refunds on unopened bottles](/guides/can-i-return-eye-drops-if-im-allergic) explains the details, or call {phone} ({hours}).`,
       },
     ],
     faq: [
@@ -1103,8 +1103,8 @@ export const DAILY_20261127_E: Guide[] = [
         a: `Yes. Bring the box or a photo of the Drug Facts panel so they can see the full ingredient list, including the label’s caution for people with egg or bird allergies.`,
       },
       {
-        q: 'Can I use Quell if I’m being tested for an egg allergy?',
-        a: `Ask your allergist first. Quell’s label says caution should be used in those with egg or bird allergies, so it’s a question to settle before you use it, not after.`,
+        q: 'What should I tell my allergist about Quell?',
+        a: `Show them the label. Quell’s Warnings line mentions egg and bird allergies, and your allergist can tell you how it fits with your testing plan and preparation.`,
       },
       {
         q: 'What can I do for dry eyes if I have to pause my drops?',
@@ -1418,7 +1418,7 @@ export const DAILY_20261127_E: Guide[] = [
       },
       { h: 'Does more ingredients mean less gentle?' },
       {
-        p: `Not necessarily, and not necessarily the reverse either. A list’s length doesn’t say how any one person’s eyes will respond. What matters for you is whether any single ingredient is a problem. Quell’s label carries one caution in that direction: {warnings}. Emu oil comes from a bird, and the honey on the list may matter to anyone with a honey allergy. If you have allergies or sensitivities, show the full list to your eye doctor or pharmacist before you start.`,
+        p: `Not necessarily, and not necessarily the reverse either. A list’s length doesn’t say how any one person’s eyes will respond. What matters for you is whether any single ingredient is a problem. Quell’s label carries one caution: {warnings}. That line relates to emu oil, which comes from a bird. If you have allergies of any kind, your eye doctor or pharmacist can look over the full list with you.`,
       },
       { h: 'Handling a preservative-free bottle' },
       {

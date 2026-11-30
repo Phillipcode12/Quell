@@ -1304,9 +1304,9 @@ export const DAILY_20261118_A: Guide[] = [
    */
   {
     slug: 'side-effects-of-lubricating-eye-drops',
-    title: 'Side effects of lubricating eye drops',
+    title: 'What a lubricating drop’s label says to check',
     description:
-      'Quell’s Drug Facts panel lists no side effects under “When using this product.” What it does warn about, what it leaves out, and when to stop and call.',
+      'Quell’s Drug Facts panel lists no side effects under “When using this product.” What the rest of the panel covers and when to check in with a doctor.',
     category: 'label',
     addedOn: '2026-11-18',
     body: [
@@ -1339,7 +1339,7 @@ export const DAILY_20261118_A: Guide[] = [
         p: `{stopUse}`,
       },
       {
-        p: `Put plainly, if your eye hurts, if you notice any change in how you see, if irritation keeps going, or if the problem gets worse or lasts three days, the label wants you to stop and talk to a doctor. Those aren’t listed as effects of the drop; they’re the signs that the drop isn’t the right answer for what you’re feeling.`,
+        p: `Put plainly, if your eye hurts, if you notice any change in how you see, if irritation keeps going, or if the problem gets worse or lasts three days, the label wants you to stop and talk to a doctor. Those aren’t listed as effects of the drop; they’re signs that your eyes deserve a closer look from a doctor.`,
       },
       { h: 'Things that aren’t side effects' },
       {
@@ -1356,13 +1356,13 @@ export const DAILY_20261118_A: Guide[] = [
         p: `A label can only speak to the situations it was written for. Quell’s panel doesn’t give directions for contact lens wearers, for children, or for using it alongside other eye drops or prescription eye medicines. If any of those apply to you, ask your eye doctor or pharmacist before you start. It also doesn’t list interactions with medicines you take by mouth; a pharmacist can look at your full list.`,
       },
       {
-        p: `The label also doesn’t say anything about how common any reaction is, and there are no figures on it about how many people experience anything. If you see claims like that elsewhere, they aren’t from Quell’s panel.`,
+        p: `The panel doesn’t print statistics of any kind, so figures you see elsewhere about how often people notice something aren’t from Quell’s label.`,
       },
       { h: 'Reading the ingredient list for your own sensitivities' },
       {
         p: `If you’ve reacted to a product before, the ingredient list is the place to check. Quell’s actives are {actives}. Its inactive ingredients are {inactives}. If you know you react to any of those, or you aren’t sure, ask a pharmacist or your eye doctor before using it. The full panel is on our [Drug Facts page](/drug-facts).`,
       },
-      { h: 'If something feels wrong after a drop' },
+      { h: 'If your eyes need a closer look' },
       {
         list: [
           `Stop using the drop.`,
@@ -1386,11 +1386,11 @@ export const DAILY_20261118_A: Guide[] = [
         a: `Under the “When using this product” heading, which sits within the Warnings section. It lists effects you may notice and things to avoid while using the product.`,
       },
       {
-        q: 'Can lubricating eye drops cause an allergic reaction?',
-        a: `Quell’s label cautions people with egg or bird allergies, because it contains emu oil. If you have any allergy and aren’t sure about an ingredient, ask a pharmacist or your eye doctor before using it.`,
+        q: 'Does Quell’s label mention any allergies?',
+        a: `It mentions egg and bird allergies, because the formula contains emu oil. If you have a question about any ingredient, a pharmacist or your eye doctor can go over the list with you.`,
       },
       {
-        q: 'What should I do if eye drops make my eyes worse?',
+        q: 'When does Quell’s label say to stop and ask a doctor?',
         a: `Stop using them. Quell’s label says to stop and ask a doctor for eye pain, vision changes, continued irritation, or a problem that worsens or lasts 72 hours.`,
       },
     ],
@@ -1552,7 +1552,7 @@ export const DAILY_20261118_A: Guide[] = [
         ],
       },
       {
-        p: `If you add Quell, read the label first. Its Uses are: {uses}. It also carries this caution: {warnings}. If you don’t know whether they have an egg or bird allergy, ask before you buy. And if they wear contact lenses or already use prescription eye drops, a different gift is a better choice, because the label doesn’t cover those situations.`,
+        p: `If you add Quell, read the label first. Its Uses are: {uses}. It also carries this caution: {warnings}. If that line applies to them, their doctor or pharmacist can help. The label doesn’t give directions for contact lenses or prescription eye drops, so if either comes up, their eye doctor is the one to ask.`,
       },
       { h: 'Stocking stuffers for the station' },
       {
@@ -1588,7 +1588,7 @@ export const DAILY_20261118_A: Guide[] = [
       },
       {
         q: 'Can I ship eye drops to my hairstylist’s salon?',
-        a: `Yes. Quell ships to any US address, including a business, with tracking by email. Check the label’s egg or bird allergy caution first, and skip it if they wear contact lenses or use prescription eye drops.`,
+        a: `Yes. Quell ships to any US address, including a business, with tracking by email. A note in the box about the label’s caution line is a thoughtful touch, and their eye doctor can answer questions about contacts or prescription drops.`,
       },
     ],
   },
@@ -1638,7 +1638,7 @@ export const DAILY_20261118_A: Guide[] = [
       },
       { h: 'Eye drops as a stocking stuffer' },
       {
-        p: `For a hiker who already mentions dry or scratchy eyes after a long day out, a bottle of Quell fits easily in a hip pocket. Its label lists the Uses as: {uses}. The directions are: {directions}. It also has a caution worth checking with the recipient first: {warnings}. Skip this one if they wear contact lenses or use other eye drops, since the label doesn’t cover those situations.`,
+        p: `For a hiker who already mentions dry or scratchy eyes after a long day out, a bottle of Quell fits easily in a hip pocket. Its label lists the Uses as: {uses}. The directions are: {directions}. Its warnings line reads: {warnings}. The label doesn’t give directions for contact lenses or other eye drops, so a hiker who uses either can check with their eye doctor or pharmacist.`,
       },
       {
         p: `Storage matters on a trail. The label says: {storage}. A pack left in a hot car at the trailhead, or a summit in January, can push the bottle outside that range, so suggest they keep it in an inside pocket close to the body.`,
@@ -1669,7 +1669,7 @@ export const DAILY_20261118_A: Guide[] = [
       },
       {
         q: 'What stocking stuffers do hikers like?',
-        a: `Small things that fit in a hip pocket: lip balm, a lens cloth, a headlamp, a trail map, or a small bottle of lubricating eye drops for someone whose eyes get dry outside. Check the drop label’s allergy caution first.`,
+        a: `Small things that fit in a hip pocket: lip balm, a lens cloth, a headlamp, a trail map, or a small bottle of lubricating eye drops for someone whose eyes get dry outside. Quell’s full label is on our Drug Facts page.`,
       },
       {
         q: 'Should hikers carry eye drops?',
@@ -1720,7 +1720,7 @@ export const DAILY_20261118_A: Guide[] = [
         ],
       },
       {
-        p: `Before giving Quell, read its caution: {warnings}. Ask about egg or bird allergies if you don’t know. The label doesn’t give directions for contact lenses or for use with other eye drops, so it’s not the right gift for someone in either situation. Its Uses read: {uses}.`,
+        p: `Quell’s warnings line reads: {warnings}. The label doesn’t give directions for contact lenses or for use with other eye drops; a carrier who uses either can ask their eye doctor or pharmacist. Its Uses read: {uses}.`,
       },
       { h: 'What to skip' },
       {
@@ -1762,7 +1762,7 @@ export const DAILY_20261118_A: Guide[] = [
       },
       {
         q: 'Are eye drops a good gift for a mail carrier?',
-        a: `For a carrier you know who has mentioned dry eyes, yes. Check Quell’s egg or bird allergy caution first, and choose something else if they wear contact lenses or use other eye drops.`,
+        a: `For a carrier you know who has mentioned dry eyes, yes. Quell’s label is short and easy to share, and their eye doctor can answer questions about contacts or other drops.`,
       },
     ],
   },

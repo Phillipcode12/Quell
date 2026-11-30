@@ -65,7 +65,7 @@ export const FEATURED_GUIDES: Guide[] = [
         ],
       },
       {
-        p: `Quell meets each of these, and you can [see prices and buy](/#buy) whenever you are ready. If something here is unclear, call {phone} before you order, not after.`,
+        p: `Quell meets each of these, and you can [see prices and buy](/#buy) whenever you are ready. If something here is unclear, call {phone}; we’re glad to help.`,
       },
     ],
   },
@@ -111,7 +111,7 @@ export const FEATURED_GUIDES: Guide[] = [
       },
       { h: 'If your eyes are sensitive' },
       {
-        p: `If you have reacted to an eye drop before, or you use several products, the most useful thing you can do is bring the labels to your eye doctor or pharmacist and ask which ingredients to avoid. Quell’s label adds one specific caution to know before you order: {warnings}.`,
+        p: `If you have reacted to an eye drop before, or you use several products, the most useful thing you can do is bring the labels to your eye doctor or pharmacist and ask which ingredients to avoid. Quell’s label also includes this caution: {warnings}.`,
       },
       { h: 'What preservative-free doesn’t tell you' },
       {
@@ -247,7 +247,7 @@ export const FEATURED_GUIDES: Guide[] = [
       },
       { h: 'Who should check first' },
       {
-        p: `Quell’s label opens its warnings with this: {warnings}. The caution exists because the formula contains emu oil. If that applies to you, ask your doctor before ordering.`,
+        p: `Quell’s label opens its warnings with this: {warnings}. The caution exists because the formula contains emu oil. If that applies to you, your doctor can talk it through.`,
       },
       {
         p: `If you use prescribed eye drops, wear contact lenses, or are thinking about drops for a child, ask too. The label doesn’t give directions for those situations.`,

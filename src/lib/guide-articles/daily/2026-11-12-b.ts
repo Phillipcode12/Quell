@@ -1241,7 +1241,7 @@ export const DAILY_20261112_B: Guide[] = [
       {
         p: `The thin oily layer on top of your tears slows the watery layer underneath from evaporating. Anything that speeds evaporation puts more strain on it: dry, windy, heated or air-conditioned air, or long stretches at a screen, where people blink less often. A drop with an emollient brings an oily component of its own instead of only adding water-friendly moisture. Whether that suits your eyes is a question for your eye doctor, who can look at the surface directly.`,
       },
-      { h: 'Emollient eye drops: side effects and warnings' },
+      { h: 'Emollient eye drops: what the label says' },
       {
         p: `The place to look for warnings is the Drug Facts panel of the specific product, not a general article about a category. Quell’s warnings read: {warnings}. The emu oil among its inactive ingredients is the reason for the egg and bird caution. Its stop-use section reads: {stopUse}`,
       },
@@ -1454,7 +1454,7 @@ export const DAILY_20261112_B: Guide[] = [
       },
       { h: 'The egg and bird caution' },
       {
-        p: `Separately from pregnancy, Quell’s label cautions people with egg or bird allergies, because the formula contains emu oil. If you’ve ever reacted to eggs or birds, say so when you ask about the drops. [Egg or bird allergy? Read this before Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution.`,
+        p: `Separately from pregnancy, Quell’s label mentions egg and bird allergies, because the formula contains emu oil. If that applies to you, mention it when you ask about the drops. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the line.`,
       },
       { h: 'Comfort steps that don’t involve a drug' },
       {

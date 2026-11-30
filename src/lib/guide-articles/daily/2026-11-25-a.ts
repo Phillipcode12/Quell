@@ -779,10 +779,10 @@ export const DAILY_20261125_A: Guide[] = [
       },
       { h: 'Are eye drops a weird gift for a boyfriend?' },
       {
-        p: `As the main gift, probably. As a small add-on for someone who has mentioned dry, scratchy or tired eyes, it’s practical and thoughtful. Tuck a bottle in his stocking, or pair it with sunglasses or a desk lamp so the gift is about comfort rather than a complaint. If he hasn’t mentioned his eyes, skip it, and choose something else on this list.`,
+        p: `As the main gift, probably. As a small add-on for someone who has mentioned dry, scratchy or tired eyes, it’s practical and thoughtful. Tuck a bottle in his stocking, or pair it with sunglasses or a desk lamp so the gift is about comfort rather than a complaint. If he hasn’t mentioned his eyes, something else on this list may be the better match.`,
       },
       {
-        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists its uses as: {uses}. Before you give it, read the warning: {warnings}. Emu oil is one of its ingredients, so if he has an egg or bird allergy, choose a different gift. If he wears contacts or already uses other drops, the label doesn’t cover that. He should ask his eye doctor or pharmacist. Our guide on [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution.`,
+        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists its uses as: {uses}. The label’s warning reads: {warnings}. Emu oil is one of its ingredients, which is why that line is there; if it applies to him, his doctor can help. If he wears contacts or already uses other drops, the label doesn’t give directions for that, so his eye doctor or pharmacist is the one to ask. Our guide on [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution.`,
       },
       { h: 'One bottle each, even if you live together' },
       {
@@ -800,7 +800,7 @@ export const DAILY_20261125_A: Guide[] = [
       },
       {
         q: 'Is it weird to give my boyfriend eye drops for Christmas?',
-        a: 'As the main gift, it might be. As a small stocking add-on for someone who has mentioned dry or tired eyes, it’s practical. Pair it with sunglasses or a desk lamp, and skip it if he has an egg or bird allergy.',
+        a: 'As the main gift, it might be. As a small stocking add-on for someone who has mentioned dry or tired eyes, it’s practical. Pair it with sunglasses or a desk lamp, and glance at the label’s egg and bird allergy caution together.',
       },
       {
         q: 'What is a good Christmas gift for a boyfriend who games all night?',
@@ -1302,7 +1302,7 @@ export const DAILY_20261125_A: Guide[] = [
       },
       { h: 'Ask first, or surprise them?' },
       {
-        p: `A surprise can be sweet, but eye drops are a medicine, so a few questions come first. Quell’s label carries this warning: {warnings}. It contains emu oil, so if your partner has an egg or bird allergy, don’t order it for them. If they wear contact lenses or already use other eye drops, the label doesn’t cover that, and they should ask their eye doctor or pharmacist. Our guide to [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution.`,
+        p: `A surprise can be sweet, and a quick look at the label makes it easy. Quell’s label carries this warning: {warnings}. It contains emu oil, the reason for that line; if it applies to your partner, their doctor can help. If they wear contact lenses or already use other eye drops, the label doesn’t give directions for that, so their eye doctor or pharmacist can answer it. Our guide to [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution.`,
       },
       {
         p: `It also helps to ask whether they want drops at all. Someone who has mentioned dry, tired eyes after work will probably appreciate it. Someone who hasn’t may wonder why you bought it.`,
@@ -1474,7 +1474,7 @@ export const DAILY_20261125_A: Guide[] = [
       },
       {
         list: [
-          `Allergies: Quell’s warning reads: {warnings}. It contains emu oil, so skip it for anyone with an egg or bird allergy.`,
+          `Allergies: Quell’s warning reads: {warnings}. It contains emu oil, the reason that line appears.`,
           `Contact lenses: the label doesn’t give directions for wearing lenses, so a coworker who wears them should ask their eye doctor first.`,
           `Other drops: the label doesn’t cover use alongside other eye drops. Their eye doctor or pharmacist can answer that.`,
           `Interest: some people would rather not be bought eye drops at all. A quick “would this help?” avoids an awkward moment.`,

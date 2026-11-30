@@ -73,7 +73,7 @@ export const DAILY_20261123_D: Guide[] = [
       },
       { h: 'What Quell’s label covers' },
       {
-        p: `Quell is a preservative-free lubricating eye drop. Its Drug Facts panel lists its uses: {uses}. The directions say: {directions}. Its active ingredients are {actives}, and it’s designed to reinforce the tear film’s oil layer to help reduce moisture loss. One caution matters before you order: {warnings}. The full panel is on the [Drug Facts page](/drug-facts).`,
+        p: `Quell is a preservative-free lubricating eye drop. Its Drug Facts panel lists its uses: {uses}. The directions say: {directions}. Its active ingredients are {actives}, and it’s designed to reinforce the tear film’s oil layer to help reduce moisture loss. The label’s caution reads: {warnings}. The full panel is on the [Drug Facts page](/drug-facts).`,
       },
       {
         p: `{appearance} The label also notes: {milky}. Store the bottle as directed: {storage}, which matters in a car glovebox in an Illinois January.`,
@@ -293,7 +293,7 @@ export const DAILY_20261123_D: Guide[] = [
       },
       { h: 'What the Quell label says' },
       {
-        p: `Quell is a preservative-free lubricating eye drop. Its label lists these uses: {uses}. The directions: {directions}. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss, with {actives} as active ingredients. Before ordering, read this caution: {warnings}. The full panel is on the [Drug Facts page](/drug-facts), and storage is {storage}.`,
+        p: `Quell is a preservative-free lubricating eye drop. Its label lists these uses: {uses}. The directions: {directions}. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss, with {actives} as active ingredients. Its Warnings section says: {warnings}. The full panel is on the [Drug Facts page](/drug-facts), and storage is {storage}.`,
       },
       { h: 'Ordering Quell in Greenwood' },
       {
@@ -487,7 +487,7 @@ export const DAILY_20261123_D: Guide[] = [
         p: `Quell is a preservative-free lubricating eye drop. Its label lists these uses: {uses}. The directions are: {directions}. That schedule fits a working day more easily than you’d expect: once before your first client, once at lunch or a midday gap, and once at the end of the day. Wash your hands first, tilt your head back, apply the drop, and blink a few times. {tip}, which matters in a room full of oils and linens.`,
       },
       {
-        p: `Give your eyes a minute before you start the next session, especially since an oil-containing drop can blur briefly. {appearance} The caution on the label is worth reading before you buy: {warnings}. The [Drug Facts page](/drug-facts) has the full panel.`,
+        p: `Give your eyes a minute before you start the next session, especially since an oil-containing drop can blur briefly. {appearance} The label’s caution line reads: {warnings}. The [Drug Facts page](/drug-facts) has the full panel.`,
       },
       { h: 'Mobile and spa settings' },
       {
@@ -653,7 +653,7 @@ export const DAILY_20261123_D: Guide[] = [
         p: `Quell is a preservative-free lubricating eye drop. The label lists its uses: {uses}. The directions: {directions}. On an eight- or ten-hour shift, a natural pattern is a drop in each eye before you clock in, one at lunch, and one at the end of the shift. Use them at break time, away from the machines, after washing up. An oil-containing drop can blur briefly, so don’t run a machine, measure a part or drive until your vision is clear.`,
       },
       {
-        p: `Read the label’s caution before you order: {warnings}. The [Drug Facts page](/drug-facts) has the whole panel. Storage on the label is {storage}, which rules out a toolbox in an unheated corner of the shop in January or a truck in July. If you’re on the floor and struggling with tired eyes on nights, [dry eyes on the night shift](/guides/dry-eyes-on-the-night-shift) has more.`,
+        p: `The label’s Warnings section reads: {warnings}. The [Drug Facts page](/drug-facts) has the whole panel. Storage on the label is {storage}, which rules out a toolbox in an unheated corner of the shop in January or a truck in July. If you’re on the floor and struggling with tired eyes on nights, [dry eyes on the night shift](/guides/dry-eyes-on-the-night-shift) has more.`,
       },
       { h: 'Seasons in the shop' },
       {
@@ -729,7 +729,7 @@ export const DAILY_20261123_D: Guide[] = [
         p: `Quell is a preservative-free lubricating eye drop. Its uses on the label: {uses}. Its directions: {directions}. On a jobsite, the usual pattern is a drop in each eye before work, one at lunch, and one when you get home. Wash your hands first. Carpenters’ hands carry dust, glue and finish, and none of that should reach your eye or the tip of the bottle. {tip}.`,
       },
       {
-        p: `Put drops in sitting down in the truck or a quiet room, not on a ladder, roof or scaffold, and wait for any brief blur to clear before you cut, nail or drive. Read the caution before you buy: {warnings}. The [Drug Facts page](/drug-facts) has the full panel.`,
+        p: `Put drops in sitting down in the truck or a quiet room, not on a ladder, roof or scaffold, and wait for any brief blur to clear before you cut, nail or drive. The label’s caution says: {warnings}. The [Drug Facts page](/drug-facts) has the full panel.`,
       },
       { h: 'Shop days and home projects' },
       {
@@ -807,7 +807,7 @@ export const DAILY_20261123_D: Guide[] = [
       },
       { h: 'Using drops on fan-heavy days' },
       {
-        p: `Quell is a preservative-free lubricating eye drop. Its label lists these uses: {uses}. The directions are: {directions}. On winter days when the fan has been running, many people use their first drop after waking and the last one before bed, with one in the middle of the day. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss, which is the layer that moving air works against. Before ordering, read the caution: {warnings}.`,
+        p: `Quell is a preservative-free lubricating eye drop. Its label lists these uses: {uses}. The directions are: {directions}. On winter days when the fan has been running, many people use their first drop after waking and the last one before bed, with one in the middle of the day. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss, which is the layer that moving air works against. The panel’s caution reads: {warnings}.`,
       },
       {
         p: `Keep the bottle in a drawer by the bed rather than in the direct path of a fan, heater or sunny window. Its label storage range is {storage}. You can see the full panel on the [Drug Facts page](/drug-facts).`,
@@ -890,7 +890,7 @@ export const DAILY_20261123_D: Guide[] = [
       },
       { h: 'Using eye drops in winter' },
       {
-        p: `Quell is a preservative-free lubricating eye drop. Its uses: {uses}. Its directions: {directions}. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss. A drop at waking, midday and bedtime fits many winter routines. Keep the bottle in a drawer, not on top of the purifier or near the heat; the label storage range is {storage}. Read the caution before ordering: {warnings}. The full panel is on the [Drug Facts page](/drug-facts).`,
+        p: `Quell is a preservative-free lubricating eye drop. Its uses: {uses}. Its directions: {directions}. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss. A drop at waking, midday and bedtime fits many winter routines. Keep the bottle in a drawer, not on top of the purifier or near the heat; the label storage range is {storage}. The caution on the panel says: {warnings}. The full panel is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'If something feels wrong' },
       {
@@ -951,7 +951,7 @@ export const DAILY_20261123_D: Guide[] = [
         p: `It can be, if they’ve mentioned their eyes. A stepdad who rubs his eyes after an evening of TV, or a stepmom who keeps a bottle of drops on her nightstand, might be glad to have a supply they didn’t have to buy. If they’ve never brought it up, eye drops on their own can feel like a comment, so pair them with something else or skip them. Quell, a preservative-free lubricating eye drop, has this on its label for uses: {uses}.`,
       },
       {
-        p: `One check comes before buying any product with natural ingredients for someone else. Quell’s label carries this caution: {warnings}. If you don’t know whether your stepparent has an egg or bird allergy, ask your parent first. The guide [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains why. If they use prescription eye drops or wear contact lenses, the label doesn’t cover combining drops or lenses, so it’s a gift to leave for their eye doctor to weigh in on.`,
+        p: `Quell’s label carries this caution: {warnings}. If you aren’t sure whether that line applies to your stepparent, your parent can probably tell you. The guide [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the wording. If they use prescription eye drops or wear contact lenses, the label doesn’t give directions for those, and their eye doctor is the one to ask about using them together.`,
       },
       { h: 'Making it from both of you, or just you' },
       {
@@ -989,7 +989,7 @@ export const DAILY_20261123_D: Guide[] = [
       },
       {
         q: 'Are eye drops a thoughtful gift for a stepparent?',
-        a: `They can be if your stepparent has mentioned dry-feeling eyes, ideally alongside something else. Check first about an egg or bird allergy, since Quell’s label carries a caution about both.`,
+        a: `They can be if your stepparent has mentioned dry-feeling eyes, ideally alongside something else. Quell’s label also includes an egg and bird allergy caution, which your parent can help you check.`,
       },
     ],
   },
@@ -1042,7 +1042,7 @@ export const DAILY_20261123_D: Guide[] = [
         p: `Quell is a preservative-free lubricating eye drop. Its label lists these uses: {uses}. Directions: {directions}. If your eyes feel dry after drying your hair, one of those daily drops can go after the dryer and before makeup. Wash and dry your hands first, especially after styling products. {tip}. The label also notes: {milky}, and the drop can blur for a moment, so give it a minute before close-up work like eyeliner.`,
       },
       {
-        p: `Bathrooms swing between steamy and dry and can get warm, so it’s better to keep the bottle in a bedroom drawer than on the sink. Its storage range is {storage}. Read the caution before you buy: {warnings}. The [Drug Facts page](/drug-facts) has the full panel.`,
+        p: `Bathrooms swing between steamy and dry and can get warm, so it’s better to keep the bottle in a bedroom drawer than on the sink. Its storage range is {storage}. Its caution reads: {warnings}. The [Drug Facts page](/drug-facts) has the full panel.`,
       },
       { h: 'Hair spray and products' },
       {
@@ -1249,7 +1249,7 @@ export const DAILY_20261123_D: Guide[] = [
       },
       { h: 'If only one of you should use it' },
       {
-        p: `Before ordering for your partner, read the caution: {warnings}. If one of you has an egg or bird allergy, that person should ask a doctor before using Quell. The label doesn’t give directions for contact lenses or for use with other eye drops, so if your partner wears lenses or uses prescription drops, they should ask their eye doctor first.`,
+        p: `The label’s caution reads: {warnings}. If that line applies to either of you, a doctor or pharmacist can help. The label doesn’t give directions for contact lenses or for use with other eye drops, so a partner who wears lenses or uses prescription drops can ask their eye doctor about those.`,
       },
       { h: 'If one of you used the wrong bottle' },
       {

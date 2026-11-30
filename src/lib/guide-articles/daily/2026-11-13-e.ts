@@ -1324,7 +1324,7 @@ export const DAILY_20261113_E: Guide[] = [
       },
       { h: 'What the label says' },
       {
-        p: `Quell’s Uses: {uses}. The directions are {directions}, written for one user’s two eyes. Its Do not use line reads {doNotUse}. Read the full [Drug Facts](/drug-facts) before first use, including the caution about egg or bird allergies, which matters if a partner or family member might pick up your bottle.`,
+        p: `Quell’s Uses: {uses}. The directions are {directions}, written for one user’s two eyes. Its Do not use line reads {doNotUse}. Read the full [Drug Facts](/drug-facts) before first use, including the Warnings line, which is handy to know if a partner or family member might pick up your bottle.`,
       },
     ],
     faq: [

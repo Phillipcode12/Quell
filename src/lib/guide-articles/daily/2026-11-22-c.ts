@@ -1160,7 +1160,7 @@ export const DAILY_20261122_C: Guide[] = [
     addedOn: '2026-11-22',
     body: [
       {
-        p: `Quell’s label doesn’t mention lash lifts, so it neither approves nor rules out using drops afterward. Follow the aftercare your lash technician gives you, especially any advice about keeping lashes dry for a while, and ask your eye doctor or a pharmacist if you’re unsure. If your eyes sting, ache or blur after the appointment, skip the drops and call a doctor.`,
+        p: `Quell’s label doesn’t mention lash lifts, so it neither approves nor rules out using drops afterward. Follow the aftercare your lash technician gives you, especially any advice about keeping lashes dry for a while, and ask your eye doctor or a pharmacist if you’re unsure. If your eyes sting, ache or blur after the appointment, call a doctor first.`,
       },
       { h: 'What a lash lift involves' },
       {
@@ -1226,7 +1226,7 @@ export const DAILY_20261122_C: Guide[] = [
       },
       { h: 'Egg or bird allergies' },
       {
-        p: `Quell contains emu oil, which is why its label carries the egg and bird allergy caution. If you have either allergy, ask your doctor before using it at any time, lash lift or not. The full ingredient list, {inactives}, is worth bringing along.`,
+        p: `Quell contains emu oil, which is why its label mentions egg and bird allergies. If that applies to you, your doctor can talk it through, lash lift or not. The full ingredient list, {inactives}, is worth bringing along.`,
       },
     ],
     faq: [
@@ -1816,7 +1816,7 @@ export const DAILY_20261122_C: Guide[] = [
       },
       { h: 'Is it weird to give a cousin eye drops?' },
       {
-        p: `Not if they’ve mentioned dry eyes. A bottle of lubricating drops can be a thoughtful addition when it goes with something else, such as a cozy throw and a book, or sunglasses for a skier. It reads as “I listened,” not “your eyes look bad.” If you’re not sure, skip it, or ask a mutual relative first. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss, in a {size} bottle. Before you give it, check one thing on the label: {warnings}. If your cousin has an egg or bird allergy, choose a different gift. The full panel is on our [Drug Facts page](/drug-facts).`,
+        p: `Not if they’ve mentioned dry eyes. A bottle of lubricating drops can be a thoughtful addition when it goes with something else, such as a cozy throw and a book, or sunglasses for a skier. It reads as “I listened,” not “your eyes look bad.” If you’re not sure, a mutual relative can tell you. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss, in a {size} bottle. The label’s caution line reads: {warnings}. The full panel is on our [Drug Facts page](/drug-facts).`,
       },
       { h: 'Gifts for a cousin far away' },
       {
@@ -1919,7 +1919,7 @@ export const DAILY_20261122_C: Guide[] = [
       },
       {
         list: [
-          `The allergy caution: {warnings}. If they have an egg or bird allergy, choose something else.`,
+          `The label’s caution line: {warnings}. Their doctor or pharmacist can help if it applies.`,
           `Other eye drops or eye care: the label doesn’t cover use alongside other drops. If they already use eye drops from their eye doctor, suggest they ask the doctor or a pharmacist first.`,
         ],
       },
@@ -2009,7 +2009,7 @@ export const DAILY_20261122_C: Guide[] = [
       {
         list: [
           `The label gives directions for adults using it themselves, not for children, so it’s for the nanny’s own eyes only.`,
-          `The label’s allergy caution reads: {warnings}. If your nanny has an egg or bird allergy, pick another gift.`,
+          `The label’s allergy caution reads: {warnings}. If it applies to your nanny, a pharmacist can talk it through.`,
           `Suggest they keep the bottle in their own zipped bag, out of the kids’ reach. The label’s line for an accident is: {swallowed}.`,
         ],
       },

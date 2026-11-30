@@ -556,7 +556,7 @@ export const DAILY_20261114_C: Guide[] = [
       { h: 'Paying for your spouse’s eye drops, step by step' },
       {
         list: [
-          `Before ordering, ask your spouse to check the egg and bird caution on the label: {warnings}. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains it.`,
+          `Your spouse can read the label’s caution line too: {warnings}. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains it.`,
           `Pay with your HSA debit card at checkout if it’s accepted, or pay another way and reimburse yourself from the HSA afterward, if your plan allows it.`,
           `Ship it to your spouse’s address or your own; checkout needs no account, and the shipping address can be anyone’s in the US.`,
           `Save the order confirmation email, which lists the date, items and total.`,
@@ -617,7 +617,7 @@ export const DAILY_20261114_C: Guide[] = [
       },
       { h: 'Check this first if you’re giving eye drops' },
       {
-        p: `Quell’s label carries a caution that matters more than anything else on this list: {warnings}. Before you buy a bottle for a lineworker, a roofer or a mail carrier in your life, find out whether they have an egg or bird allergy. If you aren’t sure, ask, or choose a different gift. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains what the caution means.`,
+        p: `Quell’s label carries this caution: {warnings}. If you’re buying a bottle for a lineworker, a roofer or a mail carrier in your life and that line might apply, a quick question settles it. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains what the caution means.`,
       },
       {
         p: `It’s also worth knowing whether they use contact lenses or other eye drops already. The label doesn’t cover using Quell with either, and that question belongs with their eye doctor or pharmacist.`,
@@ -661,7 +661,7 @@ export const DAILY_20261114_C: Guide[] = [
       },
       { h: 'Eye drops as part of the gift' },
       {
-        p: `If the allergy question is settled, a bottle of Quell can sit in a stocking or a lunch-box gift alongside the gloves and warmers. The label’s Uses line reads: {uses}. The directions read: {directions}. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss, which suits someone whose eyes go from wind to heater and back all shift.`,
+        p: `A bottle of Quell can sit in a stocking or a lunch-box gift alongside the gloves and warmers. The label’s Uses line reads: {uses}. The directions read: {directions}. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss, which suits someone whose eyes go from wind to heater and back all shift.`,
       },
       {
         p: `One practical note for the recipient: the label says {storage}. A bottle left in a truck parked on a frozen job site through a January night will get colder than that. The inside pocket of a work jacket keeps it closer to body temperature. Our guide to [carrying eye drops in a purse or pocket](/guides/carrying-eye-drops-in-a-purse-or-pocket) has more ideas.`,
@@ -686,7 +686,7 @@ export const DAILY_20261114_C: Guide[] = [
     faq: [
       {
         q: 'What do you get someone who works outside in the cold?',
-        a: `Practical gear that blocks wind, cold and glare: wraparound safety glasses or goggles, insulated gloves, a neck gaiter, hand warmers and a good thermos. Lubricating eye drops can be part of it if the person has no egg or bird allergy.`,
+        a: `Practical gear that blocks wind, cold and glare: wraparound safety glasses or goggles, insulated gloves, a neck gaiter, hand warmers and a good thermos. A small bottle of lubricating eye drops rounds it out.`,
       },
       {
         q: 'Are eye drops a good gift for an outdoor worker?',

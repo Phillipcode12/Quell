@@ -1394,7 +1394,7 @@ export const DAILY_20261120_D: Guide[] = [
       },
       { h: 'Cleaning chemicals and eye protection' },
       {
-        p: `Dry cleaning and commercial laundry both use chemicals: solvents, spotting agents, detergents and bleach. Each product comes with its own instructions and safety data sheet, and your employer should show you where the eyewash station is and what protective equipment to wear. Follow those for any splash, and get help right away. A lubricating eye drop is not for rinsing out chemicals. If fumes make your eyes sting, tell your supervisor, since ventilation is the shop’s job, not something to cover up with drops.`,
+        p: `Dry cleaning and commercial laundry both use chemicals: solvents, spotting agents, detergents and bleach. Each product comes with its own instructions and safety data sheet, and your employer should show you where the eyewash station is and what protective equipment to wear. Follow those for any splash, and get help right away. For rinsing out chemicals, the eyewash station is the right tool. If fumes make your eyes sting, tell your supervisor, since ventilation is the shop’s job.`,
       },
       { h: 'Using eye drops on shift' },
       {

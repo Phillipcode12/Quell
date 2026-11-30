@@ -727,7 +727,7 @@ export const DAILY_20261125_C: Guide[] = [
     addedOn: '2026-11-25',
     body: [
       {
-        p: `If someone gave you eye drops, read the Drug Facts panel before the first use, just as you would if you’d bought them. For Quell, check the egg and bird allergy caution, look at the color, read the directions, and note when to stop and ask a doctor. Also confirm the tamper seal is intact. The label, not the giver, decides how the drops are used.`,
+        p: `If someone gave you eye drops, read the Drug Facts panel before the first use, just as you would if you’d bought them. For Quell, that means the Uses and directions, the milky look the label describes, the warnings and when to check in with a doctor. Also confirm the tamper seal is intact. The label, not the giver, decides how the drops are used.`,
       },
       { h: 'Why a gift bottle still needs a careful read' },
       {
@@ -735,7 +735,7 @@ export const DAILY_20261125_C: Guide[] = [
       },
       { h: 'Step 1: the warnings' },
       {
-        p: `Quell’s warnings line reads: {warnings}. The allergy part matters because of an ingredient most people wouldn’t guess: the inactive ingredients include emu oil. If you have an egg or bird allergy, talk with your doctor before using it. Our guide on [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution. The full inactive list is: {inactives}.`,
+        p: `Quell’s warnings line reads: {warnings}. The allergy part is there because the inactive ingredients include emu oil, a detail most people wouldn’t guess. If that applies to you, your doctor or pharmacist can help. Our guide on [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution. The full inactive list is: {inactives}.`,
       },
       { h: 'Step 2: the seal and the color' },
       {
@@ -787,8 +787,8 @@ export const DAILY_20261125_C: Guide[] = [
         a: `Quell’s label describes it as a milky brown solution, so that color is expected. A bottle that looks different from that shouldn’t be used, since the label says not to use it if the color changes.`,
       },
       {
-        q: 'Can I use gifted eye drops if I’m allergic to eggs?',
-        a: `Quell’s label carries a caution for people with egg or bird allergies, linked to the emu oil among its inactive ingredients. Talk with your doctor before using it.`,
+        q: 'Why does a gifted bottle of Quell mention eggs?',
+        a: `The caution on Quell’s label covers egg or bird allergies because emu oil is one of its inactive ingredients. If that line applies to you, your doctor can help you sort it out.`,
       },
       {
         q: 'Can I get a refund for eye drops I received as a gift?',
@@ -926,7 +926,7 @@ export const DAILY_20261125_C: Guide[] = [
       },
       { h: 'Are eye drops a good gift for someone who has everything?' },
       {
-        p: `Only if they’ve told you their eyes bother them, or you’ve heard them say they keep running out. Then a bottle of the drop they already use is like buying their favorite coffee: practical, used up, and personal. Don’t buy a new product for someone as a suggestion about their health, and remember that they should read the label themselves before using any drop. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss; its Uses read: {uses}. The label also carries this caution: {warnings}. Anyone with an egg or bird allergy should check with their doctor first.`,
+        p: `Only if they’ve told you their eyes bother them, or you’ve heard them say they keep running out. Then a bottle of the drop they already use is like buying their favorite coffee: practical, used up, and personal. Don’t buy a new product for someone as a suggestion about their health, and remember that they should read the label themselves before using any drop. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss; its Uses read: {uses}. The label also carries this caution: {warnings}.`,
       },
       {
         p: `Pairing works well. A bottle next to a humidifier or a pair of driving sunglasses reads as a winter comfort kit, not a medical gift. For more on how this lands, see [eye drops as a Secret Santa gift](/guides/eye-drops-as-a-secret-santa-gift).`,
@@ -1214,7 +1214,7 @@ export const DAILY_20261125_C: Guide[] = [
       },
       { h: 'Choosing a drop to try' },
       {
-        p: `If you’re trying a lubricating drop, read the label before you buy: the active ingredients, the warnings and the directions. Quell carries a caution worth reading first: {warnings}. The label doesn’t give directions for contact lenses, children or use with other drops, so ask your eye doctor or pharmacist if any of those apply. The full panel is on our [Drug Facts page](/drug-facts), and unopened bottles can be refunded within {returnDays} days of delivery if you change your mind before opening.`,
+        p: `If you’re trying a lubricating drop, read the label before you buy: the active ingredients, the warnings and the directions. Quell’s caution reads: {warnings}. The label doesn’t give directions for contact lenses, children or use with other drops, so ask your eye doctor or pharmacist if any of those apply. The full panel is on our [Drug Facts page](/drug-facts), and unopened bottles can be refunded within {returnDays} days of delivery if you change your mind before opening.`,
       },
     ],
     faq: [
@@ -1357,7 +1357,7 @@ export const DAILY_20261125_C: Guide[] = [
       },
       { h: 'If the swelling started after a new drop or product' },
       {
-        p: `Stop using it, and don’t start anything else in its place until you’ve talked to a doctor or pharmacist. Bring the box or bottle so they can read the ingredients. Quell’s label carries this caution: {warnings}. People with an egg or bird allergy should talk with a doctor before trying it, as our guide on [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains. For a broader look at reactions, see [side effects of lubricating eye drops](/guides/side-effects-of-lubricating-eye-drops).`,
+        p: `Stop using it, and don’t start anything else in its place until you’ve talked to a doctor or pharmacist. Bring the box or bottle so they can read the ingredients. When you read any drop’s label yourself, the Warnings section is the place to look; our guide on [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) walks through Quell’s. For more on what these labels cover, see [what lubricating eye drop labels say](/guides/side-effects-of-lubricating-eye-drops).`,
       },
       { h: 'When a swollen eyelid is urgent' },
       {
@@ -1627,7 +1627,7 @@ export const DAILY_20261125_C: Guide[] = [
       {
         list: [
           `Uses: {uses}.`,
-          `Warnings: {warnings}. A friend with an egg or bird allergy should talk to a doctor first.`,
+          `Warnings: {warnings}. If that line applies to your friend, their doctor or pharmacist can help.`,
           `Directions: {directions}.`,
           `Appearance: {appearance}`,
           `When to stop: {stopUse}`,

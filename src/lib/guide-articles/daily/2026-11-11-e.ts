@@ -1087,7 +1087,7 @@ export const DAILY_20261111_E: Guide[] = [
       },
       { h: 'Natural ingredients have their own cautions' },
       {
-        p: `“Natural” and “gentle” aren’t the same thing. Ingredients from animals, plants and minerals can still cause reactions in some people, and the label reflects that. Quell’s warning reads: {warnings}. The first half of that line exists because of an animal-derived ingredient. Anyone with an egg or bird allergy should read [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) and talk with a doctor before using it.`,
+        p: `“Natural” and “gentle” aren’t the same thing. Natural describes where an ingredient comes from, and every label still lists its own cautions. Quell’s warning reads: {warnings}. The first half of that line is there because emu oil, an animal-derived ingredient, is in the formula. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the wording, and a doctor or pharmacist can help with questions about your own eyes.`,
       },
       {
         p: `The same logic applies to any natural ingredient in any product. Honey, botanical oils and mineral salts are familiar from food and cosmetics, but your eye’s surface is far more sensitive than your skin or your stomach. Familiarity in the kitchen doesn’t carry over automatically.`,
@@ -1127,7 +1127,7 @@ export const DAILY_20261111_E: Guide[] = [
     faq: [
       {
         q: 'Are natural eye drops safer?',
-        a: `Not by definition. Natural ingredients can still cause reactions, which is why Quell’s label warns: {warnings}. Read every warning and ask a doctor if you’re unsure.`,
+        a: `Not by definition. Natural tells you where ingredients come from, and the label tells you how to use them. Quell’s label includes this caution: {warnings}. A doctor or pharmacist can help with any question.`,
       },
       {
         q: 'Is natural a regulated term for eye drops?',

@@ -1125,7 +1125,7 @@ export const DAILY_20261129_E: Guide[] = [
       },
       { h: 'What Quell’s label says about sensitivities' },
       {
-        p: `Quell’s Drug Facts panel carries one caution that relates directly to this question: {warnings}. That caution is about Quell’s ingredients, which include emu oil. Our page on [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains it in full.`,
+        p: `Quell’s Drug Facts panel carries one caution line: {warnings}. That line is there because Quell’s ingredients include emu oil. Our page on [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains it in full.`,
       },
       {
         p: `The panel also lists every ingredient. The actives are {actives}. The inactives are {inactives}. If you have known sensitivities, for example to honey or to any item on that list, show the list to your pharmacist or doctor before you start. Our guide on [honey allergies and manuka honey eye drops](/guides/honey-allergy-and-manuka-honey-eye-drops) covers one of them.`,

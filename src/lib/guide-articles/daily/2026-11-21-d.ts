@@ -177,7 +177,7 @@ export const DAILY_20261121_D: Guide[] = [
       },
       { h: 'Quell’s Drug Facts, briefly' },
       {
-        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Under Uses, the panel reads: {uses}. Under Directions: {directions}. Under Warnings: {warnings}. Before you use it, check that the bottle looks right; the panel says to skip it for this reason: {doNotUse}.`,
+        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Under Uses, the panel reads: {uses}. Under Directions: {directions}. Under Warnings: {warnings}. Before you use it, check that the bottle looks right; the panel’s Do not use line reads: {doNotUse}.`,
       },
       {
         p: `Keep the dropper tip clean, as the label says: {tip}. For storage, the panel reads: {storage}. You can read every section on the [Drug Facts page](/drug-facts).`,

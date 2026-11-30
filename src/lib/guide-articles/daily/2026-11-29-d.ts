@@ -879,7 +879,7 @@ export const DAILY_20261129_D: Guide[] = [
       },
       { h: 'Where Quell fits' },
       {
-        p: `Quell is an over-the-counter lubricating eye drop with three active ingredients: {actives}. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss. The panel gives its Uses as: {uses}. It comes in a {size} multi-dose bottle and is preservative-free. Before you buy, read the caution: {warnings}. The [Drug Facts page](/drug-facts) has the full panel, and the [self-check](/self-check) can help you describe what you’re noticing, though it’s not a diagnosis.`,
+        p: `Quell is an over-the-counter lubricating eye drop with three active ingredients: {actives}. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss. The panel gives its Uses as: {uses}. It comes in a {size} multi-dose bottle and is preservative-free. The caution reads: {warnings}. The [Drug Facts page](/drug-facts) has the full panel, and the [self-check](/self-check) can help you describe what you’re noticing, though it’s not a diagnosis.`,
       },
       { h: 'When occasional stops being occasional' },
       {
@@ -937,7 +937,7 @@ export const DAILY_20261129_D: Guide[] = [
       },
       { h: 'Question 4: Do the warnings apply to you?' },
       {
-        p: `The Warnings section is where a drop tells you who should be careful and when to stop. Read it before you buy, not after. Look for allergy cautions, “do not use” lines, and the stop-use rules. Quell’s caution reads: {warnings}. Its do-not-use line is: {doNotUse}. Some situations aren’t covered on many labels at all, such as contact lenses, children, or using a drop alongside other drops. If yours is one of them, ask your eye doctor or pharmacist before buying.`,
+        p: `The Warnings section covers allergy cautions, handling and when to check with a doctor. Look for allergy cautions, “do not use” lines, and the stop-use rules. Quell’s caution reads: {warnings}. Its do-not-use line is: {doNotUse}. Some situations aren’t covered on many labels at all, such as contact lenses, children, or using a drop alongside other drops. If yours is one of them, your eye doctor or pharmacist can help.`,
       },
       { h: 'Question 5: Do the directions and container fit your day?' },
       {
@@ -1026,7 +1026,7 @@ export const DAILY_20261129_D: Guide[] = [
       },
       { h: 'Read the label with each adult' },
       {
-        p: `Not every adult in the house will read the box, so it’s worth going over the panel together once. The caution reads: {warnings}. Anyone with an egg or bird allergy should talk to a doctor or pharmacist before using Quell. The directions are: {directions}. If someone already uses prescription drops or wears contact lenses, the label doesn’t cover combining them; their eye doctor or pharmacist should answer that. [Going over an eye drop label with an aging parent](/guides/going-over-an-eye-drop-label-with-an-aging-parent) has tips for the conversation.`,
+        p: `Not every adult in the house will read the box, so it’s worth going over the panel together once. The caution reads: {warnings}. If that line applies to anyone at home, a doctor or pharmacist can help. The directions are: {directions}. If someone already uses prescription drops or wears contact lenses, the label doesn’t cover combining them; their eye doctor or pharmacist should answer that. [Going over an eye drop label with an aging parent](/guides/going-over-an-eye-drop-label-with-an-aging-parent) has tips for the conversation.`,
       },
       { h: 'Children in the house' },
       {
@@ -1097,7 +1097,7 @@ export const DAILY_20261129_D: Guide[] = [
       },
       { h: 'Timing: when it may arrive after they leave' },
       {
-        p: `Quell ships from Brentwood, Tennessee, and the site doesn’t promise a delivery date. The December rush and winter weather can slow things down. Think it through before you order:`,
+        p: `Quell ships from Brentwood, Tennessee, and the site doesn’t promise a delivery date. The December rush and winter weather can slow things down. A little planning helps:`,
       },
       {
         list: [
@@ -1437,7 +1437,7 @@ export const DAILY_20261129_D: Guide[] = [
       },
       { h: 'Don’t skip the warnings' },
       {
-        p: `When people are in a hurry, warnings are the section they skip. They matter most on the phone, because the other person can’t glance at them later. Quell’s caution reads: {warnings}. Its do-not-use line reads: {doNotUse}. And the stop-use rule says: {stopUse} If the person has an egg or bird allergy, stop there and suggest they talk to a doctor or pharmacist before using it.`,
+        p: `When people are in a hurry, warnings are the section they skip. They matter most on the phone, because the other person can’t glance at them later. Quell’s caution reads: {warnings}. Its do-not-use line reads: {doNotUse}. And the stop-use rule says: {stopUse} If any of it raises a question for them, suggest a quick call to their doctor or pharmacist.`,
       },
       { h: 'Have them repeat the directions back' },
       {

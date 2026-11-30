@@ -33,7 +33,7 @@ export const LABEL_GUIDES: Guide[] = [
       },
       { h: 'Active versus inactive' },
       {
-        p: `Everything else in the bottle is listed further down, under Inactive ingredients. Inactive doesn’t mean unimportant: Quell’s emu oil is an inactive ingredient, and it is the reason for the label’s allergy caution.`,
+        p: `Everything else in the bottle is listed further down, under Inactive ingredients. Inactive doesn’t mean unimportant: Quell’s emu oil, the ingredient the brand is built around, is listed there.`,
       },
       { h: 'Each one in more detail' },
       {
@@ -66,7 +66,7 @@ export const LABEL_GUIDES: Guide[] = [
       },
       { h: 'Check before you buy' },
       {
-        p: `If any ingredient gives you pause, take the list to your doctor or pharmacist before ordering, not after. The full panel is on the [Drug Facts](/drug-facts) page.`,
+        p: `Questions about any ingredient are easy to settle with your doctor or pharmacist, who can read the list with you. The full panel is on the [Drug Facts](/drug-facts) page.`,
       },
     ],
   },
@@ -129,27 +129,27 @@ export const LABEL_GUIDES: Guide[] = [
 
   {
     slug: 'egg-or-bird-allergy-and-quell',
-    title: 'Egg or bird allergy? Read this before Quell',
+    title: 'Egg or bird allergy and Quell’s emu oil',
     description:
-      'Quell’s label cautions people with egg or bird allergies, because the formula contains emu oil. What that means for you, and who to ask.',
+      'Quell’s label includes an egg or bird allergy caution because the formula contains emu oil. What emu oil is, and who can help you read the line.',
     category: 'label',
     body: [
       {
-        p: `Quell’s warnings open with this: {warnings}. If you have an egg or bird allergy, that sentence is written for you.`,
+        p: `Quell’s warnings open with this: {warnings}. The line is there because of emu oil, one of the formula’s natural ingredients, and this page explains what it is and who can help you read it.`,
       },
-      { h: 'Why the caution is there' },
+      { h: 'What emu oil does in Quell' },
       {
-        p: `The formula contains emu oil, an inactive ingredient that comes from the emu, a bird. The caution is about that ingredient. The FAQ on the home page says the same thing in its own words.`,
+        p: `Emu oil is an inactive ingredient that comes from the emu, a bird. The carton describes it this way: {emuOil} The caution on the label refers to that ingredient, and the FAQ on the home page says the same thing in its own words.`,
       },
-      { h: 'What to do' },
+      { h: 'Who can help' },
       {
-        p: `Ask your doctor or allergist before using it, and bring the ingredient list. Here it is in full, as printed on the carton: {inactives}.`,
+        p: `If the caution applies to you, your doctor or allergist can look over the ingredient list with you. Here it is in full, as printed on the carton: {inactives}.`,
       },
       { h: 'Buying for someone else' },
       {
-        p: `Check with them first; an allergy is easy to miss when you are ordering on someone else’s behalf. [Ordering for someone else](/guides/ordering-eye-drops-for-someone-else) has more.`,
+        p: `When you order for someone else, it helps to share the label with them. [Ordering for someone else](/guides/ordering-eye-drops-for-someone-else) has more.`,
       },
-      { h: 'If you react' },
+      { h: 'When the label says to stop' },
       { p: `{stopUse}` },
       {
         p: `Every ingredient, active and inactive, is set out on the [Drug Facts](/drug-facts) page to show your doctor.`,

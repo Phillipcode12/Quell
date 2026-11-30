@@ -1381,7 +1381,7 @@ export const DAILY_20261118_E: Guide[] = [
       },
       {
         q: 'Are eye drops a good gift for a professor?',
-        a: `For a professor who has mentioned dry eyes from screens and grading, yes. Check for egg or bird allergies, contact lenses and other eye drops before giving Quell.`,
+        a: `For a professor who has mentioned dry eyes from screens and grading, yes. A card that points to the Drug Facts page lets them read the caution line and directions for themselves.`,
       },
     ],
   },
@@ -1538,7 +1538,7 @@ export const DAILY_20261118_E: Guide[] = [
       },
       {
         list: [
-          `The label’s warning: {warnings}. Ask about egg or bird allergies first.`,
+          `The label’s warning: {warnings}. The full panel is on the Drug Facts page.`,
           `The label doesn’t give directions for contact lenses or use with other eye drops; anyone in that situation should check with an eye doctor or pharmacist.`,
           `Its storage line reads: {storage}. A truck cab in January or July can fall outside that range, so the bottle belongs in a pocket or lunch bag.`,
           `Drops are for ordinary dryness. Anything that gets into the eye on the job, like dust, a wire clipping or a spark, needs first aid and possibly an eye doctor.`,

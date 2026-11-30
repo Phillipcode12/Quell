@@ -183,7 +183,7 @@ export const DAILY_20261122_B: Guide[] = [
         p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. For directions, the panel says: {directions}. It also says: {tip}.`,
       },
       {
-        p: `Before you buy, read this caution from the panel: {warnings}. The storage line reads: {storage}. Gresham’s December nights fall below the bottom of that range, and a car in August sun climbs above the top, so the house is the right place for the bottle. Everything printed on the carton is on our [Drug Facts page](/drug-facts).`,
+        p: `The panel’s caution reads: {warnings}. The storage line reads: {storage}. Gresham’s December nights fall below the bottom of that range, and a car in August sun climbs above the top, so the house is the right place for the bottle. Everything printed on the carton is on our [Drug Facts page](/drug-facts).`,
       },
       { h: 'Ordering Quell to Gresham' },
       {
@@ -288,7 +288,7 @@ export const DAILY_20261122_B: Guide[] = [
         p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel gives its Uses as: {uses}. The directions are: {directions}. The panel adds: {tip}.`,
       },
       {
-        p: `Read this caution before you order: {warnings}. The storage line says: {storage}. Spokane Valley pushes past both ends of that range, below it on any winter night in a parked car and above it in a summer one, so the bottle belongs in your coat pocket or the house. The full panel is on the [Drug Facts page](/drug-facts).`,
+        p: `From the warnings section: {warnings}. The storage line says: {storage}. Spokane Valley pushes past both ends of that range, below it on any winter night in a parked car and above it in a summer one, so the bottle belongs in your coat pocket or the house. The full panel is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'Getting Quell in Spokane Valley' },
       {
@@ -476,7 +476,7 @@ export const DAILY_20261122_B: Guide[] = [
       },
       { h: 'What the person receiving it should know' },
       {
-        p: `A bottle sent to someone else is still a medicine they’ll put in their eyes, so make sure it suits them. Quell’s label carries this caution: {warnings}. If they have an egg or bird allergy, or you aren’t sure, ask before you order. The directions read: {directions}. If they wear contact lenses or use other eye drops, the label doesn’t cover that, so they should ask their eye doctor or pharmacist first.`,
+        p: `A bottle sent to someone else is a thoughtful way to help with dry eyes, and the label travels with it. Quell’s label carries this caution: {warnings}. If that line might apply to them, a quick question settles it. The directions read: {directions}. If they wear contact lenses or use other eye drops, the label doesn’t cover that, so they should ask their eye doctor or pharmacist first.`,
       },
       {
         p: `It also helps to mention the color. {appearance} A note saying so saves a worried phone call. For more on the gifting side, see [ordering eye drops for someone else](/guides/ordering-eye-drops-for-someone-else).`,
@@ -1481,7 +1481,7 @@ export const DAILY_20261122_B: Guide[] = [
       },
       { h: 'What Quell’s label says' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. The directions say: {directions}. The panel also says: {tip}. Read this caution first: {warnings}.`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. The directions say: {directions}. The panel also says: {tip}. And the caution line: {warnings}.`,
       },
       {
         p: `For storage, the label says: {storage}. A cockpit locker in winter is often colder than 59°F, and a cabin near the heater can be warmer than 86°F. An inside jacket pocket, close to your body, keeps the bottle in range on deck. The full panel is on our [Drug Facts page](/drug-facts).`,
@@ -1642,7 +1642,7 @@ export const DAILY_20261122_B: Guide[] = [
       },
       { h: 'Can you give a nephew eye drops?' },
       {
-        p: `If he’s told you his eyes feel dry from screens, travel or winter air, a bottle of Quell can be a practical extra alongside something bigger. Without that, skip it; a medicine he didn’t ask for rarely feels like a gift. Quell’s label gives its Uses as: {uses}, and its directions say: {directions}. Before you buy, check this caution with him or his partner: {warnings}. If he wears contact lenses or uses other eye drops, the label doesn’t cover that, so he should check with his eye doctor or pharmacist.`,
+        p: `If he’s told you his eyes feel dry from screens, travel or winter air, a bottle of Quell can be a practical extra alongside something bigger. If he hasn’t, it still works as a stocking stuffer with a short note about why you picked it. Quell’s label gives its Uses as: {uses}, and its directions say: {directions}. The label’s caution reads: {warnings}. If he wears contact lenses or uses other eye drops, the label doesn’t cover that, so he should check with his eye doctor or pharmacist.`,
       },
       { h: 'Shipping to his apartment' },
       {

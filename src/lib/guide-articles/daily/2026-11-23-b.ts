@@ -853,7 +853,7 @@ export const DAILY_20261123_B: Guide[] = [
         p: `A bottle of eye drops on its own can read as a hint. Tucked into a larger gift, such as a reading lamp and a novel, a scarf and a thermos for winter walks, or a humidifier and a warm throw, it reads as part of a thoughtful bundle. Quell is a preservative-free lubricating eye drop in a {size} bottle, designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists its Uses as: {uses}.`,
       },
       {
-        p: `Two label notes matter before you buy. The panel cautions: {warnings}. If your friend has either allergy, choose another gift. And the drops are naturally milky in color: {appearance} If you’d like to see everything on the panel first, it’s on our [Drug Facts page](/drug-facts).`,
+        p: `Two label notes are handy to pass along. The panel cautions: {warnings}. And the drops are naturally milky in color: {appearance} If you’d like to see everything on the panel first, it’s on our [Drug Facts page](/drug-facts).`,
       },
       { h: 'Shipping it to your friend' },
       {

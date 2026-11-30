@@ -430,11 +430,11 @@ export const DAILY_20261114_E: Guide[] = [
     addedOn: '2026-11-14',
     body: [
       {
-        p: `A good Christmas gift for a photographer with dry eyes supports the work behind the camera: lubricating drops for long editing nights and cold shoots, a lens-safe cleaning kit, a warm hat with a brim, and a desk humidifier. Before you buy any eye drop, read its label for allergy cautions. Quell’s says: {warnings}. Order early, since we don’t promise arrival by a date.`,
+        p: `A good Christmas gift for a photographer with dry eyes supports the work behind the camera: lubricating drops for long editing nights and cold shoots, a lens-safe cleaning kit, a warm hat with a brim, and a desk humidifier. Quell is preservative-free and small enough for a camera bag. Order early, since we don’t promise arrival by a date.`,
       },
       { h: 'Check the caution before anything else' },
       {
-        p: `Eye drops are a personal item, and a gift drop has to suit the person who uses it. Quell’s label carries this caution: {warnings}. If your photographer has an egg or bird allergy, or you don’t know, skip the drops and pick something else from this list. The full panel is on the [Drug Facts page](/drug-facts) if you want to read every line before you order.`,
+        p: `Eye drops are a personal item, so it helps to know the label before you wrap a bottle. Quell’s carries this caution: {warnings}. A gift note pointing to the panel lets your photographer read it too. The full panel is on the [Drug Facts page](/drug-facts) if you want to read every line before you order.`,
       },
       {
         p: `It’s also fair to ask. “Do your eyes get dry when you edit?” is an easy question to slip into conversation in early December.`,
@@ -457,7 +457,7 @@ export const DAILY_20261114_E: Guide[] = [
       { h: 'Gift ideas for the camera bag' },
       {
         list: [
-          `A bottle or two of lubricating drops, once you’ve checked the allergy caution. Quell is {size}, small enough for a side pocket of a camera bag.`,
+          `A bottle or two of lubricating drops for long editing nights. Quell is {size}, small enough for a side pocket of a camera bag.`,
           `A lens cleaning kit with a blower and microfiber cloths. Keeping grit off the viewfinder eyepiece also keeps it away from the eye pressed against it.`,
           `A replacement eyecup for their camera body. Old eyecups get stiff and let wind and light leak in.`,
           `Fingerless or touchscreen gloves for winter shoots, so they spend less time with bare, cold hands and are less tempted to rub their eyes with them.`,
@@ -502,11 +502,11 @@ export const DAILY_20261114_E: Guide[] = [
     faq: [
       {
         q: 'What do you get a photographer for Christmas?',
-        a: `Practical gear that supports long shoots and editing sessions works well: a lens cleaning kit, a new eyecup, winter gloves, a desk humidifier, or lubricating eye drops if the person has no egg or bird allergy.`,
+        a: `Practical gear that supports long shoots and editing sessions works well: a lens cleaning kit, a new eyecup, winter gloves, a desk humidifier, or a bottle of lubricating eye drops for dry editing nights.`,
       },
       {
         q: 'Are eye drops a good gift for a photographer?',
-        a: `They can be, for someone whose eyes get dry from viewfinder work and editing. Check the label first: Quell’s caution reads “{warnings}.” If you aren’t sure, choose a different gift.`,
+        a: `They can be, for someone whose eyes get dry from viewfinder work and editing. Quell’s small bottle fits a camera bag pocket, and its full label is on our Drug Facts page.`,
       },
       {
         q: 'Can I add a gift message to a Quell order?',
@@ -1289,7 +1289,7 @@ export const DAILY_20261114_E: Guide[] = [
         p: `Read the caution first: {warnings}. The directions read: {directions}. Follow the handling line every time: {tip}. The label doesn’t give directions for contact lens wearers, children, or use with other drops; ask your eye doctor or pharmacist about those. The full panel is on the [Drug Facts page](/drug-facts).`,
       },
       {
-        p: `Quell is sold without a prescription and ships within the United States from Brentwood, Tennessee. If you order and decide it isn’t for you, an unopened bottle can be refunded within {returnDays} days of delivery without sending it back.`,
+        p: `Quell is sold without a prescription and ships within the United States from Brentwood, Tennessee. If you change your mind after ordering, an unopened bottle can be refunded within {returnDays} days of delivery without sending it back.`,
       },
     ],
     faq: [

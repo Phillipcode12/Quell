@@ -79,7 +79,7 @@ export const DAILY_20261119_B: Guide[] = [
         p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss, which suits the heated-air problem a Michigan winter creates. Its Drug Facts panel lists the use as: {uses}. The directions read: {directions}. The panel also says: {tip}.`,
       },
       {
-        p: `Before a first use, read the caution: {warnings}. Quell contains emu oil, so anyone with an egg or bird allergy should check with a doctor first. For storage, the label says: {storage}. A bottle left in a car parked outside a plant on a January night will fall well below that, so carry it inside. The [Drug Facts page](/drug-facts) shows the full panel.`,
+        p: `The caution line reads: {warnings}. It’s there because the formula includes emu oil. For storage, the label says: {storage}. A bottle left in a car parked outside a plant on a January night will fall well below that, so carry it inside. The [Drug Facts page](/drug-facts) shows the full panel.`,
       },
       { h: 'Ordering Quell to Warren' },
       {
@@ -1331,7 +1331,7 @@ export const DAILY_20261119_B: Guide[] = [
       },
       {
         q: 'Are eye drops a good stocking stuffer for grandpa?',
-        a: `They can be if he’s mentioned dry or scratchy eyes. Check first whether he has an egg or bird allergy, since Quell contains emu oil, and whether he uses prescribed drops, which the label doesn’t cover combining.`,
+        a: `They can be if he’s mentioned dry or scratchy eyes. If he uses prescribed drops, his eye doctor can say how a lubricating drop fits around them, since the label doesn’t cover combining.`,
       },
       {
         q: 'Can I ship a Christmas gift straight to my grandpa’s house?',
@@ -1400,7 +1400,7 @@ export const DAILY_20261119_B: Guide[] = [
         list: [
           `Use it between runs, parked, never with the bus moving. [Dry eyes for bus drivers](/guides/dry-eyes-for-bus-drivers) explains timing and where to keep it on a shift.`,
           `The directions read: {directions}.`,
-          `The label cautions: {warnings}. Quell contains emu oil, so ask about an egg or bird allergy first if you can.`,
+          `The label cautions: {warnings}. That line comes from the emu oil in the formula.`,
           `The label’s storage range is {storage}, and a bus parked in the yard on a winter night or a summer afternoon can go past it, so the bottle belongs in a jacket or bag.`,
         ],
       },
@@ -1450,7 +1450,7 @@ export const DAILY_20261119_B: Guide[] = [
     addedOn: '2026-11-19',
     body: [
       {
-        p: `Usually not on their own. In a white elephant exchange, gifts get opened in front of everyone and stolen back and forth, so a bottle could end up with someone who wears contact lenses, has an egg or bird allergy, or simply doesn’t want it. Eye drops can work as one useful item inside a bigger themed bundle, with the sealed carton and a note pointing to the label.`,
+        p: `Usually not on their own. In a white elephant exchange, gifts get opened in front of everyone and stolen back and forth, so a bottle could end up with someone who wasn’t looking for eye drops. Eye drops can work as one useful item inside a bigger themed bundle, with the sealed carton and a note pointing to the label.`,
       },
       { h: 'How a white elephant exchange works' },
       {
@@ -1566,7 +1566,7 @@ export const DAILY_20261119_B: Guide[] = [
       },
       { h: 'Step 4: Check the warnings against your own situation' },
       {
-        p: `After Uses, read Warnings closely, because this is where a product rules itself out for some people. For Quell, the panel says: {warnings}. The formula contains emu oil, so anyone with an egg or bird allergy should talk to a doctor before using it. Other drops have their own cautions about ingredients or conditions; read each one.`,
+        p: `After Uses, read Warnings, where each product lists its cautions. For Quell, the panel says: {warnings}. That line comes from the emu oil in the formula, and a doctor can help if it applies to you. Other drops have their own cautions about ingredients or conditions; read each one.`,
       },
       {
         list: [

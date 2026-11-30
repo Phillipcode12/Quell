@@ -1200,7 +1200,7 @@ export const DAILY_20261119_E: Guide[] = [
       },
       { h: 'Giving Quell to your sister' },
       {
-        p: `Quell is a preservative-free lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. The label gives the Uses as: {uses}. It isn’t a surprise for everyone, so it makes more sense as a gift when she’s mentioned dry eyes herself. Before you order, check one line from the label with her: {warnings}.`,
+        p: `Quell is a preservative-free lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. The label gives the Uses as: {uses}. It makes the most sense as a gift when she’s mentioned dry eyes herself. The label’s caution line reads: {warnings}.`,
       },
       {
         p: `To send it straight to her, put her name and address in the shipping fields and your own email at checkout; the tracking and receipts then come to you. Shipping is {shipping}, and {freeBottles} or more bottles ship free. We ship from Brentwood, Tennessee, to US addresses only and don’t promise a delivery date, so order well before the holidays. If the person who ordered asks within {returnDays} days of delivery, an unopened bottle can be refunded and doesn’t need to be sent back. [How to send Quell as a gift](/guides/sending-quell-as-a-gift) walks through it.`,
@@ -1314,7 +1314,7 @@ export const DAILY_20261119_E: Guide[] = [
       },
       {
         q: 'Is it okay to give a brother eye drops as a gift?',
-        a: `It works if he’s mentioned dry or tired eyes, and goes over well as an add-on beside something more personal. Check the label’s egg and bird allergy caution with him before you order.`,
+        a: `It works if he’s mentioned dry or tired eyes, and goes over well as an add-on beside something more personal. A short note about why you chose it makes it feel personal.`,
       },
       {
         q: 'Should I keep eye drops in a truck?',
@@ -1369,7 +1369,7 @@ export const DAILY_20261119_E: Guide[] = [
       },
       { h: 'Adding Quell to the gift' },
       {
-        p: `Quell is a preservative-free lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel gives the Uses as: {uses}. Directions: {directions}. Before you buy, check this caution with them: {warnings}. Point out the storage line too: {storage}. A garage or a car in a cold driveway can drop below that.`,
+        p: `Quell is a preservative-free lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel gives the Uses as: {uses}. Directions: {directions}. The panel’s caution reads: {warnings}. Point out the storage line too: {storage}. A garage or a car in a cold driveway can drop below that.`,
       },
       {
         p: `You can ship a bottle straight to their new address by putting their name and address in the shipping fields; your email gets the receipt and tracking. Shipping is {shipping}, and orders of {freeBottles} or more bottles ship free. We ship only to US addresses, from Brentwood, Tennessee, and don’t promise a delivery date, so order early and double-check the new address, since it may not be saved in your phone yet. See [how to send Quell as a gift](/guides/sending-quell-as-a-gift) for details.`,

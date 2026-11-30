@@ -1277,7 +1277,7 @@ export const DAILY_20261128_D: Guide[] = [
         ],
       },
       {
-        p: `The egg and bird allergy caution deserves extra attention. If your parent has either allergy, they should ask their doctor before using Quell. You can also show them what the drops look like: {milky}, which is expected.`,
+        p: `When you go over the warnings, include the egg and bird allergy caution; if it applies to your parent, their doctor can help. You can also show them what the drops look like: {milky}, which is expected.`,
       },
       { h: 'Translation apps and written notes' },
       {
@@ -1455,7 +1455,7 @@ export const DAILY_20261128_D: Guide[] = [
       },
       { h: 'Before you decide' },
       {
-        p: `If the look was your only hesitation, read the label and give the bottle a fair look first. The milky appearance is part of how Quell is made: it’s designed to reinforce the tear film’s oil layer to help reduce moisture loss, and the oils are what you’re seeing. If you have other concerns, such as the label’s caution ({warnings}), or questions about using it with other drops, ask a pharmacist before opening it. That way, if it isn’t right for you, the bottle is still sealed and still refundable.`,
+        p: `If the look was your only hesitation, read the label and give the bottle a fair look first. The milky appearance is part of how Quell is made: it’s designed to reinforce the tear film’s oil layer to help reduce moisture loss, and the oils are what you’re seeing. If you have other questions, such as about the label’s caution ({warnings}) or using it with other drops, a pharmacist can go over them with you. And if you change your mind before opening, the sealed bottle is still refundable.`,
       },
       { h: 'If something feels wrong after using it' },
       {
@@ -1587,7 +1587,7 @@ export const DAILY_20261128_D: Guide[] = [
       },
       { h: 'Natural doesn’t mean right for everyone' },
       {
-        p: `An ingredient’s source tells you where it came from, not how your eyes will respond to it. Quell’s Drug Facts panel carries this caution: {warnings}. That line matters most for people with egg or bird allergies, and it applies whatever words appear on the side panel. If you have either allergy, or you’ve reacted to eye drops before, ask your doctor before using Quell.`,
+        p: `An ingredient’s source tells you where it came from, not how your eyes will respond to it. Quell’s Drug Facts panel carries this caution: {warnings}. It applies whatever words appear on the side panel, and if it applies to you, or you’ve reacted to eye drops before, your doctor can talk it through with you.`,
       },
       {
         list: [
@@ -1620,8 +1620,8 @@ export const DAILY_20261128_D: Guide[] = [
         a: `It reads: {emuOil}`,
       },
       {
-        q: 'Does all natural mean an eye drop won’t cause a reaction?',
-        a: `No. Where an ingredient comes from doesn’t tell you how your eyes will respond. Quell’s label carries a caution for people with egg or bird allergies; ask your doctor if that applies to you.`,
+        q: 'Does all natural tell you how your eyes will respond?',
+        a: `No. Where an ingredient comes from describes its source, not how each person’s eyes respond. Quell’s label includes an egg and bird allergy caution, and your doctor can help if that line applies to you.`,
       },
     ],
   },

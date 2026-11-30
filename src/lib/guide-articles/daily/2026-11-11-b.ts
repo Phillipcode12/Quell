@@ -74,7 +74,7 @@ export const DAILY_20261111_B: Guide[] = [
         p: `Heat matters for storage too. The label’s storage line reads: {storage}. A car parked at a trailhead in July can climb far past that inside. Keep the bottle in a bag you carry with you, not in the glove box or the center console. If a bottle has been cooking in a car, look at it before use. The label’s Do not use line reads: {doNotUse}.`,
       },
       {
-        p: `The label also carries a caution worth reading before you order: {warnings}. Quell contains emu oil. The label also says when to stop: {stopUse} If you’re unsure whether a lubricating drop fits your situation, the [dry eye self-check](/self-check) is a quick place to start; it’s not a diagnosis, and it will tell you when to see someone.`,
+        p: `The label also carries this caution: {warnings}. Emu oil in the formula is the reason for its first half. The label also says when to stop: {stopUse} If you’re unsure whether a lubricating drop fits your situation, the [dry eye self-check](/self-check) is a quick place to start; it’s not a diagnosis, and it will tell you when to see someone.`,
       },
     ],
     faq: [
@@ -1256,7 +1256,7 @@ export const DAILY_20261111_B: Guide[] = [
       },
       { h: 'The egg and bird caution' },
       {
-        p: `Quell’s formula includes emu oil, and its label says: {warnings}. Older adults sometimes have allergies they learned about decades ago and have half forgotten, or a family member may know of one they don’t mention. Ask directly before the first bottle is opened. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) covers the caution in full.`,
+        p: `Quell’s formula includes emu oil, and its label says: {warnings}. If you’re helping an older relative, it’s easy to read that line together, and a family member may remember an allergy from years back. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) covers the caution in full.`,
       },
       { h: 'Knowing when to stop' },
       {

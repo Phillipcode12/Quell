@@ -988,7 +988,7 @@ export const DAILY_20261112_C: Guide[] = [
       },
       {
         list: [
-          `Allergies: the label notes {warnings}. The formula contains emu oil, so skip it for anyone with an egg or bird allergy. [Egg or bird allergy? Read this before Quell](/guides/egg-or-bird-allergy-and-quell) has more.`,
+          `Allergies: the label notes {warnings}. The formula contains emu oil, which accounts for that line. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the wording.`,
           `Age: you must be 18 or older to buy on this site, and the label’s directions don’t cover children. For a younger gamer, ask their eye doctor or pharmacist.`,
           `Contact lenses and other drops: the label doesn’t cover these. If they wear contacts while gaming, suggest they ask their eye doctor.`,
           `Comfort with the idea: some people find a health product an odd gift. Pairing it with a desk light or a fun extra keeps it from feeling like a hint.`,

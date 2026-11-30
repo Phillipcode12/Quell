@@ -1380,7 +1380,7 @@ export const DAILY_20261117_C: Guide[] = [
         p: `If the gardener in your life has mentioned dry, tired or irritated eyes after yard work, a lubricating eye drop is a practical small gift. Quell is a preservative-free drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel gives its Uses as: {uses}. It comes in a {size} bottle that fits in a pocket or a garden tote.`,
       },
       {
-        p: `Some honest limits: it’s for dryness and irritation, not for pollen reactions, and it isn’t a way to deal with soil or debris in the eye. Something stuck in the eye calls for rinsing and, if it still hurts, a doctor. The label also includes a caution worth reading before you give it: {warnings}. The panel’s directions read: {directions}. Everything else is on the [Drug Facts page](/drug-facts).`,
+        p: `Quell is designed for dryness and irritation. For soil or debris in the eye, rinsing comes first and, if it still hurts, a doctor. The label also includes this caution: {warnings}. The panel’s directions read: {directions}. Everything else is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'Ordering a gift and getting it there' },
       {
@@ -1411,7 +1411,7 @@ export const DAILY_20261117_C: Guide[] = [
       },
       {
         q: 'Are eye drops a good gift for a gardener?',
-        a: 'For someone who already gets dry or irritated eyes outdoors, a lubricating drop can be a useful small gift. It’s meant for dryness and irritation, not for pollen reactions or for flushing out debris.',
+        a: 'For someone who already gets dry or irritated eyes outdoors, a lubricating drop can be a useful small gift. Its label describes it as a protectant against further irritation or to relieve dryness of the eye.',
       },
       {
         q: 'Should gardeners wear eye protection?',

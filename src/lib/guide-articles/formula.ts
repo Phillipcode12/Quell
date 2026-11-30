@@ -13,7 +13,7 @@ export const FORMULA_GUIDES: Guide[] = [
     slug: 'emu-oil-in-eye-drops',
     title: 'Emu oil in eye drops',
     description:
-      'Why Quell contains emu oil, what the carton says about it, and the egg and bird allergy caution that comes with it.',
+      'Why Quell contains emu oil, the role the carton gives it in the formula, and what the emu oil panel on the box says.',
     category: 'formula',
     body: [
       { p: `{emuOil}` },
@@ -59,7 +59,7 @@ export const FORMULA_GUIDES: Guide[] = [
       },
       { h: 'Natural isn’t the same as suitable for everyone' },
       {
-        p: `Emu oil is the reason for the label’s caution: {warnings}. If you have other allergies, check the full list with a doctor or pharmacist before ordering.`,
+        p: `Emu oil is the reason for the label’s caution: {warnings}. If you have other allergies, a doctor or pharmacist can go over the full list with you.`,
       },
       { h: 'The color' },
       {
@@ -235,7 +235,7 @@ export const FORMULA_GUIDES: Guide[] = [
     slug: 'give-your-dry-eye-the-bird',
     title: '“Give your dry eye the bird,” explained',
     description:
-      'Quell’s slogan comes from emu oil, one of its natural ingredients. The story behind it, and the allergy caution the same ingredient brings.',
+      'Quell’s slogan comes from emu oil, one of its natural ingredients. The story behind it, and what emu oil does in the formula.',
     category: 'formula',
     body: [
       {
@@ -247,7 +247,7 @@ export const FORMULA_GUIDES: Guide[] = [
       },
       { h: 'The serious part' },
       {
-        p: `The same ingredient is why the label opens its warnings with: {warnings}. If you have an egg or bird allergy, read [the allergy guide](/guides/egg-or-bird-allergy-and-quell) before ordering.`,
+        p: `The same ingredient is why the label opens its warnings with: {warnings}. [The allergy guide](/guides/egg-or-bird-allergy-and-quell) explains that line.`,
       },
       { h: 'The rest of the branding' },
       {
@@ -304,7 +304,7 @@ export const FORMULA_GUIDES: Guide[] = [
     slug: 'is-quell-vegan',
     title: 'Is Quell vegan?',
     description:
-      'No. Quell contains emu oil and manuka honey, both animal products. The full ingredient list, and the allergy caution that goes with it.',
+      'No. Quell contains emu oil and manuka honey, both animal products. The full ingredient list, and where each animal-derived ingredient comes from.',
     category: 'formula',
     body: [
       {

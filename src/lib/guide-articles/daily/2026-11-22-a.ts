@@ -289,7 +289,7 @@ export const DAILY_20261122_A: Guide[] = [
       },
       { h: 'Quell’s label, in brief' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel states its Uses: {uses}. The directions read: {directions}. One line in the When using section keeps the dropper clean: {tip}. If you have an egg or bird allergy, read the warning first: {warnings}. The [Drug Facts page](/drug-facts) shows the whole panel.`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Drug Facts panel states its Uses: {uses}. The directions read: {directions}. One line in the When using section keeps the dropper clean: {tip}. The Warnings line reads: {warnings}. The [Drug Facts page](/drug-facts) shows the whole panel.`,
       },
       { h: 'Shipping to Cape Coral' },
       {
@@ -767,7 +767,7 @@ export const DAILY_20261122_A: Guide[] = [
       },
       { h: 'Gifts that sit wrapped for weeks' },
       {
-        p: `This is where the delivery date catches people out. If you order in early December so a package can sit under the tree until Christmas Day, a few weeks of the window may have passed before anyone knows whether the gift suits. Buyers who expect a gift might come back can note the delivery date and ask the recipient early, without spoiling the surprise. If the recipient has an egg or bird allergy, for instance, the label’s warning ({warnings}) may make that clear quickly.`,
+        p: `This is where the delivery date catches people out. If you order in early December so a package can sit under the tree until Christmas Day, a few weeks of the window may have passed before anyone opens it. Buyers who expect a gift might come back can note the delivery date and ask the recipient early, without spoiling the surprise.`,
       },
       { h: 'Damaged orders run on the same clock' },
       {
@@ -1523,7 +1523,7 @@ export const DAILY_20261122_A: Guide[] = [
       { h: 'Check the label before you wrap it' },
       {
         list: [
-          `Allergies. Quell’s label warns: {warnings}. If he has an egg or bird allergy, choose something else.`,
+          `The label. Quell’s Warnings line reads: {warnings}. The full panel is on the [Drug Facts page](/drug-facts).`,
           `Contact lenses. The label gives no directions for lens wearers, so if he wears them, he should ask his eye doctor first.`,
           `Other drops. If he already uses a prescribed eye drop, the label doesn’t cover using both; his doctor or pharmacist can say.`,
           `Directions. It’s simple: {directions}. Point him to the [Drug Facts page](/drug-facts) for the full panel.`,
@@ -1584,7 +1584,7 @@ export const DAILY_20261122_A: Guide[] = [
       },
       { h: 'Is it odd to give a son-in-law eye drops?' },
       {
-        p: `On its own, it can feel like a comment on his health, which isn’t the mood you want at Christmas. As part of a practical bundle, after he’s mentioned that his eyes feel dry at the end of a workday, it shows you were listening. Add a short note: “You mentioned your eyes after those long days at the screen.” If your child says he’d find it strange, skip it. [Are eye drops a good gift?](/guides/are-eye-drops-a-good-gift) covers when it works.`,
+        p: `On its own, it can feel like a comment on his health, which isn’t the mood you want at Christmas. As part of a practical bundle, after he’s mentioned that his eyes feel dry at the end of a workday, it shows you were listening. Add a short note: “You mentioned your eyes after those long days at the screen.” Your child can tell you whether he’d enjoy it. [Are eye drops a good gift?](/guides/are-eye-drops-a-good-gift) covers when it works.`,
       },
       { h: 'What to check on the label first' },
       {
@@ -1593,7 +1593,7 @@ export const DAILY_20261122_A: Guide[] = [
       {
         list: [
           `Contact lenses. Many younger adults wear them, and the label gives no directions for lens wearers. Ask your child; if he wears lenses, he should check with his eye doctor first.`,
-          `Allergies. The label warns: {warnings}. An egg or bird allergy rules it out.`,
+          `The Warnings line. The label reads: {warnings}. His doctor can help if that line applies to him.`,
           `Other eye drops. If he uses a prescribed drop, the label doesn’t cover using another; his doctor or pharmacist can advise.`,
           `Use. The directions are short: {directions}. The full panel is on the [Drug Facts page](/drug-facts).`,
         ],

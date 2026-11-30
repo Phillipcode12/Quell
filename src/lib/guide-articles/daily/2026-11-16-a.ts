@@ -971,7 +971,7 @@ export const DAILY_20261116_A: Guide[] = [
         p: `A bottle of lubricating eye drops is a small, practical add-on for a runner whose eyes feel dry after cold or windy miles. Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists this use: {uses}. The directions say: {directions}. Putting drops in before a run or after it, rather than on the move, is the practical approach.`,
       },
       {
-        p: `Check one thing before you wrap it. The label carries this caution: {warnings}. If you don’t know whether your runner has an egg or bird allergy, ask, or choose a different gift. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains the line.`,
+        p: `The label carries this caution: {warnings}. Our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains the line, and a gift note can point your runner to it.`,
       },
       {
         p: `Plenty of runners wear contact lenses. Quell’s label doesn’t give directions for use with contacts, so a runner who wears them should ask their eye doctor first. Mention storage as well: {storage}. A bottle kept in the car between runs in January can drop below that range.`,
@@ -1778,7 +1778,7 @@ export const DAILY_20261116_A: Guide[] = [
       {
         list: [
           `Work out support first. Publication 501 includes a worksheet for comparing what you provide with your parent’s total support.`,
-          `Have your parent read the label’s caution before you order: {warnings}.`,
+          `Share the label’s caution line with your parent: {warnings}.`,
           `Order as a guest and ship to your parent’s address anywhere in the US; see [ordering eye drops for someone else](/guides/ordering-eye-drops-for-someone-else).`,
           `Pay with the HSA card, or pay another way and reimburse yourself if your plan allows it.`,
           `Save the order confirmation, note that it was for your parent, and keep your support records with it.`,
@@ -1833,7 +1833,7 @@ export const DAILY_20261116_A: Guide[] = [
       },
       { h: 'The Warnings section' },
       {
-        p: `Quell’s panel says: {warnings}. The egg and bird caution is there because of an ingredient that comes from a bird; our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains it, and if you have either allergy, talk to your doctor before using it. The second half means the drop goes in the eyes and nowhere else; see [what “for use in the eyes only” means](/guides/what-does-for-use-in-the-eyes-only-mean).`,
+        p: `Quell’s panel says: {warnings}. The egg and bird caution is there because of an ingredient that comes from a bird; our guide to [egg or bird allergies and Quell](/guides/egg-or-bird-allergy-and-quell) explains it, and your doctor can help if it applies to you. The second half means the drop goes in the eyes and nowhere else; see [what “for use in the eyes only” means](/guides/what-does-for-use-in-the-eyes-only-mean).`,
       },
       { h: 'The Do not use line' },
       {
@@ -1845,13 +1845,13 @@ export const DAILY_20261116_A: Guide[] = [
       },
       { h: 'The Stop use section' },
       {
-        p: `This is the section that answers “when is it bad for me?” most directly. In Quell’s case it says: {stopUse} Those signs mean the drop isn’t the right answer for what’s going on, and an eye doctor should look. Our guides on [when to stop using eye drops](/guides/when-to-stop-using-eye-drops) and [why the label mentions 72 hours](/guides/why-the-label-mentions-72-hours) go into each part.`,
+        p: `This is the section that tells you when to pause and check in with a doctor. In Quell’s case it says: {stopUse} Those signs point to something an eye doctor should look at. Our guides on [when to stop using eye drops](/guides/when-to-stop-using-eye-drops) and [why the label mentions 72 hours](/guides/why-the-label-mentions-72-hours) go into each part.`,
       },
       { h: 'Is it bad to use eye drops every day?' },
       {
         p: `The directions on Quell’s panel describe daily use: {directions}. Using it that way, every day, is what the label lays out. Using more than the directions say isn’t covered by the label; if you find you want drops more often than it directs, that’s a reason to see an eye doctor rather than to use more. Our guide on [using eye drops every day](/guides/is-it-okay-to-use-eye-drops-every-day) answers the daily-use question in full, and [too many eye drops at once](/guides/too-many-eye-drops-at-once) covers the occasional extra squeeze.`,
       },
-      { h: 'Are eye drops bad for your eyes if they don’t help?' },
+      { h: 'What if a drop doesn’t seem to help?' },
       {
         p: `A drop that doesn’t seem to help is telling you something. Dryness can have causes that a lubricating drop won’t reach, and some symptoms that feel like dryness are something else. If your eyes feel worse, or the trouble hangs on past the point the Stop use section describes, stop and get an exam rather than switching from one bottle to the next. See [can eye drops make dry eyes worse](/guides/can-eye-drops-make-dry-eyes-worse) for the details.`,
       },
@@ -1878,8 +1878,8 @@ export const DAILY_20261116_A: Guide[] = [
         a: `Start with the label: it lists who should be cautious, when not to use the drop and when to stop. Quell’s panel, for example, cautions people with egg or bird allergies. Whether a drop suits your eyes is a question for your eye doctor.`,
       },
       {
-        q: 'What are the side effects of lubricating eye drops?',
-        a: `Quell’s label doesn’t list side effects. Its Stop use section says: {stopUse}`,
+        q: 'What does a lubricating drop’s label say about when to stop?',
+        a: `Quell’s label keeps it simple with one Stop use section: {stopUse} Following that, along with the directions, is how the drop is meant to be used.`,
       },
       {
         q: 'What does the Warnings section on eye drops mean?',

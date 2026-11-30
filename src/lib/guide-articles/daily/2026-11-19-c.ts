@@ -286,7 +286,7 @@ export const DAILY_20261119_C: Guide[] = [
       },
       { h: 'Quell’s label, in plain terms' },
       {
-        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Uses on its Drug Facts panel: {uses}. Directions: {directions}. Read this before you open it: {warnings}. And keep the dropper clean: {tip}.`,
+        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Uses on its Drug Facts panel: {uses}. Directions: {directions}. The panel’s caution: {warnings}. And keep the dropper clean: {tip}.`,
       },
       {
         p: `The panel’s storage line reads: {storage}. A parked car in a Conroe August goes well past that, so carry the bottle with you or keep it in an insulated bag. [Can you leave eye drops in a hot car?](/guides/eye-drops-in-a-hot-car) explains why. The complete panel is on the [Drug Facts page](/drug-facts).`,
@@ -600,7 +600,7 @@ export const DAILY_20261119_C: Guide[] = [
       },
       { h: 'What Quell’s label covers' },
       {
-        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Uses on its Drug Facts panel: {uses}. Directions: {directions}. Read this caution first: {warnings}. The panel also says: {tip}.`,
+        p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Uses on its Drug Facts panel: {uses}. Directions: {directions}. Its warnings line reads: {warnings}. The panel also says: {tip}.`,
       },
       {
         p: `Storage, from the panel: {storage}. A car parked at a trailhead in July gets far hotter, so keep the bottle in a bag you carry. The label doesn’t give directions for contact lenses or for using it with other drops; ask your eye doctor or pharmacist. The whole panel is on the [Drug Facts page](/drug-facts).`,
@@ -1395,7 +1395,7 @@ export const DAILY_20261119_C: Guide[] = [
       },
       {
         q: 'Are eye drops a good stocking stuffer for a night shift worker?',
-        a: 'For someone who already mentions dry, tired eyes after shifts, yes. Check the label’s caution about egg or bird allergies first, and skip it for contact lens wearers unless their eye doctor says otherwise.',
+        a: 'For someone who already mentions dry, tired eyes after shifts, yes. The label doesn’t give directions for contact lens wear, so a lens wearer can ask their eye doctor about using it.',
       },
     ],
   },

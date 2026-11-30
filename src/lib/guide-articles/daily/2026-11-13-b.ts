@@ -1197,7 +1197,7 @@ export const DAILY_20261113_B: Guide[] = [
     faq: [
       {
         q: 'Are oil-based eye drops better for dry eyes?',
-        a: `Not for everyone. They’re designed to support the tear film’s oil layer, which slows evaporation, so they suit some kinds of dryness more than others. An eye doctor can tell you which type fits your eyes.`,
+        a: `They’re designed to support the tear film’s oil layer, the part that slows evaporation, which is the idea behind Quell. An eye doctor can talk through what fits your eyes.`,
       },
       {
         q: 'What are mineral oil based eye drops?',

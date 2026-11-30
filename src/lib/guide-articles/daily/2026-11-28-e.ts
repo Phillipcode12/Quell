@@ -1758,7 +1758,7 @@ export const DAILY_20261128_E: Guide[] = [
       },
       { h: 'Does the amount matter for an allergy?' },
       {
-        p: `For allergies, presence usually matters more than amount, which is why the name list is the useful part. Quell’s label carries a caution that applies no matter how much of an ingredient is present: {warnings}. If you have an allergy to anything on the inactive list, talk to your doctor or pharmacist before using the drop, and bring the label. Unopened bottles can be refunded within {returnDays} days of delivery if you decide not to use them.`,
+        p: `For allergies, presence usually matters more than amount, which is why the name list is the useful part. Quell’s label carries a caution that applies no matter how much of an ingredient is present: {warnings}. If you have an allergy to anything on the inactive list, talk to your doctor or pharmacist before using the drop, and bring the label. Unopened bottles can be refunded within {returnDays} days of delivery if you change your mind.`,
       },
       { h: 'Why amounts on inactives aren’t needed to follow the label' },
       {

@@ -1103,7 +1103,7 @@ export const DAILY_20261113_C: Guide[] = [
       {
         p: `An eye drop is a different situation: a single drop placed on the surface of the eye, a few times a day. One context doesn’t answer questions about the other. If something you read about polysorbate 80 in food worries you, bring it to a pharmacist, who can tell you whether it has any bearing on an eye drop.`,
       },
-      { h: 'Polysorbate 80 eye drops side effects: what the label tells you' },
+      { h: 'Polysorbate 80 eye drops: what the label tells you' },
       {
         p: `The Drug Facts label is where a product tells you what to watch for, and it applies to the product as a whole rather than to one ingredient. Quell’s label includes:`,
       },

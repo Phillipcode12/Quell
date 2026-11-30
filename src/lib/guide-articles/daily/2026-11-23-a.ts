@@ -1644,7 +1644,7 @@ export const DAILY_20261123_A: Guide[] = [
       },
       { h: 'What can wait until morning' },
       {
-        p: `Questions about an order, about the label or about whether Quell suits you are better asked by daylight. Order questions go to us at {phone} during {hours}. Questions about your eyes go to your eye doctor or a pharmacist; the label’s stop-use line reads: {stopUse} You can read the full label on the [Drug Facts page](/drug-facts) before you order, at any hour.`,
+        p: `Questions about an order or about the label are easiest to sort out by daylight. Order questions go to us at {phone} during {hours}. Questions about your eyes go to your eye doctor or a pharmacist; the label’s stop-use line reads: {stopUse} You can read the full label on the [Drug Facts page](/drug-facts) before you order, at any hour.`,
       },
     ],
     faq: [

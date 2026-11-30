@@ -474,7 +474,7 @@ export const DAILY_20261130_B: Guide[] = [
       },
       { h: 'What a refund policy can’t tell you' },
       {
-        p: `A generous refund policy makes buying less risky, but it says nothing about whether a drop suits your eyes. For that, read the label before you buy: Quell’s Uses are {uses}, and its warnings include: {warnings}. If you have an egg or bird allergy, read that line carefully before ordering, not after. The [Drug Facts page](/drug-facts) has the whole panel, and if you have questions about your eyes rather than your order, an eye doctor or pharmacist is the right person to ask.`,
+        p: `A generous refund policy is one part of buying with confidence; the label is the other. Quell’s Uses are {uses}, and its warnings include: {warnings}. The [Drug Facts page](/drug-facts) has the whole panel, and if you have questions about your eyes rather than your order, an eye doctor or pharmacist is the right person to ask.`,
       },
     ],
     faq: [

@@ -554,7 +554,7 @@ export const DAILY_20261127_B: Guide[] = [
         p: `Don’t leave the bottle in the truck while you work the yard. The label says: {storage}. A truck cab or a toolbox in summer sun can get far hotter than that. A pocket in the bag you keep in the shade is better.`,
       },
       {
-        p: `Beekeepers sometimes ask about one of Quell’s inactive ingredients. The full list is {inactives}. If you have an allergy to any of them, or questions about honey allergies in particular, our page on [honey allergy and manuka honey](/guides/honey-allergy-and-manuka-honey-eye-drops) covers what the label does and doesn’t say. The panel’s own caution reads: {warnings}.`,
+        p: `Beekeepers sometimes ask about one of Quell’s inactive ingredients. The full list is {inactives}. If you have questions about any of them, the manuka honey included, our page on [manuka honey eye drops](/guides/honey-allergy-and-manuka-honey-eye-drops) covers what the label says. The panel’s own caution reads: {warnings}.`,
       },
       { h: 'What the label covers' },
       {
@@ -834,7 +834,7 @@ export const DAILY_20261127_B: Guide[] = [
         p: `They can be, but only for someone who has actually mentioned dry or scratchy eyes. Eye drops given out of the blue can read as a comment on how tired someone looks. If they have brought it up, a bottle tucked in with one of the gifts above is practical rather than odd.`,
       },
       {
-        p: `Read the label first. Quell’s Drug Facts panel cautions: {warnings}. A chef handles eggs constantly and will notice that line, and if they have an egg allergy this isn’t the drop to give. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss, and its Uses read: {uses}. The label doesn’t cover contact lenses or use with other drops, so if they wear contacts, let them ask their eye doctor first.`,
+        p: `Read the label first. Quell’s Drug Facts panel cautions: {warnings}. A chef handles eggs constantly and will notice that line; if it applies to them, their doctor or pharmacist can help. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss, and its Uses read: {uses}. The label doesn’t cover contact lenses or use with other drops, so if they wear contacts, let them ask their eye doctor first.`,
       },
       {
         p: `A practical tip to pass along: eye drops go in with clean hands, not between tickets. After a shift, wash up first. The panel’s directions are: {directions}.`,
@@ -1124,7 +1124,7 @@ export const DAILY_20261127_B: Guide[] = [
         p: `If your blinking comes from dry, scratchy eyes, a lubricating drop may help with that dryness. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. The directions say: {directions}.`,
       },
       {
-        p: `A drop can’t do anything for blinking caused by something else, such as glare, nerves or a twitch, and it isn’t a rinse for something stuck in the eye. Read the caution before you buy: {warnings}. The label doesn’t give directions for contact lenses, children or use with other drops. The full panel is on our [Drug Facts page](/drug-facts).`,
+        p: `A lubricating drop is designed for dryness; blinking from glare, nerves or a twitch has other causes, and something stuck in the eye calls for a rinse. The panel’s caution reads: {warnings}. The label doesn’t give directions for contact lenses, children or use with other drops. The full panel is on our [Drug Facts page](/drug-facts).`,
       },
       { h: 'When frequent blinking needs an eye doctor' },
       {
@@ -1380,7 +1380,7 @@ export const DAILY_20261127_B: Guide[] = [
       },
       { h: 'Step 2: Read the Warnings for anything that rules it out' },
       {
-        p: `Warnings is where a panel tells you who should be careful and when to stop. Before buying, look especially for allergy lines. Quell’s caution reads: {warnings}. If you have one of those allergies, this isn’t the drop for you, and the time to find out is before you pay. Two more lines sit in the same part of the panel:`,
+        p: `Warnings is where a panel tells you who should be careful and when to stop. Before buying, look especially for allergy lines. Quell’s caution reads: {warnings}. If that line applies to you, a pharmacist or your doctor can talk it through with you. Two more lines sit in the same part of the panel:`,
       },
       {
         list: [
@@ -1614,7 +1614,7 @@ export const DAILY_20261127_B: Guide[] = [
     slug: 'should-i-wait-for-cyber-monday-to-buy-eye-drops',
     title: 'Should I wait for Cyber Monday to buy eye drops?',
     description:
-      'Not for Quell: there’s no Cyber Monday sale, so waiting only risks running out. How to judge a holiday eye drop deal elsewhere before you buy.',
+      'Quell keeps one price year-round, so there’s no Cyber Monday sale to wait for. How to judge a holiday eye drop deal elsewhere before you buy.',
     category: 'ordering',
     addedOn: '2026-11-27',
     body: [
@@ -1918,7 +1918,7 @@ export const DAILY_20261127_B: Guide[] = [
       },
       { h: 'What if I already opened it?' },
       {
-        p: `For health and safety reasons, opened eye drops can’t be refunded, returned or resold, according to our terms. That applies even if you only used it once. If you opened a bottle and it isn’t right for you, stop using it. If it caused discomfort, the label says: {stopUse} Our guide for when you’ve [opened Quell and didn’t like it](/guides/opened-quell-and-didnt-like-it) covers that situation.`,
+        p: `For health and safety reasons, opened eye drops can’t be refunded, returned or resold, according to our terms. That applies even if you only used it once. If you opened a bottle and changed your mind, the label’s stop-use line is still worth knowing: {stopUse} Our guide for when you’ve [opened Quell and didn’t like it](/guides/opened-quell-and-didnt-like-it) covers that situation.`,
       },
       { h: 'Ordered several bottles?' },
       {
@@ -1926,7 +1926,7 @@ export const DAILY_20261127_B: Guide[] = [
       },
       { h: 'If you bought it for someone else' },
       {
-        p: `Gifts and orders for family are a common source of “wrong drop” calls: a parent turns out to use a prescribed drop, or wears contacts, or has an egg allergy. As long as the bottle is unopened and it’s within {returnDays} days of delivery, the person who placed the order can call with the order number. Our guide for when a [parent can’t use the eye drops you sent](/guides/parent-cant-use-the-eye-drops-i-sent) goes into that case.`,
+        p: `Gifts and orders for family are a common source of “wrong drop” calls: a parent turns out to use a prescribed drop, wears contacts, or would rather ask their own doctor first. As long as the bottle is unopened and it’s within {returnDays} days of delivery, the person who placed the order can call with the order number. Our guide to [refunds on eye drops sent to a parent](/guides/parent-cant-use-the-eye-drops-i-sent) goes into that case.`,
       },
       { h: 'Finding the right drop next time' },
       {

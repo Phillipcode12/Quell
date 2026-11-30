@@ -187,7 +187,7 @@ export const DAILY_20261117_A: Guide[] = [
       },
       { h: 'Quell’s Drug Facts, in its own words' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label states the Uses as: {uses}. The directions are: {directions}. One warning matters before you order: {warnings}.`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label states the Uses as: {uses}. The directions are: {directions}. The label’s warning reads: {warnings}.`,
       },
       {
         p: `Keep the storage range in mind on summer job sites and in winter trucks: {storage}. The full panel is on our [Drug Facts page](/drug-facts), and every guide on using drops is under [using and storing drops](/guides/topic/using).`,
@@ -593,7 +593,7 @@ export const DAILY_20261117_A: Guide[] = [
       },
       { h: 'What the Quell label says' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Drug Facts panel lists its Uses as: {uses}. Its directions: {directions}. One warning to read before ordering: {warnings}.`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Drug Facts panel lists its Uses as: {uses}. Its directions: {directions}. Its Warnings section reads: {warnings}.`,
       },
       {
         p: `San Francisco’s mild temperatures make storage easy most of the year, but a car parked in the sun on a September afternoon is a different story: {storage}. The panel also says: {tip}. Every line is on the [Drug Facts page](/drug-facts).`,

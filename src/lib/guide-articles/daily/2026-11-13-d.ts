@@ -1061,7 +1061,7 @@ export const DAILY_20261113_D: Guide[] = [
       {
         p: `Heat and cold can stress any liquid product, and an oil-and-water mix is no exception. Quell’s label gives a range: {storage}. Keep the bottle out of hot cars, away from heaters and out of the freezer. Handle it as the label says, too: {tip}.`,
       },
-      { h: 'Who emulsion drops may not suit' },
+      { h: 'Label notes for emulsion drops' },
       {
         p: `Ingredients vary by product, so read each label’s warnings. Quell’s says: {warnings}. The caution relates to emu oil. Quell’s label doesn’t give directions for children, for use with contact lenses, or for use alongside other eye drops; for any of those, ask your eye doctor or pharmacist.`,
       },

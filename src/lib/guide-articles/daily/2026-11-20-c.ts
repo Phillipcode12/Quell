@@ -173,7 +173,7 @@ export const DAILY_20261120_C: Guide[] = [
       },
       { h: 'Quell’s label, in short' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The panel’s Uses line reads: {uses}. The directions read: {directions}. The label also says: {doNotUse}. For storage: {storage}. A bottle left in a parked truck on a Butte winter night will go well below that range, so carry it inside a coat pocket. Before you order, read this caution, because emu oil is an ingredient: {warnings}. The [Drug Facts page](/drug-facts) has the whole panel.`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The panel’s Uses line reads: {uses}. The directions read: {directions}. The label also says: {doNotUse}. For storage: {storage}. A bottle left in a parked truck on a Butte winter night will go well below that range, so carry it inside a coat pocket. Because emu oil is an ingredient, the panel also carries this caution: {warnings}. The [Drug Facts page](/drug-facts) has the whole panel.`,
       },
       { h: 'Ordering to Butte' },
       {

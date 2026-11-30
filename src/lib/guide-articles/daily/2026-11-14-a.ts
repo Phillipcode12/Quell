@@ -608,7 +608,7 @@ export const DAILY_20261114_A: Guide[] = [
     addedOn: '2026-11-14',
     body: [
       {
-        p: `Good Christmas gifts for a pilot with dry eyes make long flights and layovers more comfortable: a sleep mask, a travel humidifier for hotel rooms, a sturdy water bottle, good sunglasses, and a bottle of lubricating eye drops if they want one. Before giving Quell, check its egg or bird allergy caution, and let the pilot decide with their aviation medical examiner whether any medicine fits their rules.`,
+        p: `Good Christmas gifts for a pilot with dry eyes make long flights and layovers more comfortable: a sleep mask, a travel humidifier for hotel rooms, a sturdy water bottle, good sunglasses, and a bottle of lubricating eye drops if they want one. Pilots can check with their aviation medical examiner about how any medicine fits their rules.`,
       },
       { h: 'Why pilots talk about dry eyes' },
       {
@@ -651,7 +651,7 @@ export const DAILY_20261114_A: Guide[] = [
         p: `Quell is a preservative-free lubricating eye drop. It’s designed to reinforce the tear film’s oil layer to help reduce moisture loss, which is the problem dry, moving air creates. Its Uses line reads: {uses}. The bottle is {size}, small enough for a flight bag or a shirt pocket, and below TSA’s 3.4-ounce limit for liquids in carry-on bags.`,
       },
       {
-        p: `First, though, the most important line on the label: {warnings}. If the person you’re buying for has an egg or bird allergy, or you don’t know, ask before you buy. More detail is in [egg or bird allergy? Read this before Quell](/guides/egg-or-bird-allergy-and-quell).`,
+        p: `The label’s Warnings line reads: {warnings}. More detail is in [egg or bird allergy and Quell’s emu oil](/guides/egg-or-bird-allergy-and-quell).`,
       },
       {
         p: `Pilots also answer to medical standards that most gift recipients don’t. Whether any over-the-counter medicine is acceptable while flying is a question for the pilot and their aviation medical examiner, along with any policy their employer applies. Don’t assume; what a passenger can use freely is still the pilot’s call to make. Our guide to [eye drops for pilots and flight crews](/guides/eye-drops-for-pilots-and-flight-crews) covers what to ask.`,
@@ -678,7 +678,7 @@ export const DAILY_20261114_A: Guide[] = [
       },
       {
         q: 'Are eye drops a good gift for a pilot?',
-        a: `They can be, if the pilot wants them. Check the egg or bird allergy caution on Quell’s label first, and leave the question of using any medicine while flying to the pilot and their aviation medical examiner.`,
+        a: `They can be, if the pilot wants them. Quell is a small, preservative-free bottle that fits a flight bag, and the question of using any medicine while flying belongs to the pilot and their aviation medical examiner.`,
       },
       {
         q: 'Why do pilots get dry eyes?',

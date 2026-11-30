@@ -1204,7 +1204,7 @@ export const DAILY_20261117_E: Guide[] = [
       { h: 'Check these before you give drops' },
       {
         list: [
-          `Allergies: Quell’s label caution reads: {warnings}. If you don’t know whether the parent has an egg or bird allergy, ask first. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains why.`,
+          `Allergies: Quell’s label caution reads: {warnings}. If you’re not sure whether it applies to them, it’s an easy thing to ask. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the wording.`,
           `Breastfeeding: the label doesn’t address it. A nursing parent should ask their doctor or pharmacist before starting any new drop; [this guide](/guides/can-you-use-eye-drops-while-breastfeeding) has more.`,
           `Contact lenses and other drops: the label doesn’t cover either, so an eye doctor or pharmacist is the one to ask.`,
           `Prescription eye medicine: if they already use one, they should check with their doctor before adding anything.`,

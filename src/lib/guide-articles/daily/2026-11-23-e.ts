@@ -1312,8 +1312,8 @@ export const DAILY_20261123_E: Guide[] = [
         a: `That depends on your tradition’s rules, so read the ingredient list and ask whoever you’d normally consult. Quell’s list does not include ethanol.`,
       },
       {
-        q: 'Do Quell eye drops sting like sanitizer?',
-        a: `Quell isn’t a sanitizer, and it doesn’t list ethanol. Some people notice a brief feeling as any drop goes in, but pain or continued irritation is a reason to stop and ask a doctor.`,
+        q: 'Is there alcohol in Quell, like in hand sanitizer?',
+        a: `No. Quell isn’t a sanitizer, and ethanol isn’t on its ingredient list. Every active and inactive ingredient is printed on the Drug Facts panel, so you can check each name yourself.`,
       },
     ],
   },

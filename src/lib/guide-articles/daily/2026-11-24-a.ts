@@ -860,7 +860,7 @@ export const DAILY_20261124_A: Guide[] = [
       },
       { h: 'Ordering ahead, and the label’s caution' },
       {
-        p: `Quell ships from Brentwood, Tennessee, to any US address, with guest checkout and a tracking email. Shipping is {shipping}, and orders of {freeBottles} or more bottles ship free. No arrival date is promised, so order well before a planned outing. One caution on the label is worth reading before you buy: {warnings}. The full panel is on our [Drug Facts page](/drug-facts), and more seasonal guides are in [gifts and the holidays](/guides/topic/seasonal).`,
+        p: `Quell ships from Brentwood, Tennessee, to any US address, with guest checkout and a tracking email. Shipping is {shipping}, and orders of {freeBottles} or more bottles ship free. No arrival date is promised, so order well before a planned outing. The panel’s Warnings line reads: {warnings}. The full panel is on our [Drug Facts page](/drug-facts), and more seasonal guides are in [gifts and the holidays](/guides/topic/seasonal).`,
       },
       { h: 'When to see an eye doctor' },
       {
@@ -1136,7 +1136,7 @@ export const DAILY_20261124_A: Guide[] = [
     addedOn: '2026-11-24',
     body: [
       {
-        p: `Yes, you can order Quell for your in-laws. Check out as a guest, enter their name and address as the shipping address, and use your own email and payment card. The confirmation and tracking emails come to you. Ask them first which drops they already use, because Quell’s label doesn’t cover use with other drops, and read them the label’s caution about egg or bird allergies before you buy.`,
+        p: `Yes, you can order Quell for your in-laws. Check out as a guest, enter their name and address as the shipping address, and use your own email and payment card. The confirmation and tracking emails come to you. It helps to ask which drops they already use, since Quell’s label doesn’t give directions for pairing it with others; their eye doctor or pharmacist can answer that.`,
       },
       { h: 'How to place the order, step by step' },
       {
@@ -1165,7 +1165,7 @@ export const DAILY_20261124_A: Guide[] = [
         ],
       },
       {
-        p: `Those questions matter because Quell’s label doesn’t cover contact lenses or use with other drops. If either applies, their eye doctor or pharmacist should weigh in before they start. The allergy question comes from the label itself: {warnings}.`,
+        p: `Those questions matter because Quell’s label doesn’t cover contact lenses or use with other drops. If either applies, their eye doctor or pharmacist should weigh in before they start. The label’s Warnings line is one more thing to share with them: {warnings}.`,
       },
       { h: 'Whose email goes on the order?' },
       {
@@ -1583,7 +1583,7 @@ export const DAILY_20261124_A: Guide[] = [
         p: `Emu oil comes from the emu, a large flightless bird. Quell’s carton carries a separate panel about it, which reads: {emuOil}`,
       },
       {
-        p: `Because it comes from a bird, the label’s warnings line carries a caution about it: {warnings}. Anyone with an egg or bird allergy should ask a doctor or pharmacist before using Quell. Our guide to [emu oil in eye drops](/guides/emu-oil-in-eye-drops) goes further into the allergy caution and the bird on the box.`,
+        p: `Because it comes from a bird, the label’s warnings line carries a caution about it: {warnings}. The carton describes the ingredient this way: {emuOil} If the caution applies to you, a doctor or pharmacist can help. Our guide to [emu oil in eye drops](/guides/emu-oil-in-eye-drops) goes further into the allergy caution and the bird on the box.`,
       },
       { h: 'Why two oils?' },
       {
@@ -1676,7 +1676,7 @@ export const DAILY_20261124_A: Guide[] = [
       },
       { h: 'The other “ask” lines on the panel' },
       {
-        p: `“Ask a doctor” isn’t the only time the label hands a decision to someone else. The warnings line says: {warnings}. The word “caution” there means anyone with those allergies should talk with a doctor or pharmacist before using Quell. And the label is silent on contact lenses, children and use with other drops, which are all questions for an eye doctor or pharmacist rather than for guesswork.`,
+        p: `“Ask a doctor” isn’t the only time the label hands a decision to someone else. The warnings line says: {warnings}. The word “caution” there hands the question to a doctor or pharmacist for anyone the line applies to. And the label is silent on contact lenses, children and use with other drops, which are all questions for an eye doctor or pharmacist rather than for guesswork.`,
       },
       { h: 'Reading the rest of the label' },
       {

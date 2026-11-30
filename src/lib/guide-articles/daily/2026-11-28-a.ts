@@ -439,7 +439,7 @@ export const DAILY_20261128_A: Guide[] = [
     addedOn: '2026-11-28',
     body: [
       {
-        p: `Stagehands and concert crews get dry eyes because a show day stacks nearly everything that speeds tear evaporation: wind on an open loading dock, hot lighting rigs, haze in the air, long focus on consoles and cues, and a load-out that ends late at night. Shield your eyes on the dock, blink fully between cues, carry a lubricating drop and use it as labeled. Anything that burns or gets into the eye is for a doctor, not drops.`,
+        p: `Stagehands and concert crews get dry eyes because a show day stacks nearly everything that speeds tear evaporation: wind on an open loading dock, hot lighting rigs, haze in the air, long focus on consoles and cues, and a load-out that ends late at night. Shield your eyes on the dock, blink fully between cues, carry a lubricating drop and use it as labeled. Anything that burns or gets into the eye calls for a doctor.`,
       },
       { h: 'Why a show day is hard on crew eyes' },
       {
@@ -821,7 +821,7 @@ export const DAILY_20261128_A: Guide[] = [
       },
       { h: 'What to watch for' },
       {
-        p: `A lubricating drop shouldn’t cause discomfort. If it stings, or your eyes feel worse after using it, stop and follow the label: {stopUse} If the bottle looks different from usual, the label says: {doNotUse}.`,
+        p: `If your eyes ever feel worse rather than better, the label explains what to do: {stopUse} If the bottle looks different from usual, the label says: {doNotUse}.`,
       },
       {
         p: `The warning section applies even on days your eyes feel fine: {warnings}. And the handling line applies every time you open the bottle: {tip}.`,
@@ -1729,7 +1729,7 @@ export const DAILY_20261128_A: Guide[] = [
       },
       { h: 'How the emu oil panel relates to the warnings' },
       {
-        p: `The Drug Facts warning reads: {warnings}. If you have an egg or bird allergy, read that line before you use the drop and ask your doctor. The emu oil panel doesn’t add or change any warning; the warnings are only in Drug Facts.`,
+        p: `The Drug Facts warning reads: {warnings}. If that line applies to you, your doctor or pharmacist can help. The emu oil panel doesn’t add or change any warning; the warnings are only in Drug Facts.`,
       },
       { h: 'What the panel doesn’t tell you' },
       {

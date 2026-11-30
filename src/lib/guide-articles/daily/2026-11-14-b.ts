@@ -549,11 +549,11 @@ export const DAILY_20261114_B: Guide[] = [
     addedOn: '2026-11-14',
     body: [
       {
-        p: `Good Christmas gifts for a cyclist with dry eyes protect against wind and keep their eyes comfortable on and off the bike: wraparound riding glasses with clear or low-light lenses, a buff or balaclava for cold rides, a fan setup that doesn’t blast the face on the indoor trainer, and a small bottle of lubricating eye drops. Check the drop’s label for allergy cautions first, and order early.`,
+        p: `Good Christmas gifts for a cyclist with dry eyes protect against wind and keep their eyes comfortable on and off the bike: wraparound riding glasses with clear or low-light lenses, a buff or balaclava for cold rides, a fan setup that doesn’t blast the face on the indoor trainer, and a small bottle of lubricating eye drops. Quell’s full label is online, and ordering early helps.`,
       },
       { h: 'Check one thing before giving eye drops' },
       {
-        p: `Eye drops are a personal gift, so start with the label rather than the wrapping paper. Quell’s warnings read: {warnings}. Emu oil is one of its inactive ingredients. If your cyclist has an egg or bird allergy, or you don’t know, ask them or choose one of the other ideas below.`,
+        p: `Eye drops are a personal gift, so start with the label rather than the wrapping paper. Quell’s warnings read: {warnings}. Emu oil, one of its inactive ingredients, supports the tear film’s oil layer and is the reason for that line. If it might apply to your cyclist, a quick question settles it.`,
       },
       {
         p: `The label doesn’t give directions for contact lens wearers or for children. If the rider wears contacts on the bike, or the gift is for a young racer, it’s worth leaving the drops out and letting their eye doctor or pharmacist weigh in.`,
@@ -617,7 +617,7 @@ export const DAILY_20261114_B: Guide[] = [
     faq: [
       {
         q: 'What do you get a cyclist for Christmas who has everything?',
-        a: `Think about comfort on cold or windy rides: wraparound clear-lens glasses, a merino buff, an adjustable trainer fan, or a small bottle of lubricating eye drops after checking the label’s allergy caution.`,
+        a: `Think about comfort on cold or windy rides: wraparound clear-lens glasses, a merino buff, an adjustable trainer fan, or a small bottle of lubricating eye drops for after the ride.`,
       },
       {
         q: 'Are eye drops a good gift for a cyclist?',
@@ -668,7 +668,7 @@ export const DAILY_20261114_B: Guide[] = [
         p: `Fireworks leave a haze of smoke that hangs low on a still night, and sparklers put it right at face level. Smoke irritates eyes, and rubbing them afterward tends to make it worse. Watching from upwind, or from farther away, cuts how much reaches you. Hold sparklers at arm’s length and away from other people’s faces.`,
       },
       {
-        p: `Quell’s label lists its Uses as: {uses}. That’s about easing eyes that already feel irritated. It doesn’t shield your eyes from smoke, so distance from the smoke matters more than anything you put in your eyes. If a spark, ember or debris gets in an eye, skip the drop and get medical help.`,
+        p: `Quell’s label lists its Uses as: {uses}. That’s about easing eyes that already feel irritated. It doesn’t shield your eyes from smoke, so distance from the smoke matters more than anything you put in your eyes. If a spark, ember or debris gets in an eye, get medical help right away.`,
       },
       { h: 'Heated, crowded rooms' },
       {

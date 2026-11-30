@@ -880,7 +880,7 @@ export const DAILY_20261124_B: Guide[] = [
         p: `Eye drops can feel like an odd present, but many people who travel for work appreciate a bottle they didn’t have to remember to buy. Put it in a stocking or tuck it into a toiletry bag gift. Quell is a lubricating drop designed to reinforce the tear film’s oil layer to help reduce moisture loss, and its label lists the Uses as {uses}. The directions are {directions}.`,
       },
       {
-        p: `Before you give it, two notes from the label. The warnings read: {warnings}. So if your flight attendant has an egg or bird allergy, skip it or let them ask their doctor first. And Quell’s label doesn’t cover contact lenses, so a lens wearer should check with their eye doctor. The storage line is {storage}, which matters for someone whose bag may sit in a cold crew room or a hot car.`,
+        p: `Before you give it, two notes from the label. The warnings read: {warnings}. If that line applies to your flight attendant, their doctor can talk it through. The label doesn’t give directions for contact lenses, so a lens wearer can ask their eye doctor. The storage line is {storage}, which matters for someone whose bag may sit in a cold crew room or a hot car.`,
       },
       { h: 'Shipping a gift to someone who is always away' },
       {
@@ -898,7 +898,7 @@ export const DAILY_20261124_B: Guide[] = [
       },
       {
         q: 'Can I give eye drops to a flight attendant as a gift?',
-        a: `Yes, as long as they don’t have a reason to avoid them. Quell’s label carries a caution for people with egg or bird allergies and doesn’t cover contact lenses, so mention both or tuck the bottle in with a note.`,
+        a: `Yes, and a short note makes it easy. Quell’s label carries a caution about egg or bird allergies and doesn’t give directions for contact lenses, so the note can point to both.`,
       },
       {
         q: 'Is a bottle of Quell small enough for a carry-on?',
@@ -1044,7 +1044,7 @@ export const DAILY_20261124_B: Guide[] = [
       },
       { h: 'Where a lubricating drop fits' },
       {
-        p: `None of the steps above replaces a drop for everyone, and a drop doesn’t replace them either; they work on different parts of the problem. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. Directions: {directions}. The label also says: {tip}. And a caution worth reading before you buy: {warnings}. The full panel is on our [Drug Facts page](/drug-facts).`,
+        p: `None of the steps above replaces a drop for everyone, and a drop doesn’t replace them either; they work on different parts of the problem. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. Directions: {directions}. The label also says: {tip}. Its Warnings line: {warnings}. The full panel is on our [Drug Facts page](/drug-facts).`,
       },
       { h: 'When it isn’t the air' },
       {
@@ -1194,7 +1194,7 @@ export const DAILY_20261124_B: Guide[] = [
       },
       {
         list: [
-          `Warnings: {warnings}. Anyone with an egg or bird allergy should ask a doctor or pharmacist first.`,
+          `Warnings: {warnings}. A doctor or pharmacist can help anyone that line applies to.`,
           `Directions: {directions}.`,
           `Storage: {storage}. A church van or team bus can move past that range in summer or winter.`,
           `The label doesn’t give directions for children or for contact lenses; those questions go to a doctor or pharmacist.`,
@@ -1205,7 +1205,7 @@ export const DAILY_20261124_B: Guide[] = [
       },
       { h: 'Counting how many bottles to order' },
       {
-        p: `Start with a list of names rather than a guess. Ask people ahead of time whether they want a bottle, since some will already have a drop they like and some will have a reason to skip it. If the bottles are for a shared first aid kit rather than individuals, one or two sealed spares are usually enough; an opened bottle belongs to the person who opened it. For a gift bag at a seniors’ lunch or a volunteer thank-you, a short note that says what the product is and points to the label reads better than any promise about how it will feel. Our page on [eye drops for a home first aid kit](/guides/eye-drops-for-a-home-first-aid-kit) covers keeping spares in a kit.`,
+        p: `Start with a list of names rather than a guess. Ask people ahead of time whether they want a bottle, since some will already have a drop they like. If the bottles are for a shared first aid kit rather than individuals, one or two sealed spares are usually enough; an opened bottle belongs to the person who opened it. For a gift bag at a seniors’ lunch or a volunteer thank-you, a short note that says what the product is and points to the label reads better than any promise about how it will feel. Our page on [eye drops for a home first aid kit](/guides/eye-drops-for-a-home-first-aid-kit) covers keeping spares in a kit.`,
       },
       { h: 'If something goes wrong' },
       {
@@ -1236,7 +1236,7 @@ export const DAILY_20261124_B: Guide[] = [
     addedOn: '2026-11-24',
     body: [
       {
-        p: `If several adults at home use eye drops, one person can order for the household in a single checkout: choose the number of bottles, ship to your address and pay once. An order holds up to 10 bottles, and {freeBottles} or more ship free. Give each person their own bottle, since eye drops shouldn’t be shared, and check the label’s egg or bird allergy caution for everyone before you buy.`,
+        p: `If several adults at home use eye drops, one person can order for the household in a single checkout: choose the number of bottles, ship to your address and pay once. An order holds up to 10 bottles, and {freeBottles} or more ship free. Give each person their own bottle, since eye drops shouldn’t be shared, and keep the Drug Facts panel handy so everyone can read the directions.`,
       },
       { h: 'One order for the whole house' },
       {
@@ -1261,7 +1261,7 @@ export const DAILY_20261124_B: Guide[] = [
       },
       {
         list: [
-          `Warnings: {warnings}. Anyone at home with an egg or bird allergy should ask a doctor or pharmacist before using it.`,
+          `Warnings: {warnings}. If that line applies to anyone at home, their doctor or pharmacist can help.`,
           `Directions: {directions}.`,
           `The label doesn’t give directions for children, for contact lenses or for use with other eye drops. Those questions go to a doctor or pharmacist.`,
           `If someone already uses a drop their eye doctor suggested, let them stay with it unless the doctor says otherwise.`,

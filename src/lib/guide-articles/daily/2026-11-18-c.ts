@@ -1700,7 +1700,7 @@ export const DAILY_20261118_C: Guide[] = [
         p: `If your adult child has mentioned dry eyes from screens, a dry apartment or a long drive, Quell can be one part of a gift. It’s a preservative-free lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label states the Uses as: {uses}. Directions: {directions}.`,
       },
       {
-        p: `Before you buy, check one label line with them: {warnings}. Anyone with an egg or bird allergy should talk to their doctor first. Eye drops aren’t a substitute for an eye exam, either; if their eyes hurt or their vision has changed, encourage them to see an eye doctor. If they have an HSA and you’re wondering about paying with yours, [can I use my HSA for my adult child’s eye drops?](/guides/can-i-use-my-hsa-for-my-adult-childs-eye-drops) covers that question.`,
+        p: `One label line to share with them: {warnings}. If it applies, their doctor can help. Eye drops aren’t a substitute for an eye exam, either; if their eyes hurt or their vision has changed, encourage them to see an eye doctor. If they have an HSA and you’re wondering about paying with yours, [can I use my HSA for my adult child’s eye drops?](/guides/can-i-use-my-hsa-for-my-adult-childs-eye-drops) covers that question.`,
       },
       { h: 'Shipping a gift to where they live' },
       {

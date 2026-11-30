@@ -874,7 +874,7 @@ export const DAILY_20261115_A: Guide[] = [
     addedOn: '2026-11-15',
     body: [
       {
-        p: `The most useful Christmas gifts for a skier with dry eyes cut the wind and glare on the mountain and the dry heat back at the lodge: well-fitting goggles or a spare lens, a neck gaiter, a goggle cleaning cloth, a small humidifier for the condo, and, if they already use eye drops, a bottle of Quell for an inside pocket. Check the egg and bird allergy caution first.`,
+        p: `The most useful Christmas gifts for a skier with dry eyes cut the wind and glare on the mountain and the dry heat back at the lodge: well-fitting goggles or a spare lens, a neck gaiter, a goggle cleaning cloth, a small humidifier for the condo, and, if they already use eye drops, a bottle of Quell for an inside pocket.`,
       },
       { h: 'Why skiers’ eyes dry out' },
       {
@@ -906,7 +906,7 @@ export const DAILY_20261115_A: Guide[] = [
         p: `For a skier who already reaches for eye drops after a day on the hill, a bottle of Quell can be a thoughtful addition. It’s a preservative-free lubricating drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. The label lists its Uses as {uses}, with directions to {directions}. It holds {size}, small enough for a chest pocket.`,
       },
       {
-        p: `Before you buy, check one thing. The label says: {warnings}. Quell contains emu oil, so if you don’t know whether they have an egg or bird allergy, ask first. Also skip it as a surprise for someone who uses prescription eye drops or contact lenses, since the label doesn’t cover those situations and they should ask their eye doctor. Our page on [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution.`,
+        p: `The label says: {warnings}. Quell contains emu oil, which is why that line is there, so it’s worth knowing whether it applies to them. For someone who uses prescription eye drops or contact lenses, the label doesn’t give directions, and their eye doctor can answer those questions. Our page on [egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) explains the caution.`,
       },
       { h: 'Cold and the storage label' },
       {
@@ -935,7 +935,7 @@ export const DAILY_20261115_A: Guide[] = [
       },
       {
         q: 'Are eye drops a good gift for a skier?',
-        a: `They can be for someone who already uses eye drops after cold, windy days. Check the egg and bird allergy caution on Quell’s label first, and skip it for anyone using prescription drops or contact lenses.`,
+        a: `They can be for someone who already uses eye drops after cold, windy days. Quell’s label includes an egg and bird allergy caution, and anyone using prescription drops or contact lenses can ask their eye doctor, since the label doesn’t cover those.`,
       },
       {
         q: 'Can eye drops get too cold on the ski slopes?',
@@ -1081,7 +1081,7 @@ export const DAILY_20261115_A: Guide[] = [
         p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label states its Uses as {uses}, and its directions as {directions}. It holds {size}, so it fits in a uniform pocket or a small pouch.`,
       },
       {
-        p: `Where you keep it matters. The label says {storage}. An outer pocket on a winter patrol or a vehicle parked in summer sun can go beyond that range, so an inside pocket or your locker is better. Gloves and keys pass through many hands, so wash or sanitize your hands before using drops, and follow the label: {tip}. Read the egg and bird allergy caution on our [Drug Facts page](/drug-facts) before trying it.`,
+        p: `Where you keep it matters. The label says {storage}. An outer pocket on a winter patrol or a vehicle parked in summer sun can go beyond that range, so an inside pocket or your locker is better. Gloves and keys pass through many hands, so wash or sanitize your hands before using drops, and follow the label: {tip}. The full panel, egg and bird allergy caution included, is on our [Drug Facts page](/drug-facts).`,
       },
       {
         p: `If you wear contact lenses or use prescription eye drops, ask your eye doctor before adding Quell, because its label doesn’t cover those situations.`,
@@ -1437,7 +1437,7 @@ export const DAILY_20261115_A: Guide[] = [
         p: `Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. According to its label, its Uses are {uses}. The directions: {directions}. Before using it, wash your hands, since keyboards and books pass a lot through your fingers, and follow the label: {tip}.`,
       },
       {
-        p: `Keep the bottle in a desk drawer, away from a sunny windowsill or space heater, since the label says {storage}. The label also mentions an egg and bird allergy caution, which you can read on our [Drug Facts page](/drug-facts). If you wear contact lenses or use other eye drops, ask your eye doctor first, because Quell’s label doesn’t cover those situations.`,
+        p: `Keep the bottle in a desk drawer, away from a sunny windowsill or space heater, since the label says {storage}. The label also mentions an egg and bird allergy caution, which you can read on our [Drug Facts page](/drug-facts). Quell’s label doesn’t give directions for contact lenses or other eye drops, so your eye doctor can help with those.`,
       },
       {
         p: `Quell ships from Brentwood, Tennessee, with guest checkout and email tracking. Shipping is {shipping}, and {freeBottles} or more bottles ship free. Unopened bottles can be refunded within {returnDays} days of delivery without being returned. [Order from the home page](/#buy).`,

@@ -1662,3 +1662,44 @@ build time and deployment count.
     quelldrop.com 200.
   - *(This entry was written after the push and is committed with the next
     run.)*
+
+---
+
+## 2026-11-30 — first run at 20 a day
+
+- **Started 15:46 local** (the 11 a.m. run fired late, when the app opened); no lock was present. The scheduled-task list now has one Quell job, "Quell — 20 SEO pages a day", so the 100 + 20 double-run risk from 11-29 is gone.
+- **Published: 20 guides + 0 city pages = 20**, two writers (A, B).
+  - By category: local 4, ordering 3, shipping 2, returns 1, seasonal 3, choosing 2, using 3, formula 1, label 1.
+  - Totals after this run: 1,836 guides.
+- **City pages:** ramp finished 11-15; nothing to add.
+- **Local guides (4), from the 11-29 matched list:** Spanish Fork UT (Spanish Fork Power House, USC00428119), Troy NY (Troy Lock and Dam, USC00308600; snowfall missing), Plainfield NJ (Plainfield, USC00287079), Bartlesville OK (Bartlesville Municipal AP, USW00003959). Raw JSON in `.daily-job/acis1130/`.
+  - **Still matched with normals, not yet used:** Orem (precip missing), Tooele, Pleasant Grove, Brigham City UT; Middletown, North Tonawanda, Jamestown, Auburn, Lockport NY; Millville NJ; Ardmore, Ponca City, Duncan, Durant, Claremore, El Reno OK.
+  - Search Console city list: only Briargate/Cordera (inside the Colorado Springs guide), Buckhead and Ocean View remain, as before.
+- **New slugs:** A: dry-eye-relief-spanish-fork-ut, dry-eye-relief-troy-ny, is-it-safe-to-buy-opened-or-secondhand-eye-drops, can-i-buy-eye-drops-anonymously, can-i-ship-eye-drops-to-a-school, dry-eyes-at-a-december-graduation, dry-eyes-at-a-holiday-lights-walk, why-do-my-dry-eyes-keep-coming-back, dry-eyes-for-cleanroom-workers, are-lubricant-eye-drops-water-based. B: dry-eye-relief-plainfield-nj, dry-eye-relief-bartlesville-ok, dry-eyes-on-moving-day-in-winter, do-dry-eyes-get-worse-when-the-weather-changes, eye-drop-refund-policies-what-to-check, ordering-eye-drops-online-with-low-vision, forgot-the-apartment-number-on-an-eye-drop-order, dry-eyes-after-a-double-shift, dry-eyes-for-notary-signing-agents, how-to-read-an-eye-drop-prescription-label.
+  - The two topics left open on 11-29 (December graduation, winter moving day) are now done.
+- **STRENGTHENED (5):** don't strengthen these before 2026-12-14.
+  - `dry-eye-relief-in-chaska` (11-12-a): opening for "dry eye relief chaska"; sections on finding a dry eye doctor in Chaska, what to bring, what to ask; 2 FAQs (6 now).
+  - `dry-eyes-in-reno` (11-11-c): sections on finding an eye doctor in Reno and "Why is my skin so dry in Reno, too?" (dry air only, skin questions to a pharmacist or dermatologist); 2 FAQs (6 now).
+  - `why-are-my-eyes-dry-and-burning` (11-13-d): opening for the exact phrase; sections on burning and watering together, burning after crying, what to tell a doctor; 2 FAQs (6 now).
+  - `mineral-oil-eye-drops-side-effects` (11-16-c): opening rewritten from the label; sections "Are mineral oil eye drops safe?" (no safety claim), preservatives, what to tell a pharmacist; 2 FAQs (6 now).
+  - `dry-eyes-when-driving-in-winter` (11-11-c): opening answers the driving question first; sections on headlight glare, clean glass, a winter eye kit, relief beyond the car; 2 FAQs (6 now).
+  - Export-2 candidates left: what-to-do-for-dry-eyes-besides-eye-drops (19, 67; near the "home remedy" skip, so strengthen only as relief + doctor). After that, wait for Export 3 (about 12-09).
+- **10 strongest search phrases used:** dry eye relief chaska, why is my skin so dry in reno, mineral oil eye drops side effects, is mineral oil safe in eye drops, how to relieve dry eyes in winter, eyes dry and burning, why does my dry eye keep coming back, dry eyes weather change, how to read eye drop prescription, can i buy eye drops.
+- **Skipped as already answered (don't assign again):** "dry eyes that come and go" (covered by why-do-my-eyes-feel-dry-some-days-and-not-others, 11-23); "should I buy eye drops if I'm not sure what's wrong" (near-duplicate of can-i-use-eye-drops-without-seeing-a-doctor, 11-29); "how to ship eye drops" (can-you-mail-eye-drops). Polysorbate/emollient/lubricant formula seeds are exhausted; "order eye drops online usa" has no searches.
+- **Fixed in review (10 read end to end):** burning guide used "next day" twice (delivery-word scan; now "a day later"); anonymous-buying guide said "if you create an account" though registration is closed (removed) and that the phone is "for delivery updates" (now: the shipment needs a contact number, per the checkout route); refund-policy guide said "Quell isn't sold in stores" (softened to "ordered on this site rather than picked up at a counter", matching where-to-buy-quell). Also read: Troy NY, cleanroom workers, secondhand bottles, low vision, apartment number (checked "Apt, suite (optional)" in CartView and terms §7 wording), December graduation, notary signing agents, mineral-oil strengthen (Emollient purpose checked in product-content).
+- **For a human look:** the prescription-label guide quotes abbreviations (gtt, OD/OS/OU, BID/TID/QID, QD/QOD, qhs, PRN) from a North Carolina DHHS adult-care-home handout, an official state source but not on the job's usual list; Bartlesville names the Price Tower (NPS record) and Plainfield the Netherwood NJ Transit station, both checked by the writer on official sites.
+- **Checks:** full `npx vitest run --testTimeout=60000` 651/651; `npm run build` 111 s (106 s first pass); `tsc --noEmit` clean.
+- **Deploy:**
+  - Commit 8eac903 built on Vercel in about 2 minutes (Ready).
+  - `guides-verify-live`: 20/20 OK.
+  - Pruning: removed quell-1etrcbj92 with `--safe --confirm-name`, leaving 3 (live quell-dwtjocast + quell-o3vhhg46l + quell-5lmhsx56x). quelldrop.com 200.
+  - *(This entry was written after the push and is committed with the next run.)*
+
+## 2026-11-30 (evening) — positive-framing pass over every guide
+
+- **Phillip:** "make sure we don't say anything bad about Quell or act as though certain people shouldn't use it. only positive SEO." Asked how to handle the egg or bird caution, he chose: keep it where it's quoted as a neutral label line ({warnings}), but never build a title, heading, FAQ, description or opening around who shouldn't use Quell.
+- A scan flagged 737 passages in 459 guides; three editors (split by file) rewrote about 250 guides; 3 more lines fixed by hand. Rubric: `.daily-job/positive/rubric.md`.
+- **Titles changed (slugs kept):** egg-or-bird-allergy-and-quell → "Egg or bird allergy and Quell’s emu oil"; can-i-return-eye-drops-if-im-allergic → "Ingredient questions after ordering eye drops?"; honey-allergy-and-manuka-honey-eye-drops → "Manuka honey eye drops: questions about honey"; side-effects-of-lubricating-eye-drops → "What a lubricating drop’s label says to check"; mineral-oil-eye-drops-side-effects → "Mineral oil eye drops: reading the Drug Facts"; parent-cant-use-the-eye-drops-i-sent → "Sent eye drops to a parent? How refunds work"; opened Quell guide → "...changed your mind?".
+- Removed: "Who should not use Quell eye drops?" FAQs, "skip it / choose a different gift" lines, "read this before ordering, not after", "if it isn't right for you" refund wording (now "if you change your mind"). Kept: label tokens, neutral "the label gives no directions for contact lenses/children/other drops; ask an eye doctor or pharmacist", and see-a-doctor advice for pain, vision changes or something in the eye.
+- **Rule added to the daily task's SKILL.md** (skip list + writing rules) and to memory, so future runs follow it.
+- Checks: full vitest 651/651, build 79 s, tsc clean.

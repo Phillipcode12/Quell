@@ -279,7 +279,7 @@ export const DAILY_20261119_D: Guide[] = [
         p: `Quell is a preservative-free lubricating eye drop, designed to reinforce the tear film’s oil layer to help reduce moisture loss. According to its Drug Facts panel, the Uses are: {uses}. As for dosing: {directions}. And for handling: {tip}.`,
       },
       {
-        p: `Before ordering, read the caution: {warnings}. The storage line is {storage}, which a car parked at a rose farm in August can exceed, so keep the bottle in the shade or bring it along. All of it appears on our [Drug Facts page](/drug-facts).`,
+        p: `The caution on the panel: {warnings}. The storage line is {storage}, which a car parked at a rose farm in August can exceed, so keep the bottle in the shade or bring it along. All of it appears on our [Drug Facts page](/drug-facts).`,
       },
       { h: 'Ordering Quell in Tyler' },
       {
@@ -1258,7 +1258,7 @@ export const DAILY_20261119_D: Guide[] = [
         p: `It depends on what they’ve said. Eye drops are a personal-care product, and handing one to someone who never mentioned their eyes can read like a comment on how they look. If your boss has said their eyes feel dry in the office, or that they keep forgetting to buy drops, a bottle tucked in with a book or coffee shows you were listening. As a stand-alone present from one employee, it can feel odd; as one part of a team gift, it’s practical.`,
       },
       {
-        p: `There’s one thing to check first. Quell’s label carries this caution: {warnings}. If you don’t know whether your boss has an egg or bird allergy, skip the drops or ask someone who would know. Our [egg or bird allergy guide](/guides/egg-or-bird-allergy-and-quell) explains the wording.`,
+        p: `There’s one thing to check first. Quell’s label carries this caution: {warnings}. If you’re not sure whether that applies to your boss, a coworker who knows them well may be able to tell you. Our [egg or bird allergy guide](/guides/egg-or-bird-allergy-and-quell) explains the wording.`,
       },
       { h: 'What to know if you include Quell' },
       {
@@ -1362,7 +1362,7 @@ export const DAILY_20261119_D: Guide[] = [
       },
       { h: 'Check the label before you give it' },
       {
-        p: `Quell is a preservative-free lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists the Uses: {uses}. Before giving it to anyone, read the caution: {warnings}. If you don’t know whether your neighbor has an egg or bird allergy, ask casually or choose a different gift.`,
+        p: `Quell is a preservative-free lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists the Uses: {uses}. The label’s caution reads: {warnings}. If you’re not sure whether it applies to your neighbor, it’s easy to ask in passing.`,
       },
       {
         list: [
@@ -1398,7 +1398,7 @@ export const DAILY_20261119_D: Guide[] = [
       },
       {
         q: 'Is it okay to give a neighbor eye drops as a Christmas gift?',
-        a: 'If they’ve mentioned dry or tired eyes, a bottle tucked in with cookies or cocoa can be thoughtful. Check the label’s egg or bird allergy caution first, and skip it if they’ve never brought it up.',
+        a: 'If they’ve mentioned dry or tired eyes, a bottle tucked in with cookies or cocoa can be thoughtful. The label’s egg and bird allergy caution is worth a glance, and the gift lands well with someone who has brought up their eyes before.',
       },
       {
         q: 'What can I give an elderly neighbor for Christmas?',
@@ -1443,7 +1443,7 @@ export const DAILY_20261119_D: Guide[] = [
       },
       { h: 'Read the label first' },
       {
-        p: `Quell is a preservative-free lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists the Uses: {uses}. Before buying it for anyone, read the caution: {warnings}. If you’re unsure whether she has an egg or bird allergy, ask your spouse. Our [egg or bird allergy guide](/guides/egg-or-bird-allergy-and-quell) explains the wording.`,
+        p: `Quell is a preservative-free lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its label lists the Uses: {uses}. Its caution reads: {warnings}. If you’re unsure whether that line applies to her, your spouse will likely know. Our [egg or bird allergy guide](/guides/egg-or-bird-allergy-and-quell) explains the wording.`,
       },
       {
         list: [

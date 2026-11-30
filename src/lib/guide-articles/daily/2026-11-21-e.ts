@@ -484,7 +484,7 @@ export const DAILY_20261121_E: Guide[] = [
         p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. From the Drug Facts panel, the Uses: {uses}. Directions: {directions}. And a hygiene note: {tip}.`,
       },
       {
-        p: `Read this caution first: {warnings}. The stop-use line: {stopUse} The full panel, including inactive ingredients, is on our [Drug Facts page](/drug-facts).`,
+        p: `The panel’s caution line reads: {warnings}. The stop-use line: {stopUse} The full panel, including inactive ingredients, is on our [Drug Facts page](/drug-facts).`,
       },
       { h: 'Ordering Quell to Vancouver' },
       {
@@ -683,7 +683,7 @@ export const DAILY_20261121_E: Guide[] = [
       },
       { h: 'What Quell’s label covers' },
       {
-        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Drug Facts panel lists its Uses: {uses}. Its directions are: {directions}. A caution to check before ordering: {warnings}.`,
+        p: `Quell is designed to reinforce the tear film’s oil layer to help reduce moisture loss. The Drug Facts panel lists its Uses: {uses}. Its directions are: {directions}. The warnings line reads: {warnings}.`,
       },
       {
         p: `About the look of it: {appearance} The panel also says: {doNotUse}. And when to stop: {stopUse} The full panel is on our [Drug Facts page](/drug-facts).`,
@@ -1238,7 +1238,7 @@ export const DAILY_20261121_E: Guide[] = [
       },
       { h: 'Signs it isn’t helping, or something else is going on' },
       {
-        p: `A drop that doesn’t seem to help may not be the right fit, or the cause of the discomfort may be something a lubricating drop isn’t meant for. The stop-use line on Quell’s panel describes when to stop and get help: {stopUse} [Why the label mentions 72 hours](/guides/why-the-label-mentions-72-hours) explains that time frame.`,
+        p: `If your eyes don’t feel better, the cause of the discomfort may be something an eye doctor should look at. The stop-use line on Quell’s panel describes when to stop and get help: {stopUse} [Why the label mentions 72 hours](/guides/why-the-label-mentions-72-hours) explains that time frame.`,
       },
       {
         p: `Pain, a change in vision, sensitivity to light, discharge, or one eye suddenly much worse than the other are reasons to see an eye doctor promptly. An eye doctor can find the cause and decide what to do.`,
@@ -1249,7 +1249,7 @@ export const DAILY_20261121_E: Guide[] = [
       },
       { h: 'Brief blur is normal, discomfort isn’t' },
       {
-        p: `Many lubricating drops blur vision for a moment after they go in, and that usually clears with a few blinks. Quell is milky; the label notes: {milky}. Lasting stinging, burning or irritation after a dose is different. If that happens, stop and ask a doctor or pharmacist. [Side effects of lubricating eye drops](/guides/side-effects-of-lubricating-eye-drops) covers what’s expected and what isn’t.`,
+        p: `Many lubricating drops blur vision for a moment after they go in, and that usually clears with a few blinks. Quell is milky; the label notes: {milky}. Irritation that continues is a reason to check in with a doctor or pharmacist, as the label’s stop-use list says. [What a lubricating drop’s label says to check](/guides/side-effects-of-lubricating-eye-drops) covers what to expect.`,
       },
       { h: 'What Quell’s label says' },
       {
@@ -1361,7 +1361,7 @@ export const DAILY_20261121_E: Guide[] = [
     addedOn: '2026-11-21',
     body: [
       {
-        p: `In Quell, emu oil is an inactive ingredient chosen to support the tear film’s oil layer. The carton’s emu oil panel says that in artificial tears it provides soothing support of that layer to reduce moisture loss. It isn’t one of the three active ingredients, and because it comes from a bird, the label opens its warnings with an egg and bird allergy caution.`,
+        p: `In Quell, emu oil is an inactive ingredient chosen to support the tear film’s oil layer. The carton’s emu oil panel says that in artificial tears it provides soothing support of that layer to reduce moisture loss. It isn’t one of the three active ingredients. Because emu oil comes from a bird, the label’s warnings also mention egg and bird allergies.`,
       },
       { h: 'What the carton says, word for word' },
       {
@@ -1388,7 +1388,7 @@ export const DAILY_20261121_E: Guide[] = [
       },
       { h: 'The egg and bird allergy caution' },
       {
-        p: `Emu oil comes from the emu, a large flightless bird, and that’s the reason for the first line of the label’s warnings: {warnings}. If you have an egg or bird allergy, or aren’t sure, ask your doctor before using Quell. [Egg or bird allergy? Read this before Quell](/guides/egg-or-bird-allergy-and-quell) covers that caution on its own.`,
+        p: `Emu oil comes from the emu, a large flightless bird, which is why the label’s warnings include this line: {warnings}. If that applies to you, your doctor or pharmacist can help. [Egg or bird allergy and Quell](/guides/egg-or-bird-allergy-and-quell) covers that line on its own.`,
       },
       { h: 'Is emu oil from a jar the same thing?' },
       {
@@ -1418,8 +1418,8 @@ export const DAILY_20261121_E: Guide[] = [
         a: 'No. Quell’s active ingredients are glycerol, polysorbate 80 and light mineral oil. Emu oil is listed with the inactive ingredients on the Drug Facts panel.',
       },
       {
-        q: 'Can I use emu oil eye drops if I am allergic to eggs?',
-        a: 'Quell’s label says caution should be used in those with egg or bird allergies, and the formula contains emu oil. Ask your doctor before using it if that applies to you.',
+        q: 'What does Quell’s label say about eggs and emu oil?',
+        a: 'Because emu oil comes from a bird, Quell’s label says caution should be used in those with egg or bird allergies. If that applies to you, your doctor can talk it through with you.',
       },
       {
         q: 'Can I put regular emu oil in my eyes?',
@@ -1430,14 +1430,14 @@ export const DAILY_20261121_E: Guide[] = [
 
   {
     slug: 'honey-allergy-and-manuka-honey-eye-drops',
-    title: 'Allergic to honey? Manuka honey in eye drops',
+    title: 'Manuka honey eye drops: questions about honey',
     description:
       'Quell lists manuka honey among its inactive ingredients. What the label says about allergies, and who to ask if honey or bee products bother you.',
     category: 'formula',
     addedOn: '2026-11-21',
     body: [
       {
-        p: `If you’re allergic to honey or bee products, ask your doctor or pharmacist before using Quell. Manuka honey is one of its inactive ingredients. The label’s allergy caution names egg and bird allergies, because of the emu oil, but it doesn’t mention honey either way, so the label alone can’t tell you whether Quell is a fit for you.`,
+        p: `Manuka honey is one of Quell’s inactive ingredients, part of a formula designed to reinforce the tear film’s oil layer to help reduce moisture loss. If you have a honey or bee allergy, your doctor or pharmacist can go over the full ingredient list with you. The label’s caution names egg and bird allergies, because of the emu oil, and doesn’t give directions about honey, so a quick question to them settles it.`,
       },
       { h: 'Where manuka honey appears on the label' },
       {
@@ -1445,7 +1445,7 @@ export const DAILY_20261121_E: Guide[] = [
       },
       { h: 'What the label’s caution covers' },
       {
-        p: `The first line of the warnings reads: {warnings}. That caution is there because the formula includes emu oil, which comes from a bird. It’s specific: it names eggs and birds. It says nothing about honey, bees, pollen or any other allergy. Silence on the label isn’t a green light, and it isn’t a warning either. It just means the label doesn’t address it.`,
+        p: `The first line of the warnings reads: {warnings}. That caution is there because the formula includes emu oil, which comes from a bird. It’s specific: it names eggs and birds. It says nothing about honey, bees, pollen or any other allergy. When a label doesn’t mention something, a pharmacist is the quickest person to ask.`,
       },
       { h: 'Questions to bring to a doctor or pharmacist' },
       {
@@ -1464,17 +1464,17 @@ export const DAILY_20261121_E: Guide[] = [
       {
         p: `Manuka honey is one of the natural ingredients Quell lists alongside emu oil, Dead Sea salt and Terminalia Chubula. Together they’re part of a formula designed to reinforce the tear film’s oil layer to help reduce moisture loss, and they contribute to its look. The label puts it this way: {milky}. Our [manuka honey in eye drops](/guides/manuka-honey-in-eye-drops) guide covers the ingredient itself, and [the natural ingredients in Quell](/guides/natural-ingredients-in-quell) covers the group.`,
       },
-      { h: 'If you try it and react' },
+      { h: 'When the label says to check with a doctor' },
       {
-        p: `Stop using the drop if your eyes feel worse after it. The panel spells out when to stop and get help: {stopUse} Swelling of the lids or face, hives, or trouble breathing are emergencies; get medical help right away. Keep the bottle and carton so whoever helps you can see the full ingredient list.`,
+        p: `Every Drug Facts panel spells out when to stop and ask a doctor, and Quell’s reads: {stopUse} Swelling of the lids or face, hives, or trouble breathing after any product are emergencies; get medical help right away. Keeping the carton handy lets whoever helps you see the full ingredient list.`,
       },
-      { h: 'Testing a drop yourself isn’t a shortcut' },
+      { h: 'A quick call before the first drop' },
       {
-        p: `It can be tempting to put in one drop and see what happens. With a known allergy, that puts the test in the most sensitive place you could pick, and it leaves the person who knows your history out of the decision. A short call to a pharmacist before you open the bottle costs a few minutes. If they suggest skipping it, an unopened bottle can be refunded under the site’s policy: {returns}, within {returnDays} days of delivery.`,
+        p: `With a known allergy, it makes sense to check with someone who knows your history before the first drop, and a call to a pharmacist takes only a few minutes. They can read the panel with you and answer questions the label leaves open. If you change your mind after ordering, an unopened bottle can be refunded under the site’s policy: {returns}, within {returnDays} days of delivery.`,
       },
       { h: 'Buying for someone else' },
       {
-        p: `If you’re ordering Quell as a gift or for a parent, ask about allergies before you buy, not after it arrives. Mention both the egg and bird caution on the label and the manuka honey in the ingredient list, since the label only covers the first. A gift that comes with a quick heads-up about ingredients is easier to accept, and easier to set aside if it isn’t a fit.`,
+        p: `If you’re ordering Quell as a gift or for a parent, a short note about the ingredients makes it easy to enjoy. Mention the egg and bird line on the label and the manuka honey in the ingredient list, so they can ask their pharmacist about anything that applies to them. Gift orders are simple to arrange, with guest checkout, shipping from Brentwood, Tennessee, and refunds on unopened bottles within {returnDays} days if plans change.`,
       },
       { h: 'Honey, bees and vegan diets' },
       {
@@ -1497,7 +1497,7 @@ export const DAILY_20261121_E: Guide[] = [
     faq: [
       {
         q: 'Can you use manuka honey eye drops if you are allergic to honey?',
-        a: 'Ask your doctor or pharmacist first. Quell lists manuka honey as an inactive ingredient, and its label does not address honey allergies either way.',
+        a: 'That’s a question for your doctor or pharmacist, who know your allergy history. Quell lists manuka honey as an inactive ingredient, and its label doesn’t give directions about honey allergies.',
       },
       {
         q: 'Does Quell have a honey allergy warning?',

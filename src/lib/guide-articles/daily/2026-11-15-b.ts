@@ -742,7 +742,7 @@ export const DAILY_20261115_B: Guide[] = [
         p: `Quell is a preservative-free lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss. Its Uses read: {uses}. Directions: {directions}. Handling: {tip}.`,
       },
       {
-        p: `Read this caution first: {warnings}. The label doesn’t address contact lenses, children or using it with other eye drops; ask your eye doctor or pharmacist about those. See every line on the [Drug Facts page](/drug-facts).`,
+        p: `The label’s caution reads: {warnings}. The label doesn’t address contact lenses, children or using it with other eye drops; ask your eye doctor or pharmacist about those. See every line on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'Ordering Quell to Miami' },
       {
@@ -971,7 +971,7 @@ export const DAILY_20261115_B: Guide[] = [
       },
       {
         q: 'Are eye drops a good gift for a book lover?',
-        a: `They can be a thoughtful small extra for someone who reads for hours. Check the label’s egg and bird allergy caution first, and skip it if they use prescribed eye drops or contact lenses without asking their eye doctor.`,
+        a: `They can be a thoughtful small extra for someone who reads for hours. The label includes an egg and bird allergy caution, and if they use prescribed eye drops or contact lenses, their eye doctor can answer questions about using them together.`,
       },
     ],
   },
@@ -1046,7 +1046,7 @@ export const DAILY_20261115_B: Guide[] = [
       },
       {
         q: 'Are eye drops a good gift for a farmer?',
-        a: `They can be a useful small extra for someone whose eyes take dust, wind and heater air all year. Check the egg and bird allergy caution on the label first, and steer them to their eye doctor if they use contact lenses or other eye drops.`,
+        a: `They can be a useful small extra for someone whose eyes take dust, wind and heater air all year. The label carries an egg and bird allergy caution, and if they use contact lenses or other eye drops, their eye doctor is the one to ask about combining them.`,
       },
       {
         q: 'What are good stocking stuffers for farmers?',
@@ -1372,7 +1372,7 @@ export const DAILY_20261115_B: Guide[] = [
         ],
       },
       {
-        p: `Directions coming after Warnings is deliberate: you’re meant to know who shouldn’t use the product and what to watch for before you read how to use it. Our guide on [how to read a Drug Facts label](/guides/how-to-read-an-eye-drop-drug-facts-label) walks through the whole panel.`,
+        p: `Directions coming after Warnings is deliberate: you’re meant to know the cautions and what to watch for before you read how to use it. Our guide on [how to read a Drug Facts label](/guides/how-to-read-an-eye-drop-drug-facts-label) walks through the whole panel.`,
       },
       { h: 'Why directions look alike from brand to brand' },
       {
@@ -1550,7 +1550,7 @@ export const DAILY_20261115_B: Guide[] = [
     addedOn: '2026-11-15',
     body: [
       {
-        p: `Firefighters often deal with dry eyes because the job combines heat, wind on the apparatus, long shifts, short sleep and station buildings with heating or air conditioning running around the clock. Protective gear, rest between calls, airflow kept off your face and a lubricating drop used as its label directs can help with everyday dryness. Anything that injures or burns an eye on a call needs emergency care, not drops.`,
+        p: `Firefighters often deal with dry eyes because the job combines heat, wind on the apparatus, long shifts, short sleep and station buildings with heating or air conditioning running around the clock. Protective gear, rest between calls, airflow kept off your face and a lubricating drop used as its label directs can help with everyday dryness. Anything that injures or burns an eye on a call needs emergency care right away.`,
       },
       { h: 'Why firefighters’ eyes get dry' },
       {

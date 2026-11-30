@@ -759,7 +759,7 @@ export const DAILY_20261121_A: Guide[] = [
         p: `It can be, if you know her eyes bother her and she’d welcome it. Frame it as a comfort item tucked into the stocking, not as a comment on her age. Quell is a lubricating eye drop designed to reinforce the tear film’s oil layer to help reduce moisture loss, and its Uses statement reads: {uses}. The directions on the panel say: {directions}.`,
       },
       {
-        p: `Read the label with her in mind before you buy. Its caution line is: {warnings}. If she uses prescription eye drops or other drops, wears contact lenses, or has recently had eye surgery, the label doesn’t cover those situations; suggest she ask her eye doctor or pharmacist first. Our page on [eye drops for older adults](/guides/eye-drops-for-older-adults) covers what to check, and the full panel is on the [Drug Facts page](/drug-facts).`,
+        p: `The label is short and easy to read with her in mind. Its caution line is: {warnings}. If she uses prescription eye drops or other drops, wears contact lenses, or has recently had eye surgery, the label doesn’t cover those situations; suggest she ask her eye doctor or pharmacist first. Our page on [eye drops for older adults](/guides/eye-drops-for-older-adults) covers what to check, and the full panel is on the [Drug Facts page](/drug-facts).`,
       },
       { h: 'Sending it to her house, or to a care community' },
       {
@@ -1512,7 +1512,7 @@ export const DAILY_20261121_A: Guide[] = [
         p: `Every over-the-counter eye drop has a Drug Facts panel. For a sensitive reader, every section matters. The active ingredients list what the product is for. The inactive ingredients list everything else in the bottle. The warnings say who should be careful and when to stop. Our walk-through of [the active ingredients section](/guides/the-active-ingredients-section) and [the inactive ingredients section](/guides/the-inactive-ingredients-section) explains how to read them.`,
       },
       {
-        p: `As an example, Quell’s panel lists its active ingredients as {actives}, and its inactive ingredients as {inactives}. Its warning line reads: {warnings}. If you know you react to any listed ingredient, or you have an allergy the warning mentions, that’s a reason to skip a product or ask a pharmacist first.`,
+        p: `As an example, Quell’s panel lists its active ingredients as {actives}, and its inactive ingredients as {inactives}. Its warning line reads: {warnings}. If you know you react to a listed ingredient, or the warning line applies to you, a pharmacist can help you read the label.`,
       },
       { h: 'Preservatives and sensitive eyes' },
       {
