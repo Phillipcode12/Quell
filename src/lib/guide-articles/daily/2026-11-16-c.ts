@@ -2026,7 +2026,7 @@ export const DAILY_20261116_C: Guide[] = [
     addedOn: '2026-11-16',
     body: [
       {
-        p: `An OTC eye drop’s Drug Facts panel has no “side effects” section, so the Warnings are what to read. For Quell, which contains light mineral oil, the label cautions: {warnings}. Its Do not use line reads: {doNotUse}. It also lists when to stop and ask a doctor, such as eye pain or vision changes. Its milky brown look is normal.`,
+        p: `Mineral oil eye drops don’t come with a “side effects” list, because an over-the-counter Drug Facts panel carries Warnings instead. For Quell, whose actives include {mineralOil}, the label cautions: {warnings}. Its Do not use line reads: {doNotUse}. Eye pain, vision changes or continued irritation mean stop and ask a doctor. The milky brown look is normal and printed on the label.`,
       },
       { h: 'Mineral oil eye drops side effects: where the label puts them' },
       {
@@ -2073,6 +2073,26 @@ export const DAILY_20261116_C: Guide[] = [
       {
         p: `People often look up mineral oil drops because their eyes feel worst at night or on waking. The label’s directions are what to follow: {directions}. It doesn’t give separate directions for bedtime. Beyond drops, a bedroom humidifier, a fan pointed away from the bed, and a lower thermostat at night all slow evaporation. If your eyes are consistently worse at night, mention it to an eye doctor; it’s useful information for them.`,
       },
+      { h: 'Are mineral oil eye drops safe?' },
+      {
+        p: `That question has no yes-or-no answer on any label, and this site won’t give one either. What a Drug Facts panel offers instead is a set of conditions: who should be cautious, when not to use the bottle, and the signs that mean stop. For Quell those are the lines quoted above. Whether a mineral oil drop suits you personally depends on things only you and your clinician know, such as allergies, other eye drops you use and your eye history.`,
+      },
+      {
+        list: [
+          `Read the full ingredient list, not just the oil. Quell’s actives are {actives}, and its inactive ingredients are {inactives}.`,
+          `Note the allergy line. The egg and bird caution matters more for most buyers than the mineral oil does.`,
+          `Bring the carton, or a photo of the panel, to a pharmacist and ask whether anything on it conflicts with your other medicines or drops.`,
+          `Don’t substitute mineral oil from a bathroom or kitchen shelf. Our guide on [putting plain mineral oil in your eyes](/guides/can-you-put-mineral-oil-in-your-eyes) explains why an eye drop is a different product.`,
+        ],
+      },
+      { h: 'Mineral oil eye drops and preservatives' },
+      {
+        p: `People who search for mineral oil drops often want them preservative-free as well. The two features are separate: a drop can contain mineral oil with or without a preservative, so check the inactive ingredients on each product rather than assuming. Quell’s full product name is Preservative-Free Lubricating Eye Drops, and its inactive list is printed in the same Drug Facts panel as the warnings. The label’s handling line still applies to every bottle, preserved or not: {tip}. And its storage line reads: {storage}.`,
+      },
+      { h: 'What to tell a pharmacist or doctor about a reaction' },
+      {
+        p: `If you stop a drop because something felt wrong, a few details make the conversation quicker: which eye or eyes, what you noticed and how soon after the drop, whether it eased with blinking, and how many days you had been using it. Bring the bottle and carton so they can see the full ingredient list and anything else printed on the panel. Finding the cause belongs to them; the label’s job is only to tell you when to stop.`,
+      },
       { h: 'Questions the label leaves to a doctor' },
       {
         list: [
@@ -2106,6 +2126,14 @@ export const DAILY_20261116_C: Guide[] = [
       {
         q: 'Who should not use Quell eye drops?',
         a: `The label cautions people with egg or bird allergies and says not to use it if the product changes color. For contact lenses, children or other eye drops, the label gives no directions, so ask an eye doctor or pharmacist.`,
+      },
+      {
+        q: 'Are mineral oil eye drops safe?',
+        a: `No label answers that with a simple yes. Quell’s panel lists who should be cautious, when not to use it and when to stop and ask a doctor; a pharmacist can check the full ingredient list against your other medicines and drops.`,
+      },
+      {
+        q: 'Are mineral oil eye drops preservative-free?',
+        a: `Some are and some aren’t, so read each product’s inactive ingredients. Quell’s full name is Preservative-Free Lubricating Eye Drops, and its inactive list is on the same Drug Facts panel as its warnings.`,
       },
     ],
   },

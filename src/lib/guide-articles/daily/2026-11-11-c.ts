@@ -27,7 +27,7 @@ export const DAILY_20261111_C: Guide[] = [
     addedOn: '2026-11-11',
     body: [
       {
-        p: `Reno’s air is dry most of the year because the city sits in the rain shadow of the Sierra Nevada. NOAA’s 1991–2020 normals give Reno-Tahoe International Airport 7.35 inches of precipitation a year, and summer afternoons there average 18 percent relative humidity. Dry, moving air pulls moisture off the eye faster, so many people notice it. Quell is used the same way there as anywhere: {directions}.`,
+        p: `Dry eye relief in Reno starts with the air. The city sits in the Sierra Nevada’s rain shadow, NOAA’s normals give the airport 7.35 inches of precipitation a year, and summer afternoons average 18 percent humidity. Keep vents and wind off your face, wear wraparound sunglasses, take screen breaks, and use a lubricating drop as its label directs: {directions}. If dryness keeps returning, an optometrist or ophthalmologist in Washoe County can find the cause.`,
       },
       { h: 'Why Reno is so dry: the Sierra rain shadow' },
       {
@@ -78,6 +78,31 @@ export const DAILY_20261111_C: Guide[] = [
       {
         p: `Dry weather explains a lot of mild discomfort, but not all of it. {stopUse} An optometrist or ophthalmologist in Washoe County can examine what a drop can’t. If you’d like a list of questions to bring, the [dry eye self-check](/self-check) takes a few minutes and is not a diagnosis.`,
       },
+      { h: 'Finding an eye doctor for dry eyes in Reno' },
+      {
+        p: `People searching for help with dry eyes in Reno usually want one thing: someone who can say why their eyes feel this way. That’s an eye doctor’s job, and it covers deciding what to do next, whether that’s home changes, a drop, or something only they can offer. Both optometrists and ophthalmologists examine dry eyes; our guide to [choosing between an optometrist and an ophthalmologist](/guides/optometrist-or-ophthalmologist) sets out the difference.`,
+      },
+      {
+        p: `We don’t name, rate or recommend any eye care office in Reno or Sparks. To find one that fits:`,
+      },
+      {
+        list: [
+          `Start with your insurance’s directory, and ask the plan whether a visit about dryness would count as vision or medical care.`,
+          `Tell the scheduler you want your eyes checked for ongoing dryness, not only a glasses prescription.`,
+          `Mention when it’s worst. In Reno that might be July afternoons, windy days or the furnace months.`,
+          `Call for a prompt visit, not a routine one, if there’s pain, a change in vision, or anything got into the eye.`,
+        ],
+      },
+      {
+        p: `Bring every drop you use, a list of your medicines, and your contact lens details if you wear them. Ask what’s causing the dryness, whether anything at home or at work in this climate is adding to it, and how a lubricating drop fits with what the doctor suggests. Quell’s label doesn’t cover contact lenses or use with other eye drops, so raise those at the visit.`,
+      },
+      { h: 'Why is my skin so dry in Reno, too?' },
+      {
+        p: `It’s the same air. The rain shadow that leaves Reno with about 7 inches of precipitation a year also leaves its air low in moisture, and NOAA’s tables put the whole-year afternoon average at 31 percent relative humidity at the airport. Dry air draws water from any exposed surface, which is why lips, hands and skin often feel it at the same time as eyes. Winter adds furnace heat indoors and summer adds air conditioning, so there’s little break from it.`,
+      },
+      {
+        p: `For skin, ask a pharmacist or a dermatologist; this guide stays with eyes. Quell is an eye drop only, and its label says so in the warning: {warnings}. Never use it on skin or lips, and never put a skin product near your eyes. A humidifier in the bedroom and vents turned away from your face do help eyes, and you may find they make the house feel more comfortable in general.`,
+      },
       { h: 'Ordering Quell to a Reno address' },
       {
         p: `Quell ships from Brentwood, Tennessee to Reno, Sparks and the rest of Nevada. Shipping is {shipping} per order, and it’s free on {freeBottles} or more bottles. The [Reno page](/eye-drops/reno-nv) and the [Nevada page](/eye-drops/state/nevada) cover local ordering, and checkout works as a guest. In July and August, bring the package in soon after it lands on the step rather than leaving it in the afternoon sun.`,
@@ -99,6 +124,14 @@ export const DAILY_20261111_C: Guide[] = [
       {
         q: 'Should I use more eye drops because Reno is so dry?',
         a: `The label’s dose doesn’t change with the climate: {directions}. If that doesn’t feel like enough, ask an eye doctor or pharmacist before changing anything.`,
+      },
+      {
+        q: 'Why is my skin so dry in Reno?',
+        a: `Reno’s air is low in moisture year-round, thanks to the Sierra Nevada rain shadow, and dry air draws water from exposed surfaces. For skin, ask a pharmacist or dermatologist; Quell is for the eyes only.`,
+      },
+      {
+        q: 'How do I find an eye doctor for dry eyes in Reno?',
+        a: `Check your insurance directory for optometrists and ophthalmologists in Reno or Sparks, and tell the office you want an exam for ongoing dryness. The doctor finds the cause and decides what to do.`,
       },
     ],
   },
@@ -720,7 +753,7 @@ export const DAILY_20261111_C: Guide[] = [
     addedOn: '2026-11-11',
     body: [
       {
-        p: `Winter driving dries the eyes because the heater and defroster push warm, dry air through the car, often straight at your face, while snow glare makes you squint and long stretches of highway cut down on blinking. Aim the vents at your feet and the windshield, take breaks, and pull over before using eye drops. Never put them in while the car is moving.`,
+        p: `Dry eyes when driving in winter come from the heater and defroster pushing warm, dry air through the car, often straight at your face, while snow glare makes you squint and long highway stretches cut down on blinking. To relieve them, aim the vents at your feet and the windshield, wear sunglasses against glare, take breaks, and pull over somewhere safe before using eye drops. Never put them in while the car is moving.`,
       },
       { h: 'Why your eyes feel dry driving in winter' },
       {
@@ -743,6 +776,28 @@ export const DAILY_20261111_C: Guide[] = [
       { h: 'Glare off snow' },
       {
         p: `Fresh snow reflects sunlight back up at you, and the low winter sun can sit right in your line of sight in the morning and late afternoon. People squint against it, and a squint is not a full blink. Keep a pair of sunglasses in the car for winter as well as summer. Polarized lenses cut reflected glare off snow and wet roads, and wraparound frames keep the vent’s airflow off your eyes, too.`,
+      },
+      { h: 'Dark commutes and headlight glare' },
+      {
+        p: `In December and January, many people drive both ways to work in the dark. Oncoming headlights, streetlights on wet pavement and the glow of the dashboard all compete for your focus, and dry eyes tend to make that glare feel harsher. Dim the dashboard and any center screen to the lowest level you can read comfortably. Look toward the right edge of your lane, not straight into oncoming lights, and keep blinking fully on dark, empty stretches. Our guide on [dry eyes when driving at night](/guides/dry-eyes-when-driving-at-night) goes further into night glare.`,
+      },
+      { h: 'Clean glass, inside and out' },
+      {
+        p: `A film builds up on the inside of the windshield over the winter, from the heater, from breath and from anything sprayed on the dashboard. At night or with the sun low, that haze scatters light and makes you squint harder. Wipe the inside of the glass with a clean cloth and glass cleaner every few weeks, keep the washer fluid topped up for road salt and slush, and replace wiper blades that streak. Clear glass means less effort for your eyes and better visibility at the same time.`,
+      },
+      { h: 'A small winter kit for your eyes' },
+      {
+        list: [
+          `Sunglasses that stay in the car all winter, with a soft case so they don’t scratch.`,
+          `Hand sanitizer or wipes, for clean hands before touching your eyes or the dropper.`,
+          `Tissues, for watery eyes after scraping the windshield in the wind.`,
+          `A microfiber cloth for the inside of the windshield and your glasses.`,
+          `Your eye drops in a coat pocket rather than the glove box, so the bottle travels with you and stays warm.`,
+        ],
+      },
+      { h: 'How to relieve dry eyes in winter beyond the car' },
+      {
+        p: `The car is often where winter dryness shows up, but the rest of the day sets it up. A heated house dries the air while you sleep, a desk under a vent dries it again, and screen work slows blinking. A humidifier in the bedroom, a few degrees off the thermostat at night, vents redirected away from your chair, and short screen breaks all help, so your eyes start each drive in better shape. [Winter heating and dry eyes](/guides/winter-heating-and-dry-eyes) covers the home side room by room.`,
       },
       { h: 'Long drives and blinking' },
       {
@@ -787,6 +842,14 @@ export const DAILY_20261111_C: Guide[] = [
       {
         q: 'Does the car defroster dry out your eyes?',
         a: `Defrost sends a strong stream of air up the windshield, and some of it rolls back toward the front seats. Keep it on while you need it to see, then switch to a gentler setting.`,
+      },
+      {
+        q: 'How do you relieve dry eyes in winter?',
+        a: `Keep heated air from blowing on your face at home, at work and in the car, run a bedroom humidifier, take screen breaks, and wear sunglasses against snow glare. A lubricating drop used as its label directs can help too.`,
+      },
+      {
+        q: 'Does a dirty windshield make winter glare worse?',
+        a: `A film on the inside of the glass scatters headlights and low sun, which makes you squint more. Cleaning the inside of the windshield every few weeks in winter cuts that glare.`,
       },
     ],
   },

@@ -171,7 +171,7 @@ export const DAILY_20261112_A: Guide[] = [
     addedOn: '2026-11-12',
     body: [
       {
-        p: `For dry eye relief in Chaska, focus on winter. NOAA’s normals for nearby Flying Cloud Airport count about 23 nights a year at zero or colder and more than 7,400 heating degree days, so furnaces run for months and indoor air turns dry. Humidify your bedroom, keep heat vents off your face, shield your eyes from wind in the river valley, and use a lubricating drop as labeled. An eye doctor should look at dryness that won’t settle.`,
+        p: `Dry eye relief in Chaska comes down to winter air. NOAA’s normals for nearby Flying Cloud Airport count about 23 nights a year at zero or colder and more than 7,400 heating degree days, so furnaces dry indoor air for months. Humidify the bedroom, keep vents off your face, block valley wind with wraparound glasses, and use a lubricating drop as labeled. For dryness that won’t settle, see an optometrist or ophthalmologist near Chaska.`,
       },
       { h: 'The nearest weather record to Chaska' },
       {
@@ -236,6 +236,35 @@ export const DAILY_20261112_A: Guide[] = [
       {
         p: `Seasonal dryness that fades with spring is common in Minnesota. Dryness that lingers into summer, comes with blurry vision, or keeps getting worse needs an eye doctor, who can work out what’s behind it. The label lists when to stop using Quell: {stopUse}`,
       },
+      { h: 'Finding a dry eye doctor in Chaska' },
+      {
+        p: `When home habits and a lubricating drop aren’t enough, the next step is an eye exam, not a stronger product off a shelf. Two kinds of eye doctors examine eyes that stay dry: optometrists and ophthalmologists. Our guide to [choosing an optometrist or ophthalmologist](/guides/optometrist-or-ophthalmologist) explains how they differ and which one people usually call first. Either way, finding the cause of ongoing dryness and deciding what to do about it is their job, and any option beyond everyday drops is something they’ll walk you through in person.`,
+      },
+      {
+        p: `Chanhassen, Eden Prairie and Shakopee are all close to Chaska, so it’s reasonable to search beyond city limits. We don’t name, rate or recommend any office. A few practical ways to narrow the list:`,
+      },
+      {
+        list: [
+          `Ask your vision or medical insurance which eye doctors near Chaska are in your network, and whether a visit about dryness would be billed to vision or medical coverage.`,
+          `When you call, say plainly that you want an exam for eyes that stay dry, so the scheduler books the right kind of visit.`,
+          `Ask whether the practice regularly sees patients for ongoing dryness, and how soon they can fit you in.`,
+          `If you have pain, a change in vision, or something got into the eye, say so on the phone. That calls for a prompt visit, not the next routine opening.`,
+        ],
+      },
+      { h: 'What to bring to a dry eye appointment' },
+      {
+        list: [
+          `A note of when your eyes feel worst: mornings, evenings, the commute, the arena, or the whole heating season.`,
+          `Every drop or product you use in or near your eyes, ideally the bottles themselves, including Quell if you use it.`,
+          `A list of medicines you take; the doctor can tell you whether any of them matter here.`,
+          `Your glasses, and your contact lens details if you wear them.`,
+          `Your answers from our [dry eye self-check](/self-check), which organizes symptoms into a few clear points. It’s not a diagnosis.`,
+        ],
+      },
+      { h: 'Questions worth asking the eye doctor' },
+      {
+        p: `Go in with a short list so the visit covers what matters to you. Useful questions include: What do you think is behind my dryness? Is anything in my house, car or job making it worse in a Minnesota winter? Should I keep using a lubricating drop, and how does it fit with anything you suggest? When should I come back, and what change would mean calling sooner? Quell’s label doesn’t give directions for contact lens wearers or for use alongside other eye drops, so if either applies to you, ask about that too.`,
+      },
     ],
     faq: [
       {
@@ -253,6 +282,14 @@ export const DAILY_20261112_A: Guide[] = [
       {
         q: 'Does Quell ship to Chaska, MN?',
         a: `Yes. Quell ships from Brentwood, Tennessee, to Chaska for {shipping} per order, and orders of {freeBottles} or more bottles ship free. No delivery date is promised.`,
+      },
+      {
+        q: 'How do I find a dry eye doctor near Chaska, MN?',
+        a: `Ask your insurance which optometrists and ophthalmologists near Chaska are in network, then call and say you want an exam for eyes that stay dry. The eye doctor finds the cause and decides what to do.`,
+      },
+      {
+        q: 'What should I bring to an eye doctor for dry eyes in Chaska?',
+        a: `Bring notes on when your eyes feel worst, every drop or product you use near your eyes, a list of your medicines, and your glasses or contact lens details.`,
       },
     ],
   },

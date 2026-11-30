@@ -1372,7 +1372,7 @@ export const DAILY_20261113_D: Guide[] = [
     addedOn: '2026-11-13',
     body: [
       {
-        p: `Eyes often feel dry and burning when the tear film evaporates faster than it’s replaced, as happens in dry, windy, heated or air-conditioned air or during long screen sessions. Something irritating getting into the eye can cause burning too. Quell’s label lists its Uses as: {uses}. Burning that comes with pain, vision changes or doesn’t settle is a reason to see a doctor.`,
+        p: `Eyes usually feel dry and burning when the tear film evaporates faster than blinking can replace it: in dry, windy, heated or air-conditioned air, or during long screen sessions with fewer blinks. Smoke, soap or makeup in the eye can burn too. For burning from dryness, fix the air, blink fully and use a lubricating drop as labeled. Burning with pain, vision changes, or that persists needs a doctor.`,
       },
       { h: 'Why do my eyes dry out and burn?' },
       {
@@ -1434,6 +1434,30 @@ export const DAILY_20261113_D: Guide[] = [
           `Keep soaps, lotions and sunscreen away from the eye area.`,
         ],
       },
+      { h: 'Why do my eyes burn and water at the same time?' },
+      {
+        p: `It seems backward for a dry eye to water, but it happens a lot. When the surface gets dry or irritated, the eye can respond with a rush of watery tears. Those tears tend to spill over and run down the cheek rather than settle into the layered film that keeps the eye comfortable, so the burning comes back once they’re gone. Wind, cold air and smoke are classic triggers for this burn-then-water cycle.`,
+      },
+      {
+        p: `Wiping the tears away over and over can add to the irritation, so pat gently with a clean tissue instead. If watering and burning keep happening together without an obvious trigger, or one eye does it much more than the other, mention it to an eye doctor.`,
+      },
+      { h: 'Why do my eyes burn after crying?' },
+      {
+        p: `Crying itself often isn’t the problem so much as what comes with it: rubbing, tissues dragged across the lids, mascara or other makeup working its way toward the eye, and a long stretch of puffy, half-closed eyes. Rinse makeup away from the lid edges with clean water, avoid rubbing, and give your eyes some rest with the lights low. A lubricating drop can be used as the label directs if your eyes feel dry afterward. Burning that’s still there a day later, or that comes with pain or blurry vision, belongs with an eye doctor.`,
+      },
+      { h: 'What to tell a doctor about burning eyes' },
+      {
+        list: [
+          `When it burns: mornings, after screens, outdoors, after cleaning, at night.`,
+          `Whether one eye or both, and whether watering, grittiness or light sensitivity come with it.`,
+          `Anything new near your eyes: a cleaner, makeup, lotion, eyelash product or soap.`,
+          `Every drop you use, including how often, and the bottles if you can bring them.`,
+          `Whether it has changed over weeks, and what, if anything, has helped.`,
+        ],
+      },
+      {
+        p: `An optometrist or ophthalmologist can find the cause and decide what to do. Our guide to [choosing between them](/guides/optometrist-or-ophthalmologist) helps if you’re not sure whom to call.`,
+      },
     ],
     faq: [
       {
@@ -1451,6 +1475,14 @@ export const DAILY_20261113_D: Guide[] = [
       {
         q: 'When should I see a doctor for burning eyes?',
         a: `See one if burning comes with eye pain, vision changes or light sensitivity, follows a splash or injury, or keeps going. Quell’s label says: {stopUse}`,
+      },
+      {
+        q: 'Why do my eyes burn and water at the same time?',
+        a: `A dry or irritated eye surface can trigger a rush of watery tears that spill over instead of settling into the tear film, so the burning returns. Wind, cold and smoke are common triggers.`,
+      },
+      {
+        q: 'Why do my eyes burn after crying?',
+        a: `Rubbing, tissues and makeup drifting toward the eye often cause the burning after a cry. Rinse makeup off the lid edges, avoid rubbing, and see an eye doctor if it is still there a day later.`,
       },
     ],
   },

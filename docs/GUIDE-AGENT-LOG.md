@@ -1559,3 +1559,106 @@ build time and deployment count.
     quelldrop.com 200.
   - *(This entry was written after the push and is committed with the next
     run.)*
+
+---
+
+## 2026-11-29 — eighteenth daily run (the old 100-a-day task)
+
+- **Started 16:16 local**; no lock was present.
+- **CONFLICT, needs Phillip:** commit bb36b9f (another session, 16:20 today)
+  records that Phillip lowered the daily job to **20 guides a day from
+  2026-11-29**, under a new scheduled task "Quell — 20 SEO pages a day". This
+  run was the old `quell-daily-seo-guides` task (100 a day), which still
+  fired. It didn't see bb36b9f until after the push, so 100 went live today.
+  The old task was not touched (scheduled jobs are Phillip's). If both tasks
+  stay enabled, tomorrow will publish 100 + 20.
+  - **Phillip's answer (same day): keep all 100.** Nothing was removed.
+  - The push also carried 6344b98 (another session's local commit: the
+    similarity test gets a 3-minute timeout, threshold unchanged).
+- **Published: 100 guides + 0 city pages = 100.**
+  - By category: local 20, using 16, seasonal 15, choosing 13, ordering 13,
+    formula 6, label 6, shipping 6, returns 5.
+  - Totals after this run: 1,816 guides (1,677 from the daily job).
+- **City pages:** ramp finished 11-15; nothing to add.
+- **Local guides (20):** the 11 left on 11-28's matched list (Leesburg,
+  Jacksonville Beach FL; Vallejo, Fairfield, Vacaville, Burbank, El Cajon,
+  Hanford CA; Greenville, Burlington NC; Lakewood CO) plus 9 from new state
+  fetches (Sparks NV; New Brunswick NJ; Ithaca, Saratoga Springs, Watertown
+  NY; Norman, Enid, Muskogee OK; Bountiful UT). Raw ACIS JSON in
+  `.daily-job/acis1129/`, state lists `acis1129/list-{NV,NJ,NY,UT,OK}.txt`,
+  uncovered-city list `.daily-job/uncovered-1129.json` (1,299 city pages
+  still without a local guide, largest first: Mesa, Henderson, Jersey City,
+  Plano, Gilbert, Chandler...; these lacked a name-matched station).
+  - **Matched with normals, not yet used:** Spanish Fork, Orem, Tooele,
+    Pleasant Grove, Brigham City UT; Troy, Middletown, North Tonawanda,
+    Jamestown, Auburn, Lockport NY; Plainfield, Millville NJ; Bartlesville,
+    Ardmore, Ponca City, Duncan, Durant, Claremore, El Reno OK. (Check
+    precipitation "0.0" stations: some are missing data, not dry.)
+- **STRENGTHENED (5):**
+  - `dry-eyes-from-lack-of-sleep` (11-11-d): opening for "can lack of
+    sleep cause dry eyes"; sections on fixing it after a short night, dry
+    eyes when sleeping, dryness keeping you awake; 2 FAQs (6 now).
+  - `dry-eye-relief-san-luis-obispo` (11-12-b): opening for "dry eye relief
+    san luis obispo"; sections on chronic dryness and finding a dry eye
+    doctor there; 2 FAQs (6 now).
+  - `dry-eye-relief-milford-ct` (11-12-d): opening for relief in Milford;
+    sections on finding a dry eye doctor, what to bring, what to ask; 2
+    FAQs (6 now).
+  - `dry-eye-relief-sandy-springs-ga` (11-12-c): opening names City Springs
+    (confirmed on citysprings.com); sections on City Springs evenings,
+    finding a doctor, what to bring; 2 FAQs (5 now).
+  - `dry-eye-relief-honolulu-hi` (11-14-b): opening names Oahu; sections on
+    finding a dry eye specialist on Oahu and what to bring; 1 FAQ (5 now).
+  - Don't strengthen these before 2026-12-13. Remaining export-2
+    candidates: dry-eye-relief-in-chaska (19, 43),
+    what-to-do-for-dry-eyes-besides-eye-drops (19, 67),
+    why-are-my-eyes-dry-and-burning (17, 76),
+    mineral-oil-eye-drops-side-effects (16, 32), dry-eyes-in-reno (15, 41),
+    dry-eyes-when-driving-in-winter (15, 66).
+- **Also corrected:** `what-happens-if-you-dont-finish-checkout` (11-20-b)
+  still said one cart email "ever"; since 11-21 the code sends up to two.
+  Description, opening, section and FAQ now match `lib/email.ts`.
+- **10 strongest search phrases used:** can lack of sleep cause dry eyes,
+  dry eye relief san luis obispo, dry eye doctor in milford ct, oahu dry eye
+  specialist, dry eyes when tired, dry eyes for days, eye drops what does pf
+  mean, glycerin vs carboxymethylcellulose, eye drops without polysorbate 80,
+  do hsa purchases go on form 8889.
+- **Skipped as already answered (don't assign again):** hotel room in
+  winter, indoor ice rink, holiday parade, holiday movie marathon, long
+  train ride, New Year's resolution, finals week, candlelight Christmas Eve
+  service, crowded mall in December, Cyber Monday screen time, returning
+  gifts after Christmas, spam-folder confirmation email,
+  store-brand vs name-brand (exists in 11-19-c). Geminid meteor shower
+  dropped (no official 2026 peak date found).
+- **Still open (writers collided and every copy was deleted):** "Dry eyes
+  at a December graduation" and a winter moving-day guide. Neither is
+  published; assign once.
+- **Removed in review and replaced:** `can-you-make-manuka-honey-eye-drops-at-home`
+  (home remedy; same as 11-28) replaced by `is-there-fish-oil-or-omega-3-in-quell`;
+  `does-the-eye-drop-label-say-what-age-its-for` (children are a skip
+  topic) replaced by `eye-drop-label-lines-to-check-every-time`.
+- **Fixed in review (10 read end to end):** CMC comparison (cut unsourced
+  "made from cellulose", "the other way round"); DMV vision test (cut "most
+  people find their vision settles"); frozen delivery (cut "Quell is mostly
+  water", softened who gets a refund); dry eyes for days (the label doesn't
+  say when its 72 hours begin; now says so instead of inventing a rule);
+  fish oil (cut a "many people take supplements" line and "native to
+  Australia"). Also read: unsubscribe (checked sender orders@quelldrop.com
+  and the reminder copy in lib/email.ts), which carrier (names none), label
+  age (replaced), HSA Form 8889 (quotes Pub 969), Norman OK (snow total
+  checked against ACIS).
+- **For a human look:** TSA 3.4-ounce figure in a C guide from memory;
+  county names (Lake County FL, Pitt County NC, Washoe County NV) are
+  general geography; the refund time-zone guide converts {hours} for
+  standard time; the unsubscribe guide tells people to reply or call to
+  stop the reorder/cart emails (there is no link, per Phillip's choice).
+- **Checks:** full `npx vitest run --testTimeout=60000` 651/651; `npm run
+  build` 93 s; `tsc --noEmit` clean.
+- **Deploy:**
+  - Commit ced698f built on Vercel in about 3 minutes (Ready).
+  - `guides-verify-live`: 100/100 OK.
+  - Pruning: removed quell-jv3z7pvi1 with `--safe --confirm-name`, leaving 3
+    (live quell-o3vhhg46l + quell-5lmhsx56x + quell-1etrcbj92).
+    quelldrop.com 200.
+  - *(This entry was written after the push and is committed with the next
+    run.)*
