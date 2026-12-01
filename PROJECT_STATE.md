@@ -3193,6 +3193,17 @@ with an order the code arrives and signs in through the real page; wrong code
 bug found this way and fixed before shipping: the code box showed the email,
 because React reused the input between the two steps (fixed with `key`s).
 
+### Live and verified on production (2026-11-30, about 9:40 p.m. CT)
+
+Deployed as `b5e2c09` with `ALLOW_REGISTRATION=1` (the env change landed
+before that push, so its build is the redeploy). Checked with single
+requests, not a crawl: `/register` shows the form, `/login` shows "Email me a
+code instead", and tokenless POSTs to register and the code request get 403.
+**Phillip created a test account in his own browser** (Claude can't: Turnstile
+blocks automation, and Claude doesn't type passwords on the live site). It
+was in the production DB (`testtest@gmail.com`, no orders, `AuthEmail`
+empty) and was then deleted. Accounts left: Phillip and Ryan.
+
 ### Security pass (same night, before reopening)
 
 Phillip asked for the code to be checked for security. Found and fixed:
