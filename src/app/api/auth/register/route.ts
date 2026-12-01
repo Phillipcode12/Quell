@@ -5,6 +5,8 @@ import { hashPassword } from '@/lib/auth'
 import { createSession } from '@/lib/session'
 import { clientIp, rateLimit, tooManyRequests } from '@/lib/rate-limit'
 import { REGISTRATION_CLOSED_MESSAGE, registrationOpen } from '@/lib/registration'
+import { REGISTRATION_BUSY_MESSAGE } from '@/lib/auth-mail-guard'
+import { claimRegistration } from '@/lib/auth-mail-log'
 import {
   TURNSTILE_FAILED_MESSAGE,
   turnstileEnabled,
@@ -57,6 +59,13 @@ export async function POST(request: Request) {
     if (!check.ok) {
       return NextResponse.json({ error: TURNSTILE_FAILED_MESSAGE }, { status: 403 })
     }
+  }
+
+  // A ceiling on new accounts for the whole site. Turnstile alone did not stop
+  // the September bot (it bought solved tokens), so a burst is cut off here and
+  // an admin is emailed. See lib/auth-mail-guard.ts.
+  if (!(await claimRegistration())) {
+    return NextResponse.json({ error: REGISTRATION_BUSY_MESSAGE }, { status: 429 })
   }
 
   const { name, email, password } = parsed.data

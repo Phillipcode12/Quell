@@ -140,7 +140,17 @@ export function AuthForm({
           )}
 
           {!isRegister && (
-            <p className="text-right text-sm">
+            <p className="flex justify-between gap-4 text-sm">
+              <Link
+                href={
+                  searchParams.get('next')
+                    ? `/login/code?next=${encodeURIComponent(searchParams.get('next')!)}`
+                    : '/login/code'
+                }
+                className="text-muted hover:text-brand-light hover:underline"
+              >
+                Email me a code instead
+              </Link>
               <Link
                 href="/forgot-password"
                 className="text-muted hover:text-brand-light hover:underline"

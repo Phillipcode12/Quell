@@ -443,6 +443,70 @@ export async function sendPasswordResetEmail(to: string, resetUrl: string) {
 }
 
 /**
+ * A six-digit code for signing in without a password. Sent under the same
+ * limits as the reset link (lib/auth-mail-guard.ts).
+ */
+export async function sendSignInCodeEmail(to: string, code: string) {
+  const html = layout(
+    'Your sign-in code',
+    `
+      <p style="margin:0 0 16px;line-height:1.6;">
+        Enter this code on the ${BRAND.name} sign-in page. It works once and
+        expires in 10 minutes.
+      </p>
+      <p style="margin:0 0 20px;font-size:32px;font-weight:bold;letter-spacing:6px;">
+        ${code}
+      </p>
+      <p style="margin:0;line-height:1.6;color:#5a6b83;">
+        If you didn't ask for this, you can ignore this email. Nobody can sign
+        in without the code.
+      </p>
+    `,
+  )
+
+  const text = [
+    `Your ${BRAND.name} sign-in code: ${code}`,
+    '',
+    'It works once and expires in 10 minutes.',
+    '',
+    "If you didn't ask for this, you can ignore this email.",
+  ].join('\n')
+
+  return deliver({ to, subject: `${code} is your ${BRAND.name} sign-in code`, html, text })
+}
+
+/**
+ * Internal: tells Phillip that a sign-up or sign-in email limit was reached.
+ * Goes to the reply-to address (his work inbox), not every admin, so Ryan and
+ * the doctors are not woken by it.
+ */
+export async function sendSecurityAlertEmail(detail: string, fallback: string[]) {
+  const replyTo = replyToAddress()
+  const recipients = replyTo ? [replyTo] : fallback.slice(0, 1)
+  for (const to of recipients) await sendSecurityAlert(to, detail)
+}
+
+async function sendSecurityAlert(to: string, detail: string) {
+  const html = layout(
+    'A sign-up limit was reached',
+    `
+      <p style="margin:0 0 16px;line-height:1.6;">${detail}</p>
+      <p style="margin:0;line-height:1.6;">
+        This may be the signup bot from September. To close new accounts
+        entirely, set ALLOW_REGISTRATION=0 in Vercel and redeploy. You'll get at
+        most one of these every six hours.
+      </p>
+    `,
+  )
+  const text = [
+    detail,
+    '',
+    'This may be the signup bot from September. To close new accounts entirely, set ALLOW_REGISTRATION=0 in Vercel and redeploy.',
+  ].join('\n')
+  return deliver({ to, subject: `${BRAND.name}: a sign-up limit was reached`, html, text })
+}
+
+/**
  * The staff invitation.
  *
  * **Separate from `sendPasswordResetEmail` because the words have to be

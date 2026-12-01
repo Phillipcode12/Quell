@@ -68,6 +68,12 @@ export function ForgotPasswordForm({ siteKey }: { siteKey?: string }) {
           <>
             <p className="mt-2 text-sm text-muted">
               Enter your email and we’ll send you a link to set a new password.
+              Reset links go to accounts that have placed an order. Haven’t
+              ordered yet? Nothing is saved in your account, and you can{' '}
+              <Link href="/#buy" className="text-brand-light hover:underline">
+                order as a guest
+              </Link>
+              .
             </p>
 
             <form onSubmit={onSubmit} className="mt-6 space-y-4">

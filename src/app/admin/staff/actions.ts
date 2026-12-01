@@ -30,7 +30,7 @@ async function assertAdmin() {
  * ### It deliberately does not go through `/api/auth/forgot-password`
  *
  * That endpoint refuses to mail an account created in the last few minutes
- * (`lib/reset-guard.ts`), because register-then-reset is precisely the chain the
+ * (`lib/auth-mail-guard.ts`), because register-then-reset is precisely the chain the
  * bot used to make the site mail strangers. A fresh invite is that exact shape,
  * and it should be: the check is right, and it is why this path exists
  * separately. **The trust here comes from an authenticated admin plus the

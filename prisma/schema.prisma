@@ -26,6 +26,44 @@ model User {
 
   orders              Order[]
   passwordResetTokens PasswordResetToken[]
+  signInCodes         SignInCode[]
+}
+
+/// A six-digit code emailed so someone can sign in without their password.
+/// Same shape as PasswordResetToken: only a hash is stored, it works once, and
+/// it expires. `attempts` counts wrong guesses; the code is burned at five.
+model SignInCode {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  /// HMAC of the code with AUTH_SECRET. A plain hash of six digits could be
+  /// reversed by trying all million, so the secret is what protects it.
+  codeHash  String
+  attempts  Int       @default(0)
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([userId])
+}
+
+/// One row per email the site sent because someone typed an address into a
+/// public form (password reset, sign-in code), plus the admin alerts about
+/// them. Counted to enforce the limits in lib/auth-mail-guard.ts. Kept in the
+/// database because the in-memory rate limiter counts per server instance,
+/// and Vercel runs several.
+model AuthEmail {
+  id        String   @id @default(cuid())
+  /// 'reset' | 'signin-code' | 'alert'
+  kind      String
+  /// canonicalEmail() of the recipient, so Gmail dot and plus variants of one
+  /// inbox share one limit.
+  emailKey  String
+  createdAt DateTime @default(now())
+
+  @@index([emailKey, createdAt])
+  @@index([createdAt])
 }
 
 model PasswordResetToken {
