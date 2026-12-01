@@ -32,22 +32,35 @@ export async function POST(request: Request) {
   }
 
   const user = await prisma.user.findUnique({ where: { email: parsed.data.email } })
-  const live = user
-    ? await prisma.signInCode.findFirst({
-        where: { userId: user.id, usedAt: null, expiresAt: { gt: new Date() } },
-        orderBy: { createdAt: 'desc' },
-      })
-    : null
+  // Queried even when there is no account (against an id that cannot exist),
+  // so the two cases take the same time and timing does not reveal accounts.
+  const live = await prisma.signInCode.findFirst({
+    where: { userId: user?.id ?? 'no-such-user', usedAt: null, expiresAt: { gt: new Date() } },
+    orderBy: { createdAt: 'desc' },
+  })
 
   // Same answer for no account, no code, and a wrong code.
   if (!user || !live) return NextResponse.json({ error: WRONG }, { status: 401 })
 
+  /**
+   * Every guess, right or wrong, first claims one of the code's five attempts
+   * in a single conditional UPDATE. Postgres re-checks `attempts < 5` under
+   * the row lock, so a burst of parallel guesses gets exactly five through and
+   * the rest are refused. (Reading `attempts` and writing it back separately
+   * would let every parallel request see "0 so far".)
+   */
+  const claimed = await prisma.signInCode.updateMany({
+    where: { id: live.id, usedAt: null, attempts: { lt: MAX_CODE_ATTEMPTS } },
+    data: { attempts: { increment: 1 } },
+  })
+  if (claimed.count !== 1) return NextResponse.json({ error: WRONG }, { status: 401 })
+
   if (!codeMatches(user.id, code, live.codeHash)) {
-    const attempts = live.attempts + 1
-    await prisma.signInCode.update({
-      where: { id: live.id },
-      // Five wrong guesses burn the code, so guessing is capped per code.
-      data: { attempts, ...(attempts >= MAX_CODE_ATTEMPTS ? { usedAt: new Date() } : {}) },
+    // Out of attempts: burn it, so only a new code (under the email limits)
+    // can be tried.
+    await prisma.signInCode.updateMany({
+      where: { id: live.id, usedAt: null, attempts: { gte: MAX_CODE_ATTEMPTS } },
+      data: { usedAt: new Date() },
     })
     return NextResponse.json({ error: WRONG }, { status: 401 })
   }

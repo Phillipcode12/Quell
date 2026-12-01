@@ -7,12 +7,17 @@ Update it when something here stops being true.
 
 ## Start here — next session
 
-> **Latest state: §61 (2026-11-30), §60 (2026-11-25), §59 (2026-11-11, the 100-a-day job), §58 (2026-11-07), §57 (2026-11-06), §56 (2026-11-03), then §55 and §54.** The numbered list
+> **Latest state: §62 (2026-12-01), §61 (2026-11-30), §60 (2026-11-25), §59 (2026-11-11, the 100-a-day job), §58 (2026-11-07), §57 (2026-11-06), §56 (2026-11-03), then §55 and §54.** The numbered list
 > below predates them and some items in it are closed; where the two disagree,
 > §56 is current. The repo now lives at **`C:\dev\quell`**.
 >
 > **The daily job publishes 20 guides a day from 2026-11-29** (was 100; Phillip
 > lowered it). Its prompt is the scheduled task "Quell — 20 SEO pages a day".
+>
+> **§62 (2026-12-01): sign-ups reopened (`ALLOW_REGISTRATION=1`) with new
+> guards, plus sign-in by emailed code at `/login/code`.** Item 6 below
+> ("leave registration closed") is superseded. If the bot returns, Phillip
+> gets an alert email; close again with `ALLOW_REGISTRATION=0` + redeploy.
 >
 > **§61 (2026-11-30): ISR Reads hit 75%.** Cause was mostly one of our own
 > agents loading every page. Audit from the repo, never by crawling the live
@@ -3124,6 +3129,108 @@ and the Centers for Dry Eye site are on Cloudflare with their own limits.
 **If December gets tight:** the open option is blocking Meta's crawler (about
 half the background reads), at the cost of Meta AI visibility. Phillip hasn't
 decided. Pro is off the table.
+
+---
+
+## 62. Sign-ups reopened, with guards, and sign-in by emailed code (2026-12-01)
+
+Phillip asked to reopen accounts "without letting the September bot back in",
+and for sign-in by emailed code. Commit `fd27348`; migration
+`20261201000000_auth_email_guard` applied by hand to quell_dev and production
+before the push. Then `ALLOW_REGISTRATION=1` and a redeploy.
+
+### Why Turnstile and the old limits were not enough
+
+Turnstile was already on register and forgot-password, and the bot bought
+solved tokens (§32). The 3-per-hour reset limit from §32 lived in the
+in-memory rate limiter, and **Upstash is not configured in production**, so it
+counted per Vercel instance and was not a real limit. (The IP limits on login,
+register and the rest have the same weakness: a nuisance to a bot, not a
+wall.)
+
+### What is in place now (`lib/auth-mail-guard.ts`, `lib/auth-mail-log.ts`)
+
+- **Reset links and sign-in codes only go to accounts with a paid or shipped
+  order** (by userId or email), or to an address in `ADMIN_EMAILS`. This is
+  the wall: the bot can register a stranger's address but cannot pay for an
+  order under it. An account with no orders has nothing in it to recover; its
+  owner can still sign in with their password or buy as a guest. The forgot
+  page and the code page say so.
+- Still: the account must be at least 1 hour old.
+- **Limits counted in the database** (`AuthEmail` table, one row per send):
+  3/hour and 5/day per inbox, 10/hour and 20/day site-wide. Resets and codes
+  share them. The inbox key folds Gmail dot variants and +tags together
+  (`canonicalEmail`), which is how the bot registered one mailbox several
+  times.
+- **Sign-ups capped site-wide: 5/hour, 15/day** (counted from
+  `User.createdAt`). Over that, register returns 429 with a "check out as a
+  guest" message.
+- **Alert:** hitting either site-wide limit emails the reply-to address
+  (Phillip.moore@meibum.com), at most once per 6 hours. Not every admin, so
+  Ryan and the doctors are not woken by it.
+- Every refusal still returns the same response, so none of it reveals which
+  addresses have accounts.
+
+The limits are constants at the top of `auth-mail-guard.ts`; raise them there
+if real customers ever hit them (the alert will say so).
+
+### Sign-in by emailed code (`/login/code`)
+
+"Email me a code instead" sits under the password box on `/login`. Six
+digits, 10 minutes, one use, stored as an HMAC with `AUTH_SECRET` (a plain
+hash of six digits is reversible), burned after 5 wrong guesses, and only the
+newest code works. Requesting one is behind Turnstile and the same guard as
+resets, so it is not a new way to mail strangers. Routes:
+`/api/auth/signin-code/request` and `/verify`; table `SignInCode`.
+
+### Verified locally
+
+Against quell_dev with the local server (email printed, not sent): sign-up
+with and without a token (201/403); a no-order account gets no reset or code;
+with an order the code arrives and signs in through the real page; wrong code
+401, reuse 401, 5 wrong burns it; the 4th code in an hour is suppressed; the
+6th sign-up in an hour gets 429 plus one alert, and none on the next trip. A
+bug found this way and fixed before shipping: the code box showed the email,
+because React reused the input between the two steps (fixed with `key`s).
+
+### Security pass (same night, before reopening)
+
+Phillip asked for the code to be checked for security. Found and fixed:
+
+- **Parallel guesses beat the 5-try limit.** The verify route read
+  `attempts` and wrote it back, so 30 simultaneous guesses all saw "0 so
+  far". Each guess now claims an attempt in one conditional UPDATE
+  (`attempts < 5`). Tested: 30 parallel guesses, exactly 5 counted, code
+  burned.
+- **Parallel requests beat the email limits.** Count-then-insert let a burst
+  all see "0 sent". Now counted and recorded under
+  `pg_try_advisory_xact_lock`. A *try* lock on purpose: a blocking lock held
+  a pool connection per waiting request (20 parallel timed out at 5 s), and a
+  flood could starve checkout. Overlapping requests are refused as `busy`
+  (no email, same response). Tested: 20 parallel, at most 2 sent.
+- **Timing showed which addresses have accounts.** Reset and code requests
+  now do the lookup and send in `after()`, so the response time is the same
+  either way (measured ~100 ms both). Verify queries the same either way.
+- **Open redirect in `?next=`** (also in the old password sign-in):
+  `/\evil.com` passed the `//` check. Both forms now use
+  `lib/safe-next.ts`.
+
+Known and accepted: the sign-up cap counts then creates, so a burst can
+overshoot 5 by a few (accounts alone no longer mail anyone). A flood against
+one real account can make that account's own reset return `busy` while it
+lasts; each request still costs the bot a solved Turnstile.
+
+**Still weak, not touched (pre-existing):** with no Upstash in production,
+the login rate limits (20/IP, 10/account per 15 min) count per Vercel
+instance. Password guessing is slowed by bcrypt and those limits but not
+hard-capped. A DB-backed counter like `AuthEmail` would fix it.
+
+### Not done
+
+- The header still has no "Sign in" link (removed in §39). `/register` is
+  reachable from `/login` ("Create one") and after checkout.
+- Pre-existing and unrelated: `/icon` 500s on the local dev server
+  ("unsupported image format").
 
 ---
 

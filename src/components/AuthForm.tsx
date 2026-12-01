@@ -5,6 +5,7 @@ import { useRouter, useSearchParams } from 'next/navigation'
 import { useState } from 'react'
 import { PasswordField } from '@/components/PasswordField'
 import { Turnstile, resetTurnstile } from '@/components/Turnstile'
+import { safeNextPath } from '@/lib/safe-next'
 
 export function AuthForm({
   mode,
@@ -78,7 +79,7 @@ export function AuthForm({
 
       // Only allow same-site relative paths, so ?next= can't send users off-site.
       const next = searchParams.get('next')
-      const target = next?.startsWith('/') && !next.startsWith('//') ? next : '/account'
+      const target = safeNextPath(next)
 
       router.push(target)
       router.refresh()

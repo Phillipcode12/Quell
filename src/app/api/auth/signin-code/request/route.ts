@@ -1,4 +1,4 @@
-import { NextResponse } from 'next/server'
+import { NextResponse, after } from 'next/server'
 import { z } from 'zod'
 import { prisma } from '@/lib/db'
 import { sendSignInCodeEmail } from '@/lib/email'
@@ -51,24 +51,35 @@ export async function POST(request: Request) {
     }
   }
 
-  const { user, decision } = await claimAuthMail(parsed.data.email, 'signin-code')
+  // The lookup and the send run after the response has gone out, so the
+  // response takes the same time whether or not the address has an account.
+  // Otherwise the extra database work and the email send would be a timing
+  // signal for which addresses have accounts.
+  const email = parsed.data.email
+  after(async () => {
+    try {
+      const { user, decision } = await claimAuthMail(email, 'signin-code')
 
-  if (user && decision.send) {
-    // Only the newest code works.
-    await prisma.signInCode.updateMany({
-      where: { userId: user.id, usedAt: null },
-      data: { usedAt: new Date() },
-    })
-    const code = newSignInCode()
-    await prisma.signInCode.create({
-      data: {
-        userId: user.id,
-        codeHash: hashSignInCode(user.id, code),
-        expiresAt: new Date(Date.now() + CODE_TTL_MS),
-      },
-    })
-    await sendSignInCodeEmail(user.email, code)
-  }
+      if (user && decision.send) {
+        // Only the newest code works.
+        await prisma.signInCode.updateMany({
+          where: { userId: user.id, usedAt: null },
+          data: { usedAt: new Date() },
+        })
+        const code = newSignInCode()
+        await prisma.signInCode.create({
+          data: {
+            userId: user.id,
+            codeHash: hashSignInCode(user.id, code),
+            expiresAt: new Date(Date.now() + CODE_TTL_MS),
+          },
+        })
+        await sendSignInCodeEmail(user.email, code)
+      }
+    } catch (error) {
+      console.error('[signin-code] could not send', error)
+    }
+  })
 
   return NextResponse.json({
     ok: true,

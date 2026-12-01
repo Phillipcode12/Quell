@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { useState } from 'react'
 import { Turnstile, resetTurnstile } from '@/components/Turnstile'
+import { safeNextPath } from '@/lib/safe-next'
 
 /**
  * Sign in with a six-digit code sent by email, in two steps: ask for the code
@@ -62,7 +63,7 @@ export function CodeSignInForm({ siteKey }: { siteKey?: string }) {
       }
       // Only same-site relative paths, so ?next= can't send anyone off-site.
       const next = searchParams.get('next')
-      router.push(next?.startsWith('/') && !next.startsWith('//') ? next : '/account')
+      router.push(safeNextPath(next))
       router.refresh()
     } catch {
       setError('Could not reach the server.')
