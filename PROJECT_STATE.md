@@ -7,14 +7,18 @@ Update it when something here stops being true.
 
 ## Start here — next session
 
-> **Latest state: §60 (2026-11-25), §59 (2026-11-11, the 100-a-day job), §58 (2026-11-07), §57 (2026-11-06), §56 (2026-11-03), then §55 and §54.** The numbered list
+> **Latest state: §61 (2026-11-30), §60 (2026-11-25), §59 (2026-11-11, the 100-a-day job), §58 (2026-11-07), §57 (2026-11-06), §56 (2026-11-03), then §55 and §54.** The numbered list
 > below predates them and some items in it are closed; where the two disagree,
 > §56 is current. The repo now lives at **`C:\dev\quell`**.
 >
 > **The daily job publishes 20 guides a day from 2026-11-29** (was 100; Phillip
 > lowered it). Its prompt is the scheduled task "Quell — 20 SEO pages a day".
 >
-> **Newest: §60 (2026-11-16 to 11-25)**: second sale, card declines recorded,
+> **§61 (2026-11-30): ISR Reads hit 75%.** Cause was mostly one of our own
+> agents loading every page. Audit from the repo, never by crawling the live
+> site. Resets on the 1st of each month.
+>
+> **Newest before that: §60 (2026-11-16 to 11-25)**: second sale, card declines recorded,
 > two cart reminders, admin login moved to phillip.moore@meibum.com, Search
 > Console export 2.
 >
@@ -3085,6 +3089,41 @@ guidance are in `docs/SEARCH-CONSOLE-QUERIES.md`; the job now favors narrow
 questions and strengthens up to 5 already-shown guides a day. Search Console
 is readable in **Phillip's Chrome** (phillipquell123@gmail.com); the app's own
 browser is signed in as sleightmagicllc@gmail.com and can't see Quell.
+
+---
+
+## 61. ISR Reads at 75%, and the sweep that was one of ours (2026-11-30)
+
+Vercel warned ISR Reads at **75% of the free 1,000,000/month**. Past 100% the
+site is paused (same rule as ISR Writes, §57). The billing month is the
+**calendar month** (`vercel billing usage` reports Nov 1 to Dec 1; it can't
+show Hobby numbers, only the window), so it reset on Dec 1.
+
+**What reads cost:** any page load that misses the CDN cache (`cacheResult`
+other than HIT, mostly PRERENDER) reads the stored page, billed in 8 KB units:
+guide ~73 KB (~10 units), city page ~57 KB (~8), home ~135 KB (~17).
+
+**What was reading** (from `npx vercel logs requests --since 1h --limit 1000
+--json -e production`, which includes user agent and cacheResult; Hobby keeps
+only a few hours):
+- One visitor labeled "Mozilla/5.0 (Windows NT 10.0; rv:128.0)
+  Gecko/20100101 Firefox/128.0" made ~800 loads an hour across the city
+  pages, almost all misses, then stopped. **Phillip: it was probably one of
+  our own agents checking every page.** Not blocked.
+- Normal background, before that: Meta's `meta-webindexer` (~250/hr, the
+  largest), Sentry uptime (~60/hr, mostly hits on /), Bing, Amazon, Semrush,
+  Applebot, OpenAI. Roughly 150 misses an hour, which is about 75 to 100% of
+  the free allowance per month on its own. Googlebot barely appeared.
+
+**Rules from this:** audit content from the repo (`git grep HEAD`, or the
+tests in a `git worktree` of HEAD), never by fetching every live page. The
+daily job's live check fetches only that day's pages, which is fine. **Only
+Quell** is on this Vercel account (team "quell1", Hobby, one project); Sleight
+and the Centers for Dry Eye site are on Cloudflare with their own limits.
+
+**If December gets tight:** the open option is blocking Meta's crawler (about
+half the background reads), at the cost of Meta AI visibility. Phillip hasn't
+decided. Pro is off the table.
 
 ---
 
