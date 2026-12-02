@@ -94,6 +94,8 @@ import { DAILY_20261130_A } from './2026-11-30-a'
 import { DAILY_20261130_B } from './2026-11-30-b'
 import { DAILY_20261201_A } from './2026-12-01-a'
 import { DAILY_20261201_B } from './2026-12-01-b'
+import { DAILY_20261202_A } from './2026-12-02-a'
+import { DAILY_20261202_B } from './2026-12-02-b'
 // imports:end
 
 /**
@@ -200,5 +202,7 @@ export const DAILY_GUIDES: Guide[] = [
   ...DAILY_20261130_B,
   ...DAILY_20261201_A,
   ...DAILY_20261201_B,
+  ...DAILY_20261202_A,
+  ...DAILY_20261202_B,
   // spread:end
 ]
