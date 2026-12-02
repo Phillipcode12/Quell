@@ -1254,7 +1254,7 @@ export const DAILY_20261115_B: Guide[] = [
     addedOn: '2026-11-15',
     body: [
       {
-        p: `Besides eye drops, the things that help dry eyes most are changes to how you blink and the air around you: blink fully and take regular screen breaks, add moisture to dry indoor air, keep heater, air-conditioning and fan airflow off your face, and wear glasses or sunglasses outdoors in wind. If dryness persists, or you have pain or vision changes, see an eye doctor rather than trying more remedies.`,
+        p: `What to do for dry eyes besides eye drops: blink fully and look away from screens every 20 minutes, add moisture to dry indoor air with a clean humidifier, keep heater, air-conditioning and fan airflow off your face, and wear glasses or wraparound sunglasses in wind. At night, switch off fans over the bed and put the phone away. If dryness lasts, or you have pain or vision changes, see an eye doctor.`,
       },
       { h: 'Why these habits help' },
       {
@@ -1298,6 +1298,41 @@ export const DAILY_20261115_B: Guide[] = [
       {
         p: `Wind across the eye speeds evaporation, and dust or grit is irritating on its own. Wraparound sunglasses or safety glasses work as a windbreak as well as a sun shield. For cycling, skiing or boating, goggles or close-fitting glasses help more. If you work outdoors, our guide for [outdoor workers](/guides/dry-eyes-for-outdoor-workers) has job-specific ideas.`,
       },
+      { h: 'What to do for dry eyes at night' },
+      {
+        p: `Many people notice dryness most at bedtime or on waking, because the bedroom air has had all night to dry out and a fan or vent may have been blowing across the pillow for hours. The bedroom is also where screens tend to come out last thing. Steps that help without a drop:`,
+      },
+      {
+        list: [
+          `Switch off or slow a ceiling fan over the bed, and close or redirect a heat register near the pillow.`,
+          `Run a clean humidifier in the bedroom during the heating season, placed a few feet from the bed.`,
+          `Put the phone or tablet down a while before sleep. Reading a bright screen in a dark room is when blinking drops off most.`,
+          `Keep the bedroom a little cooler; warm, dry air feels harsher on the eyes than cool air.`,
+        ],
+      },
+      {
+        p: `If your eyes feel dry and gritty every morning no matter what you change, mention it to an eye doctor. [Dry eyes in the morning when you wake up](/guides/dry-eyes-in-the-morning-when-you-wake-up) covers the morning side in more depth.`,
+      },
+      { h: 'How to soothe dry eyes at work without drops' },
+      {
+        p: `A workday often combines the two biggest drying forces: a screen that cuts down on blinking and an office or vehicle with forced air. You usually can’t change the building, but you can change your corner of it:`,
+      },
+      {
+        list: [
+          `Set a reminder every 20 minutes to look across the room for 20 seconds and blink fully a few times.`,
+          `Position the monitor about an arm’s length away and slightly below eye level.`,
+          `Ask facilities whether a ceiling vent above your chair can be redirected, or move a desk fan so it blows on your body, not your face.`,
+          `Keep a small desk humidifier, if your workplace allows one, and clean it as directed.`,
+          `Use part of your lunch break away from screens, outdoors or by a window.`,
+        ],
+      },
+      {
+        p: `Our guide to [dry eyes in a heated office](/guides/dry-eyes-in-a-heated-office) has more for the winter months at a desk.`,
+      },
+      { h: 'What to do for dry eyes with contacts' },
+      {
+        p: `If you wear contact lenses, the habits in this guide still apply: full blinks, screen breaks, moist air and less airflow on your face help anyone’s eyes feel more comfortable. Questions about the lenses themselves, such as wearing time, lens type or which products can go in your eyes with them in, belong with the eye doctor who fits your lenses. Quell’s label gives no directions for use with contact lenses, so ask that doctor before using it with lenses.`,
+      },
       { h: 'What about home remedies?' },
       {
         p: `You’ll find plenty of suggestions for natural or home remedies for dry eyes. We don’t recommend any of them here, and we don’t suggest supplements. Putting homemade mixtures or anything not made for eyes into them can do harm. If you want to try something beyond the habits above, ask an eye doctor, who can look at your eyes and work out the cause and what to do about it.`,
@@ -1330,6 +1365,14 @@ export const DAILY_20261115_B: Guide[] = [
       {
         q: 'When should I see a doctor for dry eyes?',
         a: `If dryness continues after you’ve changed your habits, or you have eye pain, vision changes, light sensitivity or ongoing irritation, see an eye doctor. Drop labels also list when to stop use and ask a doctor.`,
+      },
+      {
+        q: 'What helps dry eyes at night besides eye drops?',
+        a: `Turn off fans blowing over the bed, redirect heat registers near the pillow, run a clean bedroom humidifier in winter and put screens away before sleep. If your eyes still feel dry every morning, see an eye doctor.`,
+      },
+      {
+        q: 'How do I deal with dry eyes at work without eye drops?',
+        a: `Take a 20-second look across the room every 20 minutes, set your monitor slightly below eye level, move fans and vents off your face, and spend part of your break away from screens.`,
       },
     ],
   },
