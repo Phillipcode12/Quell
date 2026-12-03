@@ -1725,3 +1725,26 @@ build time and deployment count.
   - `guides-verify-live`: first pass 19/20 (shipping-eye-drops-to-a-hunting-camp 404, a cache miss; 200 a minute later); second pass 20/20 OK.
   - Pruning: removed quell-q687ajp6e, quell-dwtjocast, quell-o3vhhg46l with `--safe --confirm-name`, leaving 3 (live quell-opm03plkg + quell-j3qp5psk2 + quell-cp0ls7p0l). quelldrop.com 200.
   - *(This entry was written after the push and is committed with the next run.)*
+
+## 2026-12-02
+
+- **Started 12:31 local**; no lock was present. Two writers (A, B).
+- **Published: 20 guides + 0 city pages = 20.**
+  - By category: local 6, ordering 4, seasonal 5, using 5.
+  - Totals after this run: 1,876 guides.
+- **City pages:** ramp finished 11-15; nothing to add.
+- **Local guides (6), from the 11-29 matched list:** Pleasant Grove UT (PLEASANT GROVE, USC00426919), Brigham City UT (BRIGHAM CITY WASTE PLANT, USC00420928), North Tonawanda NY (NORTH TONAWANDA, USC00306047), Jamestown NY (JAMESTOWN 4 ENE, USC00304207), Ponca City OK (PONCA CITY MUNICIPAL AP, USW00013969; snowfall missing), Duncan OK (DUNCAN, USC00342660). Humidity/wind from other stations, each named as a different place (Salt Lake City, Buffalo, Erie PA, Oklahoma City, Tulsa, Wichita Falls TX). Raw JSON in `.daily-job/a1202/` and `.daily-job/b1202/`. Six instead of four because the non-local topic space is nearly used up.
+  - **Still matched with normals, not yet used:** Orem (precip missing) UT; Auburn, Lockport NY; Durant, Claremore, El Reno OK. After those, refetch new states (uncovered list `.daily-job/uncovered-1129.json`).
+- **New slugs:** A: dry-eye-relief-pleasant-grove-ut, dry-eye-relief-north-tonawanda-ny, dry-eye-relief-duncan-ok, ordering-eye-drops-on-a-library-computer, helping-someone-order-eye-drops-over-the-phone, dry-eyes-during-an-ice-storm, dry-eyes-at-a-kwanzaa-celebration, dry-eyes-during-an-arctic-cold-snap, dry-eyes-for-chimney-sweeps, dry-eyes-for-grain-elevator-workers. B: dry-eye-relief-brigham-city-ut, dry-eye-relief-ponca-city-ok, dry-eye-relief-jamestown-ny, ordering-eye-drops-when-youre-snowed-in, browser-autofill-on-an-eye-drop-order, dry-eyes-on-the-winter-solstice, dry-eyes-at-a-las-posadas-procession, dry-eyes-for-ice-rink-staff, dry-eyes-for-voice-actors, dry-eyes-for-church-media-volunteers.
+  - Chimney sweeps (open since 12-01) is now done.
+- **STRENGTHENED (0):** Export-2 candidates were used up on 12-01; wait for Export 3 (about 12-09).
+- **10 strongest search phrases used:** dry eye relief pleasant grove, dry eye relief brigham city, dry eye relief ponca city, dry eye relief jamestown ny, ordering eye drops on a library computer, browser autofill wrong address, can i order eye drops during a snowstorm, what time is the winter solstice 2026, what are the dates of kwanzaa 2026, dry eyes when sick/when tired (autocomplete check; both exist).
+- **Skipped as already answered or unverifiable (don't assign again):** ship to two addresses (can-i-place-two-separate-eye-drop-orders), lab technicians (dry-eyes-for-lab-workers), PO box (no handling in code and carrier rules not verified), debit card and gift note (no site fact to stand on). Autocomplete "dry eyes from glp 1 / tretinoin / when pregnant" skipped (medicines and pregnancy are doctor questions). Explainer topics (inactives, label lines, demulcent, lubricant) are exhausted. **Grep `.daily-job/slugs.txt` before assigning; most job, winter and buying topics now exist.**
+- **Fixed in review (10 read end to end: Pleasant Grove, library computer, phone helper, Kwanzaa, grain elevator, Brigham City, snowed in, autofill, solstice, Las Posadas):** `{stopUse}` ends with its own period, so nine "{stopUse}." in file b rendered "hours.."; fixed (no older guide has it). Autofill guide implied a shipped order could be caught and redirected ("the earlier it's raised, the better the chance"); cut, since guides say nothing about changing orders. Kwanzaa guide said "bring a bottle to share" (sharing a bottle); now "as a gift". Phone wording checked against CartView ("For delivery updates, the carrier asks for a number").
+- **For a human look:** Kwanzaa dates and customs cite History.com (the official Kwanzaa site gave no dates; Smithsonian and Britannica refused the fetch). Las Posadas cites Visit Albuquerque, NPS Pecos and Visit San Antonio. Solstice time from the US Naval Observatory (20:50 UT, Dec 21, 2026). Grain elevator guide names OSHA's grain-handling page and 29 CFR 1910.272 (OSHA, not the banned 21 CFR). The Kwanzaa guide repeats the 3.4-ounce TSA figure.
+- **Checks:** full `npx vitest run --testTimeout=60000` 660/660; `npm run build` 169 s; `tsc --noEmit` clean. Review edits (text only) came after the build; guides.test.ts re-run 54/54.
+- **Deploy:**
+  - Commit 73fc29a built on Vercel in about 2 minutes (Ready).
+  - `guides-verify-live`: 20/20 OK.
+  - Pruning: removed quell-cp0ls7p0l with `--safe --confirm-name`, leaving 3 (live quell-ge5homx8l + quell-opm03plkg + quell-j3qp5psk2). quelldrop.com 200.
+  - *(This entry was written after the push and is committed with the next run.)*
