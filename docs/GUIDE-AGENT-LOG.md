@@ -1748,3 +1748,25 @@ build time and deployment count.
   - `guides-verify-live`: 20/20 OK.
   - Pruning: removed quell-cp0ls7p0l with `--safe --confirm-name`, leaving 3 (live quell-ge5homx8l + quell-opm03plkg + quell-j3qp5psk2). quelldrop.com 200.
   - *(This entry was written after the push and is committed with the next run.)*
+
+## 2026-12-03
+
+- **Started 11:40 local**; no lock was present. Two writers (A, B).
+- **Published: 20 guides + 0 city pages = 20.**
+  - By category: local 4, seasonal 6, using 10. **No ordering/shipping/returns guides today:** every buying, payment, FSA/HSA, address and delivery question checked (Apple Pay/PayPal, run-out period, leaving a job, PO box, spam folder, RV park, leasing office, territories, descriptor and more) is already answered by an existing guide or FAQ, or has no site fact to stand on.
+  - Totals after this run: 1,896 guides.
+- **City pages:** ramp finished 11-15; nothing to add.
+- **Local guides (4), from the 11-29 matched list:** Auburn NY (AUBURN, USC00300321; humidity/wind from Syracuse), Lockport NY (LOCKPORT 2SE, USC00304844; snowfall missing; Buffalo), Durant OK (DURANT, USC00342678; Dallas), Claremore OK (CLAREMORE 2 ENE, USC00341828; snowfall missing; Tulsa). Raw JSON in `.daily-job/a1203/` and `.daily-job/b1203/`.
+  - **Still matched, not yet used:** Orem UT (precip missing) and El Reno OK (no city page; would link the state page only). After those, refetch new states (`.daily-job/uncovered-1129.json`).
+- **New slugs:** A: dry-eye-relief-auburn-ny, dry-eye-relief-durant-ok, is-dry-eye-worse-in-winter, dry-eyes-watching-the-geminid-meteor-shower, dry-eyes-for-package-sorters-in-peak-season, dry-eyes-for-live-captioners, dry-eyes-doing-embroidery-or-cross-stitch, dry-eyes-for-figure-skaters, dry-eyes-watching-shows-with-subtitles, dry-eyes-doing-diamond-painting. B: dry-eye-relief-lockport-ny, dry-eye-relief-claremore-ok, dry-eyes-lighting-hanukkah-candles, does-wind-chill-dry-out-your-eyes, dry-eyes-on-a-christmas-bird-count, are-dry-eyes-seasonal, dry-eyes-building-model-trains-or-miniatures, dry-eyes-for-photo-retouchers, dry-eyes-for-quilters, dry-eyes-for-gis-and-mapping-analysts.
+- **STRENGTHENED (0):** Export-2 candidates used up on 12-01; wait for Export 3 (about 12-09).
+- **10 strongest search phrases used:** is dry eye worse in winter, does winter cause dry eyes, can cold weather cause dry eyes, are dry eyes seasonal, dry eyes in december, dry eye relief auburn ny, dry eye relief lockport ny, dry eye relief durant ok, dry eye relief claremore ok, geminid meteor shower 2026 peak.
+- **Skipped as already answered (don't assign again):** "dry eyes only at work" (why-are-my-eyes-dry-at-work-but-fine-at-home, 11-22-e) and "how to tell if eye drops are preservative-free" (how-do-i-know-if-my-eye-drops-are-preservative-free, 11-17-a): my slug grep missed both because the wording differed; writer A caught them and wrote subtitles and diamond painting instead. **Grep titles by meaning, not only by slug words.** Model trains took a railroading angle because dry-eyes-when-building-models exists. Puerto Rico/territory shipping skipped (no stated policy). Autocomplete "eye drops before bed or in the morning", "how long for eye drops to absorb/wear off", "dry eyes for months" skipped (covered, or doctor territory).
+- **Fixed in review (11 read end to end: Auburn, Claremore, Geminids, Hanukkah, wind chill, Durant, winter, package sorters, subtitles, Lockport, seasonal):** `{storage}` begins "Store between..." so three sentences that dropped it mid-sentence ("Store it within the label’s range, {storage}") were rewritten as "The label’s storage line reads: {storage}." (Geminids, winter, figure skaters); wind-chill list introduced as "Two things" with four items; Claremore "far hotter" softened to "can run warmer than that range"; "about a few minutes" fixed.
+- **For a human look:** Hanukkah dates from Hebcal (Dec 4 at sundown to Dec 12 at nightfall); Geminid peak Dec 13–14 from the American Meteor Society calendar; Christmas Bird Count "December 14 to January 5" from audubon.org; wind chill definition and the 0°F/15 mph/-19°F example from the NWS wind chill page; Lockport Flight of Five from the NYS Canal Corporation; Claremore's Will Rogers Memorial Museum and Durant/Lake Texoma from TravelOK; Auburn's Emerson Park from I LOVE NY.
+- **Checks:** full `npx vitest run --testTimeout=60000` 660/660; `npm run build` 256 s; `tsc --noEmit` clean. Review edits (text only) came after the build; guides.test.ts re-run 54/54.
+- **Deploy:**
+  - Commit 67f0966 built on Vercel in about 3 minutes (Ready).
+  - `guides-verify-live`: 20/20 OK.
+  - Pruning: removed quell-j3qp5psk2 with `--safe --confirm-name`, leaving 3 (live quell-hmwevwzfe + quell-ge5homx8l + quell-opm03plkg). quelldrop.com 200.
+  - *(This entry was written after the push and is committed with the next run.)*
